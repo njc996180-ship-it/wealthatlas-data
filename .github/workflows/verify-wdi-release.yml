@@ -1,0 +1,52 @@
+name: Verify signed WDI release
+on:
+  push:
+    paths:
+      - 'production/wdi/v1/manifest.json'
+      - '.github/workflows/verify-wdi-release.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify signature and real HTTPS source bytes
+        env:
+          COMMIT: ${{ github.sha }}
+        run: |
+          python3 - <<'PY'
+          import base64, hashlib, json, os, re, subprocess, tempfile, urllib.request, datetime
+          root = "https://raw.githubusercontent.com/njc996180-ship-it/wealthatlas-data/"
+          def get(path, limit):
+              req = urllib.request.Request(root + path, headers={"User-Agent": "WealthAtlas-release-verifier"})
+              with urllib.request.urlopen(req, timeout=25) as response:
+                  assert response.status == 200 and response.geturl() == root + path
+                  data = response.read(limit+1)
+              assert 0 < len(data) <= limit
+              return data
+          envelope = json.loads(get(os.environ['COMMIT'] + '/production/wdi/v1/manifest.json', 8192))
+          payload = base64.b64decode(envelope['payload'], validate=True)
+          with tempfile.TemporaryDirectory() as d:
+              from pathlib import Path
+              p=Path(d)
+              (p/'pub.der').write_bytes(base64.b64decode('MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEArK8bRyFzGAetkNidQLUPxhFurlTnAz/Cu7qQZ+iRtCHAvgBGU5YAqsC1YcuAOR048bFaS/ZfCAaz486yP0WueH5wGaZ0lSBO1yKIknUeOnwE5LFBW3+rt+ER1mrBD30Uu+WzpN9pUFMhC4nJpRtQAIU2HkCOUdxsFBDUa6sC25eT0D6sYY2LhH9uY40tPXtQ1lIcA1+cOJJxFhWixLuYGIR6K2iZMg2ucyk1/uSF6YRZ5DtvqFQTz7G0j/dyjVTkmdXzpAde/gHfDlLWwYHZRJxPdhT3MlwzjLCG0yILn+8srXUkm77S4vGRUt0k7n70FEn4R6KNkwKyhcW2OIGQkQIDAQAB'))
+              (p/'message').write_bytes(payload)
+              (p/'signature').write_bytes(base64.b64decode(envelope['signature'], validate=True))
+              subprocess.run(['openssl','dgst','-sha256','-verify',str(p/'pub.der'),'-keyform','DER','-signature',str(p/'signature'),str(p/'message')],check=True)
+          m=json.loads(payload)
+          assert m['schema']=='wealthatlas-wdi-signed-v1' and type(m['sequence']) is int and m['sequence']>=1
+          assert m['minAppVersion']==59 and re.fullmatch('[a-f0-9]{40}',m['sourceCommit'])
+          assert datetime.date.fromisoformat(m['publishedAt']) <= datetime.datetime.now(datetime.timezone.utc).date() + datetime.timedelta(days=1)
+          assert set(m['series'])=={'NY.GDP.MKTP.CD','SP.POP.TOTL'}
+          for code,s in m['series'].items():
+              assert re.fullmatch('[a-f0-9]{64}',s['sha256']) and 0<s['size']<=2000000
+              raw=get(m['sourceCommit']+'/pilot/wdi/raw/'+s['sha256']+'.json',s['size'])
+              assert len(raw)==s['size'] and hashlib.sha256(raw).hexdigest()==s['sha256']
+              h,rows=json.loads(raw)
+              assert int(h['page'])==int(h['pages'])==1 and int(h['total'])==len(rows) and str(h['sourceid'])=='2' and h['lastupdated']==s['release']
+              assert all(r['date']==s['period'] and r['indicator']['id']==code for r in rows)
+              print(code,s['period'],s['release'],len(raw),s['sha256'],'PASS')
+          print('Signed release HTTPS validation passed; phone verification is separate.')
+          PY
