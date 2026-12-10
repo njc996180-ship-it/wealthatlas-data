@@ -1,0 +1,795 @@
+{
+  "schema": "wealthatlas-us-fips-overlap-audit-v1",
+  "productionFeed": false,
+  "inputs": {
+    "census": {
+      "blob": "5c10de583c2d790766826f3d141a298745f3b791",
+      "rawSHA256": "4f5a499d851e2cb48fd7a5405e5a9235453a8a66933657aacd10df0e264f35d5"
+    },
+    "bea": {
+      "blob": "8564a47d86e95e541ff52c9c5f8c6ad68ed9b9a8",
+      "rawSHA256": "d11d1d4227b8896366550c34e59451cc1b45d65bcc900abe113bfcc596acbae9"
+    }
+  },
+  "period": "2025",
+  "censusCountyCount": 3144,
+  "beaCountyOrAreaCount": 3127,
+  "sharedSourceCodes": 3091,
+  "sharedCodesWith2025GDP": 3091,
+  "populationOnly": [
+    {
+      "code": "15005",
+      "name": "Kalawao County"
+    },
+    {
+      "code": "15009",
+      "name": "Maui County"
+    },
+    {
+      "code": "51003",
+      "name": "Albemarle County"
+    },
+    {
+      "code": "51005",
+      "name": "Alleghany County"
+    },
+    {
+      "code": "51015",
+      "name": "Augusta County"
+    },
+    {
+      "code": "51031",
+      "name": "Campbell County"
+    },
+    {
+      "code": "51035",
+      "name": "Carroll County"
+    },
+    {
+      "code": "51053",
+      "name": "Dinwiddie County"
+    },
+    {
+      "code": "51059",
+      "name": "Fairfax County"
+    },
+    {
+      "code": "51069",
+      "name": "Frederick County"
+    },
+    {
+      "code": "51081",
+      "name": "Greensville County"
+    },
+    {
+      "code": "51089",
+      "name": "Henry County"
+    },
+    {
+      "code": "51095",
+      "name": "James City County"
+    },
+    {
+      "code": "51121",
+      "name": "Montgomery County"
+    },
+    {
+      "code": "51143",
+      "name": "Pittsylvania County"
+    },
+    {
+      "code": "51149",
+      "name": "Prince George County"
+    },
+    {
+      "code": "51153",
+      "name": "Prince William County"
+    },
+    {
+      "code": "51161",
+      "name": "Roanoke County"
+    },
+    {
+      "code": "51163",
+      "name": "Rockbridge County"
+    },
+    {
+      "code": "51165",
+      "name": "Rockingham County"
+    },
+    {
+      "code": "51175",
+      "name": "Southampton County"
+    },
+    {
+      "code": "51177",
+      "name": "Spotsylvania County"
+    },
+    {
+      "code": "51191",
+      "name": "Washington County"
+    },
+    {
+      "code": "51195",
+      "name": "Wise County"
+    },
+    {
+      "code": "51199",
+      "name": "York County"
+    },
+    {
+      "code": "51520",
+      "name": "Bristol city"
+    },
+    {
+      "code": "51530",
+      "name": "Buena Vista city"
+    },
+    {
+      "code": "51540",
+      "name": "Charlottesville city"
+    },
+    {
+      "code": "51570",
+      "name": "Colonial Heights city"
+    },
+    {
+      "code": "51580",
+      "name": "Covington city"
+    },
+    {
+      "code": "51590",
+      "name": "Danville city"
+    },
+    {
+      "code": "51595",
+      "name": "Emporia city"
+    },
+    {
+      "code": "51600",
+      "name": "Fairfax city"
+    },
+    {
+      "code": "51610",
+      "name": "Falls Church city"
+    },
+    {
+      "code": "51620",
+      "name": "Franklin city"
+    },
+    {
+      "code": "51630",
+      "name": "Fredericksburg city"
+    },
+    {
+      "code": "51640",
+      "name": "Galax city"
+    },
+    {
+      "code": "51660",
+      "name": "Harrisonburg city"
+    },
+    {
+      "code": "51670",
+      "name": "Hopewell city"
+    },
+    {
+      "code": "51678",
+      "name": "Lexington city"
+    },
+    {
+      "code": "51680",
+      "name": "Lynchburg city"
+    },
+    {
+      "code": "51683",
+      "name": "Manassas city"
+    },
+    {
+      "code": "51685",
+      "name": "Manassas Park city"
+    },
+    {
+      "code": "51690",
+      "name": "Martinsville city"
+    },
+    {
+      "code": "51720",
+      "name": "Norton city"
+    },
+    {
+      "code": "51730",
+      "name": "Petersburg city"
+    },
+    {
+      "code": "51735",
+      "name": "Poquoson city"
+    },
+    {
+      "code": "51750",
+      "name": "Radford city"
+    },
+    {
+      "code": "51775",
+      "name": "Salem city"
+    },
+    {
+      "code": "51790",
+      "name": "Staunton city"
+    },
+    {
+      "code": "51820",
+      "name": "Waynesboro city"
+    },
+    {
+      "code": "51830",
+      "name": "Williamsburg city"
+    },
+    {
+      "code": "51840",
+      "name": "Winchester city"
+    }
+  ],
+  "beaOnly": [
+    {
+      "code": "15901",
+      "name": "Maui + Kalawao, HI*"
+    },
+    {
+      "code": "51901",
+      "name": "Albemarle + Charlottesville, VA*"
+    },
+    {
+      "code": "51903",
+      "name": "Alleghany + Covington, VA*"
+    },
+    {
+      "code": "51907",
+      "name": "Augusta, Staunton + Waynesboro, VA*"
+    },
+    {
+      "code": "51911",
+      "name": "Campbell + Lynchburg, VA*"
+    },
+    {
+      "code": "51913",
+      "name": "Carroll + Galax, VA*"
+    },
+    {
+      "code": "51918",
+      "name": "Dinwiddie, Colonial Heights + Petersburg, VA*"
+    },
+    {
+      "code": "51919",
+      "name": "Fairfax, Fairfax City + Falls Church, VA*"
+    },
+    {
+      "code": "51921",
+      "name": "Frederick + Winchester, VA*"
+    },
+    {
+      "code": "51923",
+      "name": "Greensville + Emporia, VA*"
+    },
+    {
+      "code": "51929",
+      "name": "Henry + Martinsville, VA*"
+    },
+    {
+      "code": "51931",
+      "name": "James City + Williamsburg, VA*"
+    },
+    {
+      "code": "51933",
+      "name": "Montgomery + Radford, VA*"
+    },
+    {
+      "code": "51939",
+      "name": "Pittsylvania + Danville, VA*"
+    },
+    {
+      "code": "51941",
+      "name": "Prince George + Hopewell, VA*"
+    },
+    {
+      "code": "51942",
+      "name": "Prince William, Manassas + Manassas Park, VA*"
+    },
+    {
+      "code": "51944",
+      "name": "Roanoke + Salem, VA*"
+    },
+    {
+      "code": "51945",
+      "name": "Rockbridge, Buena Vista + Lexington, VA*"
+    },
+    {
+      "code": "51947",
+      "name": "Rockingham + Harrisonburg, VA*"
+    },
+    {
+      "code": "51949",
+      "name": "Southampton + Franklin, VA*"
+    },
+    {
+      "code": "51951",
+      "name": "Spotsylvania + Fredericksburg, VA*"
+    },
+    {
+      "code": "51953",
+      "name": "Washington + Bristol, VA*"
+    },
+    {
+      "code": "51955",
+      "name": "Wise + Norton, VA*"
+    },
+    {
+      "code": "51958",
+      "name": "York + Poquoson, VA*"
+    },
+    {
+      "code": "02201",
+      "name": "Prince of Wales-Outer Ketchikan Census Area, AK*"
+    },
+    {
+      "code": "02232",
+      "name": "Skagway-Hoonah-Angoon Census Area, AK*"
+    },
+    {
+      "code": "02261",
+      "name": "Valdez-Cordova Census Area, AK*"
+    },
+    {
+      "code": "02280",
+      "name": "Wrangell-Petersburg Census Area, AK*"
+    },
+    {
+      "code": "09001",
+      "name": "Fairfield, CT*"
+    },
+    {
+      "code": "09003",
+      "name": "Hartford, CT*"
+    },
+    {
+      "code": "09005",
+      "name": "Litchfield, CT*"
+    },
+    {
+      "code": "09007",
+      "name": "Middlesex, CT*"
+    },
+    {
+      "code": "09009",
+      "name": "New Haven, CT*"
+    },
+    {
+      "code": "09011",
+      "name": "New London, CT*"
+    },
+    {
+      "code": "09013",
+      "name": "Tolland, CT*"
+    },
+    {
+      "code": "09015",
+      "name": "Windham, CT*"
+    }
+  ],
+  "stateExceptions": {
+    "15": {
+      "popCount": 5,
+      "gdpCount": 4,
+      "withoutComparableGDP": [
+        {
+          "code": "15005",
+          "name": "Kalawao County"
+        },
+        {
+          "code": "15009",
+          "name": "Maui County"
+        }
+      ],
+      "gdpOnly": [
+        {
+          "code": "15901",
+          "name": "Maui + Kalawao, HI*"
+        }
+      ]
+    },
+    "51": {
+      "popCount": 133,
+      "gdpCount": 105,
+      "withoutComparableGDP": [
+        {
+          "code": "51003",
+          "name": "Albemarle County"
+        },
+        {
+          "code": "51005",
+          "name": "Alleghany County"
+        },
+        {
+          "code": "51015",
+          "name": "Augusta County"
+        },
+        {
+          "code": "51031",
+          "name": "Campbell County"
+        },
+        {
+          "code": "51035",
+          "name": "Carroll County"
+        },
+        {
+          "code": "51053",
+          "name": "Dinwiddie County"
+        },
+        {
+          "code": "51059",
+          "name": "Fairfax County"
+        },
+        {
+          "code": "51069",
+          "name": "Frederick County"
+        },
+        {
+          "code": "51081",
+          "name": "Greensville County"
+        },
+        {
+          "code": "51089",
+          "name": "Henry County"
+        },
+        {
+          "code": "51095",
+          "name": "James City County"
+        },
+        {
+          "code": "51121",
+          "name": "Montgomery County"
+        },
+        {
+          "code": "51143",
+          "name": "Pittsylvania County"
+        },
+        {
+          "code": "51149",
+          "name": "Prince George County"
+        },
+        {
+          "code": "51153",
+          "name": "Prince William County"
+        },
+        {
+          "code": "51161",
+          "name": "Roanoke County"
+        },
+        {
+          "code": "51163",
+          "name": "Rockbridge County"
+        },
+        {
+          "code": "51165",
+          "name": "Rockingham County"
+        },
+        {
+          "code": "51175",
+          "name": "Southampton County"
+        },
+        {
+          "code": "51177",
+          "name": "Spotsylvania County"
+        },
+        {
+          "code": "51191",
+          "name": "Washington County"
+        },
+        {
+          "code": "51195",
+          "name": "Wise County"
+        },
+        {
+          "code": "51199",
+          "name": "York County"
+        },
+        {
+          "code": "51520",
+          "name": "Bristol city"
+        },
+        {
+          "code": "51530",
+          "name": "Buena Vista city"
+        },
+        {
+          "code": "51540",
+          "name": "Charlottesville city"
+        },
+        {
+          "code": "51570",
+          "name": "Colonial Heights city"
+        },
+        {
+          "code": "51580",
+          "name": "Covington city"
+        },
+        {
+          "code": "51590",
+          "name": "Danville city"
+        },
+        {
+          "code": "51595",
+          "name": "Emporia city"
+        },
+        {
+          "code": "51600",
+          "name": "Fairfax city"
+        },
+        {
+          "code": "51610",
+          "name": "Falls Church city"
+        },
+        {
+          "code": "51620",
+          "name": "Franklin city"
+        },
+        {
+          "code": "51630",
+          "name": "Fredericksburg city"
+        },
+        {
+          "code": "51640",
+          "name": "Galax city"
+        },
+        {
+          "code": "51660",
+          "name": "Harrisonburg city"
+        },
+        {
+          "code": "51670",
+          "name": "Hopewell city"
+        },
+        {
+          "code": "51678",
+          "name": "Lexington city"
+        },
+        {
+          "code": "51680",
+          "name": "Lynchburg city"
+        },
+        {
+          "code": "51683",
+          "name": "Manassas city"
+        },
+        {
+          "code": "51685",
+          "name": "Manassas Park city"
+        },
+        {
+          "code": "51690",
+          "name": "Martinsville city"
+        },
+        {
+          "code": "51720",
+          "name": "Norton city"
+        },
+        {
+          "code": "51730",
+          "name": "Petersburg city"
+        },
+        {
+          "code": "51735",
+          "name": "Poquoson city"
+        },
+        {
+          "code": "51750",
+          "name": "Radford city"
+        },
+        {
+          "code": "51775",
+          "name": "Salem city"
+        },
+        {
+          "code": "51790",
+          "name": "Staunton city"
+        },
+        {
+          "code": "51820",
+          "name": "Waynesboro city"
+        },
+        {
+          "code": "51830",
+          "name": "Williamsburg city"
+        },
+        {
+          "code": "51840",
+          "name": "Winchester city"
+        }
+      ],
+      "gdpOnly": [
+        {
+          "code": "51901",
+          "name": "Albemarle + Charlottesville, VA*"
+        },
+        {
+          "code": "51903",
+          "name": "Alleghany + Covington, VA*"
+        },
+        {
+          "code": "51907",
+          "name": "Augusta, Staunton + Waynesboro, VA*"
+        },
+        {
+          "code": "51911",
+          "name": "Campbell + Lynchburg, VA*"
+        },
+        {
+          "code": "51913",
+          "name": "Carroll + Galax, VA*"
+        },
+        {
+          "code": "51918",
+          "name": "Dinwiddie, Colonial Heights + Petersburg, VA*"
+        },
+        {
+          "code": "51919",
+          "name": "Fairfax, Fairfax City + Falls Church, VA*"
+        },
+        {
+          "code": "51921",
+          "name": "Frederick + Winchester, VA*"
+        },
+        {
+          "code": "51923",
+          "name": "Greensville + Emporia, VA*"
+        },
+        {
+          "code": "51929",
+          "name": "Henry + Martinsville, VA*"
+        },
+        {
+          "code": "51931",
+          "name": "James City + Williamsburg, VA*"
+        },
+        {
+          "code": "51933",
+          "name": "Montgomery + Radford, VA*"
+        },
+        {
+          "code": "51939",
+          "name": "Pittsylvania + Danville, VA*"
+        },
+        {
+          "code": "51941",
+          "name": "Prince George + Hopewell, VA*"
+        },
+        {
+          "code": "51942",
+          "name": "Prince William, Manassas + Manassas Park, VA*"
+        },
+        {
+          "code": "51944",
+          "name": "Roanoke + Salem, VA*"
+        },
+        {
+          "code": "51945",
+          "name": "Rockbridge, Buena Vista + Lexington, VA*"
+        },
+        {
+          "code": "51947",
+          "name": "Rockingham + Harrisonburg, VA*"
+        },
+        {
+          "code": "51949",
+          "name": "Southampton + Franklin, VA*"
+        },
+        {
+          "code": "51951",
+          "name": "Spotsylvania + Fredericksburg, VA*"
+        },
+        {
+          "code": "51953",
+          "name": "Washington + Bristol, VA*"
+        },
+        {
+          "code": "51955",
+          "name": "Wise + Norton, VA*"
+        },
+        {
+          "code": "51958",
+          "name": "York + Poquoson, VA*"
+        }
+      ]
+    },
+    "02": {
+      "popCount": 30,
+      "gdpCount": 34,
+      "withoutComparableGDP": [],
+      "gdpOnly": [
+        {
+          "code": "02201",
+          "name": "Prince of Wales-Outer Ketchikan Census Area, AK*"
+        },
+        {
+          "code": "02232",
+          "name": "Skagway-Hoonah-Angoon Census Area, AK*"
+        },
+        {
+          "code": "02261",
+          "name": "Valdez-Cordova Census Area, AK*"
+        },
+        {
+          "code": "02280",
+          "name": "Wrangell-Petersburg Census Area, AK*"
+        }
+      ]
+    },
+    "09": {
+      "popCount": 9,
+      "gdpCount": 17,
+      "withoutComparableGDP": [],
+      "gdpOnly": [
+        {
+          "code": "09001",
+          "name": "Fairfield, CT*"
+        },
+        {
+          "code": "09003",
+          "name": "Hartford, CT*"
+        },
+        {
+          "code": "09005",
+          "name": "Litchfield, CT*"
+        },
+        {
+          "code": "09007",
+          "name": "Middlesex, CT*"
+        },
+        {
+          "code": "09009",
+          "name": "New Haven, CT*"
+        },
+        {
+          "code": "09011",
+          "name": "New London, CT*"
+        },
+        {
+          "code": "09013",
+          "name": "Tolland, CT*"
+        },
+        {
+          "code": "09015",
+          "name": "Windham, CT*"
+        }
+      ]
+    }
+  },
+  "nycFiveCountyCodes": [
+    {
+      "code": "36005",
+      "population": 1406332,
+      "gdp": 61793190000
+    },
+    {
+      "code": "36047",
+      "population": 2653963,
+      "gdp": 150796199000
+    },
+    {
+      "code": "36061",
+      "population": 1664862,
+      "gdp": 1120875962000
+    },
+    {
+      "code": "36081",
+      "population": 2358182,
+      "gdp": 147580025000
+    },
+    {
+      "code": "36085",
+      "population": 501290,
+      "gdp": 25168389000
+    }
+  ],
+  "note": "Source-code intersection only, not proof of boundary equivalence. No automatic crosswalk for combined areas; retain separate statistical identities, verify geography vintage and source documentation before app integration."
+}
