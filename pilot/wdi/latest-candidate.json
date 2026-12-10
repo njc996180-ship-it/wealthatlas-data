@@ -56,7 +56,7 @@
       "rejectedYears": [
         {
           "period": "2025",
-          "reason": "missing required economies: ABW,ARE,BHS,BMU,CUW,FRO,MCO,NCL,PYF,TCA"
+          "reason": "missing required economies: ABW,AFG,ARE,BHS,BMU,CUW,CYM,FRO,LBN,LIE,MCO,NCL,PYF,TCA"
         }
       ],
       "release": "2026-11-11",
