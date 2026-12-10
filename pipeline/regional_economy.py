@@ -41,7 +41,7 @@ def bea(table):
         desc=row['Description'].strip(); unit=row['Unit'].strip()
         if table=='CAGDP1' and re.search(r'current[- ]dollar.*(?:gross domestic product|GDP)|(?:gross domestic product|GDP).*current[- ]dollar',desc,re.I) and 'thousand' in unit.lower():
             metric='gdp_current_usd';scale=1000
-        elif table=='CAINC1' and re.fullmatch(r'Personal income(?:\s*\d+/)?',desc,re.I) and 'thousand' in unit.lower():
+        elif table=='CAINC1' and row['LineCode'].strip()=='1' and re.match(r'^Personal income\b',desc,re.I) and 'thousand' in unit.lower():
             metric='personal_income_current_usd';scale=1000
         elif table=='CAINC1' and re.match(r'Per capita personal income',desc,re.I) and 'dollar' in unit.lower() and 'thousand' not in unit.lower():
             metric='personal_income_per_capita_usd';scale=1
