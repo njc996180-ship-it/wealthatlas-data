@@ -1,0 +1,51 @@
+name: Verify public data pilot
+on:
+  push:
+    paths:
+      - 'pilot/sequence-3/**'
+      - '.github/workflows/verify-pilot.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify public HTTPS response against original release bytes
+        env:
+          COMMIT: ${{ github.sha }}
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, time, urllib.request
+          base = "https://raw.githubusercontent.com/njc996180-ship-it/wealthatlas-data/" + os.environ["COMMIT"] + "/pilot/sequence-3/JPN/"
+          expected = {
+              "geo.json": (8169, "d8f8d9865662a2a986a9e231ff8262421faa3eef10c736a00723e92ca9d32de8"),
+              "sources.json": (217, "4817f65026306475d1967afb94f4d5f50f08b2c5b8eba7090524e71c007d9183"),
+              "facts.json": (47179, "2f52edd94bcf175f86bc2b1d7e0b1deb18ae85c323c73248026543aa2bdaed95"),
+              "coverage.json": (1277, "6b78311db270ef802419495a530fbeecd362fe841b7d04690c84f0385a0623a7"),
+          }
+          data = {}
+          for name, (size, digest) in expected.items():
+              for attempt in range(4):
+                  try:
+                      req = urllib.request.Request(base + name, headers={"User-Agent": "WealthAtlas-Data-Verification"})
+                      with urllib.request.urlopen(req, timeout=15) as response:
+                          assert response.status == 200
+                          raw = response.read(size + 1)
+                      assert len(raw) == size, "size mismatch"
+                      assert hashlib.sha256(raw).hexdigest() == digest, "digest mismatch"
+                      data[name] = json.loads(raw)
+                      print(name, len(raw), digest, "PASS")
+                      break
+                  except Exception:
+                      if attempt == 3: raise
+                      time.sleep(3 * (attempt + 1))
+          nodes, facts = data["geo.json"]["nodes"], data["facts.json"]["facts"]
+          ids = {n["id"] for n in nodes}
+          assert len(ids) == len(nodes) == 47
+          assert len(facts) == 94
+          assert {(f["geoId"], f["period"]) for f in facts} == {(i, p) for i in ids for p in ("2020-10-01", "2025-10-01")}
+          assert all(f["metric"] == "population" and f["unit"] == "人" and f["source"] in data["sources.json"]["sources"] for f in facts)
+          print("Verified 47 prefectures, 94 observations. Pilot only; no app manifest published.")
+          PY
