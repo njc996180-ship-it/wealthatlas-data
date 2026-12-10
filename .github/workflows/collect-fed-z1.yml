@@ -1,0 +1,33 @@
+name: Collect US financial accounts
+on:
+  push:
+    paths:
+      - 'pipeline/fed_collect.py'
+      - 'pipeline/fed-series.json'
+      - 'pipeline/fed_stage.py'
+      - '.github/workflows/collect-fed-z1.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '23 5 * * 5'
+permissions:
+  contents: write
+concurrency:
+  group: fed-z1-candidate
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 pipeline/fed_stage.py
+      - name: Archive validated quarterly candidate
+        run: |
+          git config user.name 'wealthatlas-data-bot'
+          git config user.email 'wealthatlas-data-bot@users.noreply.github.com'
+          git add -- pilot/fed-z1
+          if ! git diff --cached --quiet; then
+            git commit -m 'Stage official Federal Reserve financial accounts'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
