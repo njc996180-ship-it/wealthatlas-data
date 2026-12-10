@@ -35,6 +35,9 @@ def bea(table):
     need(len(years)>=5 and years[-1]==str(TODAY.year-1),'latest annual data absent')
     series={}
     for row in reader:
+        if not row.get('Description') or not row.get('Unit'):
+            need(not re.fullmatch(r'\d{5}',(row.get('GeoFIPS') or '').strip().strip('"').strip()),'incomplete geographic record')
+            continue
         desc=row['Description'].strip(); unit=row['Unit'].strip()
         if table=='CAGDP1' and re.search(r'current[- ]dollar.*(?:gross domestic product|GDP)|(?:gross domestic product|GDP).*current[- ]dollar',desc,re.I) and 'thousand' in unit.lower():
             metric='gdp_current_usd';scale=1000
