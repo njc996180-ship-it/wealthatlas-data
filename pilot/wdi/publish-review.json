@@ -1,0 +1,30 @@
+{
+  "activeManifestSHA256": "fd5dbde3809b168af5c13fc2fd804f72503eae69364fec4c16e80940138b9d6c",
+  "activeSequence": 1,
+  "changes": {
+    "NY.GDP.MKTP.CD": {
+      "addedEconomies": 0,
+      "aggregateChanges": 0,
+      "newPeriod": "2024",
+      "newRelease": "2026-11-11",
+      "observedEconomies": 200,
+      "oldPeriod": "2024",
+      "oldRelease": "2026-11-11",
+      "revisedEconomies": 0
+    },
+    "SP.POP.TOTL": {
+      "addedEconomies": 0,
+      "aggregateChanges": 0,
+      "newPeriod": "2025",
+      "newRelease": "2026-11-11",
+      "observedEconomies": 217,
+      "oldPeriod": "2025",
+      "oldRelease": "2026-11-11",
+      "revisedEconomies": 0
+    }
+  },
+  "note": "No economic values, coverage or source release changed; do not increment sequence.",
+  "productionFeed": false,
+  "schema": "wealthatlas-wdi-publish-review-v1",
+  "status": "unchanged"
+}
