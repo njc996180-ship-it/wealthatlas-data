@@ -1,0 +1,809 @@
+{
+  "schema": "wealthatlas-us-legacy-navigation-v1",
+  "nodes": [
+    {
+      "id": "US-01",
+      "name": "阿拉巴马州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Alabama",
+        "AL"
+      ],
+      "code": "01",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-02",
+      "name": "阿拉斯加州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Alaska",
+        "AK"
+      ],
+      "code": "02",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-04",
+      "name": "亚利桑那州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Arizona",
+        "AZ"
+      ],
+      "code": "04",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-05",
+      "name": "阿肯色州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Arkansas",
+        "AR"
+      ],
+      "code": "05",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-06",
+      "name": "加利福尼亚州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "California",
+        "CA"
+      ],
+      "code": "06",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-08",
+      "name": "科罗拉多州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Colorado",
+        "CO"
+      ],
+      "code": "08",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-09",
+      "name": "康涅狄格州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Connecticut",
+        "CT"
+      ],
+      "code": "09",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-10",
+      "name": "特拉华州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Delaware",
+        "DE"
+      ],
+      "code": "10",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-11",
+      "name": "华盛顿哥伦比亚特区",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "District of Columbia",
+        "DC"
+      ],
+      "code": "11",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-12",
+      "name": "佛罗里达州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Florida",
+        "FL"
+      ],
+      "code": "12",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-13",
+      "name": "佐治亚州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Georgia",
+        "GA"
+      ],
+      "code": "13",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-15",
+      "name": "夏威夷州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Hawaii",
+        "HI"
+      ],
+      "code": "15",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-16",
+      "name": "爱达荷州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Idaho",
+        "ID"
+      ],
+      "code": "16",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-17",
+      "name": "伊利诺伊州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Illinois",
+        "IL"
+      ],
+      "code": "17",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-18",
+      "name": "印第安纳州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Indiana",
+        "IN"
+      ],
+      "code": "18",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-19",
+      "name": "艾奥瓦州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Iowa",
+        "IA"
+      ],
+      "code": "19",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-20",
+      "name": "堪萨斯州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Kansas",
+        "KS"
+      ],
+      "code": "20",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-21",
+      "name": "肯塔基州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Kentucky",
+        "KY"
+      ],
+      "code": "21",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-22",
+      "name": "路易斯安那州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Louisiana",
+        "LA"
+      ],
+      "code": "22",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-23",
+      "name": "缅因州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Maine",
+        "ME"
+      ],
+      "code": "23",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-24",
+      "name": "马里兰州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Maryland",
+        "MD"
+      ],
+      "code": "24",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-25",
+      "name": "马萨诸塞州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Massachusetts",
+        "MA"
+      ],
+      "code": "25",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-26",
+      "name": "密歇根州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Michigan",
+        "MI"
+      ],
+      "code": "26",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-27",
+      "name": "明尼苏达州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Minnesota",
+        "MN"
+      ],
+      "code": "27",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-28",
+      "name": "密西西比州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Mississippi",
+        "MS"
+      ],
+      "code": "28",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-29",
+      "name": "密苏里州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Missouri",
+        "MO"
+      ],
+      "code": "29",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-30",
+      "name": "蒙大拿州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Montana",
+        "MT"
+      ],
+      "code": "30",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-31",
+      "name": "内布拉斯加州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Nebraska",
+        "NE"
+      ],
+      "code": "31",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-32",
+      "name": "内华达州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Nevada",
+        "NV"
+      ],
+      "code": "32",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-33",
+      "name": "新罕布什尔州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "New Hampshire",
+        "NH"
+      ],
+      "code": "33",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-34",
+      "name": "新泽西州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "New Jersey",
+        "NJ"
+      ],
+      "code": "34",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-35",
+      "name": "新墨西哥州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "New Mexico",
+        "NM"
+      ],
+      "code": "35",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-36",
+      "name": "纽约州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "New York",
+        "NY"
+      ],
+      "code": "36",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-37",
+      "name": "北卡罗来纳州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "North Carolina",
+        "NC"
+      ],
+      "code": "37",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-38",
+      "name": "北达科他州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "North Dakota",
+        "ND"
+      ],
+      "code": "38",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-39",
+      "name": "俄亥俄州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Ohio",
+        "OH"
+      ],
+      "code": "39",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-40",
+      "name": "俄克拉何马州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Oklahoma",
+        "OK"
+      ],
+      "code": "40",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-41",
+      "name": "俄勒冈州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Oregon",
+        "OR"
+      ],
+      "code": "41",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-42",
+      "name": "宾夕法尼亚州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Pennsylvania",
+        "PA"
+      ],
+      "code": "42",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-44",
+      "name": "罗得岛州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Rhode Island",
+        "RI"
+      ],
+      "code": "44",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-45",
+      "name": "南卡罗来纳州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "South Carolina",
+        "SC"
+      ],
+      "code": "45",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-46",
+      "name": "南达科他州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "South Dakota",
+        "SD"
+      ],
+      "code": "46",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-47",
+      "name": "田纳西州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Tennessee",
+        "TN"
+      ],
+      "code": "47",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-48",
+      "name": "得克萨斯州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Texas",
+        "TX"
+      ],
+      "code": "48",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-49",
+      "name": "犹他州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Utah",
+        "UT"
+      ],
+      "code": "49",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-50",
+      "name": "佛蒙特州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Vermont",
+        "VT"
+      ],
+      "code": "50",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-51",
+      "name": "弗吉尼亚州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Virginia",
+        "VA"
+      ],
+      "code": "51",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-53",
+      "name": "华盛顿州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Washington",
+        "WA"
+      ],
+      "code": "53",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-54",
+      "name": "西弗吉尼亚州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "West Virginia",
+        "WV"
+      ],
+      "code": "54",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-55",
+      "name": "威斯康星州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Wisconsin",
+        "WI"
+      ],
+      "code": "55",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-56",
+      "name": "怀俄明州",
+      "parent": "USA",
+      "level": "州级统计区",
+      "aliases": [
+        "Wyoming",
+        "WY"
+      ],
+      "code": "56",
+      "codeSystem": "US-ANSI-state",
+      "source": "US-ANSI",
+      "relationType": "administrative"
+    },
+    {
+      "id": "US-NYC",
+      "name": "纽约市",
+      "parent": "US-36",
+      "level": "市（五县等价区组合）",
+      "aliases": [
+        "New York City",
+        "NYC",
+        "纽约城"
+      ],
+      "source": "NYC-borough",
+      "relationType": "navigation_group"
+    },
+    {
+      "id": "US-36005",
+      "name": "布朗克斯区",
+      "parent": "US-NYC",
+      "level": "市辖区 / 县等价统计区",
+      "aliases": [
+        "Bronx",
+        "Bronx County"
+      ],
+      "code": "36005",
+      "codeSystem": "US-ANSI-county",
+      "source": "NYC-borough",
+      "statisticalParent": "US-36",
+      "relationType": "borough_county_equivalent"
+    },
+    {
+      "id": "US-36047",
+      "name": "布鲁克林区",
+      "parent": "US-NYC",
+      "level": "市辖区 / 县等价统计区",
+      "aliases": [
+        "Brooklyn",
+        "Kings County"
+      ],
+      "code": "36047",
+      "codeSystem": "US-ANSI-county",
+      "source": "NYC-borough",
+      "statisticalParent": "US-36",
+      "relationType": "borough_county_equivalent"
+    },
+    {
+      "id": "US-36061",
+      "name": "曼哈顿区",
+      "parent": "US-NYC",
+      "level": "市辖区 / 县等价统计区",
+      "aliases": [
+        "Manhattan",
+        "New York County",
+        "纽约县"
+      ],
+      "code": "36061",
+      "codeSystem": "US-ANSI-county",
+      "source": "NYC-borough",
+      "statisticalParent": "US-36",
+      "relationType": "borough_county_equivalent"
+    },
+    {
+      "id": "US-36081",
+      "name": "皇后区",
+      "parent": "US-NYC",
+      "level": "市辖区 / 县等价统计区",
+      "aliases": [
+        "Queens",
+        "Queens County",
+        "皇后县"
+      ],
+      "code": "36081",
+      "codeSystem": "US-ANSI-county",
+      "source": "NYC-borough",
+      "statisticalParent": "US-36",
+      "relationType": "borough_county_equivalent"
+    },
+    {
+      "id": "US-36085",
+      "name": "斯塔滕岛区",
+      "parent": "US-NYC",
+      "level": "市辖区 / 县等价统计区",
+      "aliases": [
+        "Staten Island",
+        "Richmond County"
+      ],
+      "code": "36085",
+      "codeSystem": "US-ANSI-county",
+      "source": "NYC-borough",
+      "statisticalParent": "US-36",
+      "relationType": "borough_county_equivalent"
+    }
+  ]
+}
