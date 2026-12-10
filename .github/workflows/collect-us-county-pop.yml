@@ -4,6 +4,8 @@ on:
     paths:
       - 'pipeline/us_county_pop.py'
       - '.github/workflows/collect-us-county-pop.yml'
+  schedule:
+    - cron: '11 6 7 * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -23,7 +25,7 @@ jobs:
           git config user.email 'wealthatlas-data-bot@users.noreply.github.com'
           git add -- pilot/us-county-pop
           if ! git diff --cached --quiet; then
-            git commit -m 'Stage official US Census county population vintage 2025'
+            git commit -m 'Stage official US Census county population candidate'
             git pull --rebase origin main
             git push origin HEAD:main
           fi
