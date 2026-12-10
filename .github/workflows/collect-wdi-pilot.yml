@@ -4,6 +4,7 @@ on:
     paths:
       - 'pipeline/wdi_collect.py'
       - 'pipeline/test_wdi_collect.py'
+      - 'pipeline/wdi_publish_review.py'
       - 'pilot/wdi/baseline-coverage.json'
       - '.github/workflows/collect-wdi-pilot.yml'
   schedule:
@@ -33,5 +34,16 @@ jobs:
             echo 'No candidate change'
           else
             git commit -m 'Update validated WDI staging candidates'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - name: Validate candidate against active signed manifest
+        run: python3 pipeline/wdi_publish_review.py
+      - name: Save publication review without signing
+        run: |
+          git add -- pilot/wdi/publish-review.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Record WDI publication gate result'
+            git pull --rebase origin main
             git push origin HEAD:main
           fi
