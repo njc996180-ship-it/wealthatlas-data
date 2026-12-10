@@ -1,0 +1,36 @@
+name: Collect regional GDP and income
+on:
+  push:
+    paths:
+      - 'pipeline/regional_economy.py'
+      - '.github/workflows/collect-regional-economy.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '43 5 3 * *'
+permissions:
+  contents: write
+concurrency:
+  group: regional-economy-candidate
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        source: [CAGDP1, CAINC1, eurostat]
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 pipeline/regional_economy.py ${{ matrix.source }}
+      - name: Archive validated candidate
+        run: |
+          git config user.name 'wealthatlas-data-bot'
+          git config user.email 'wealthatlas-data-bot@users.noreply.github.com'
+          git add -- pilot/regional-economy/${{ matrix.source }}
+          if ! git diff --cached --quiet; then
+            git commit -m "Stage regional economy ${{ matrix.source }}"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
