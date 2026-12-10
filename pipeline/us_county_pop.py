@@ -59,19 +59,22 @@ def collect():
     old=ROOT/'latest-candidate.json'
     prior=json.loads(old.read_text()) if old.exists() else None
     floor=prior['source']['vintage'] if prior else 2025
-    current=dt.datetime.now(dt.timezone.utc).year
-    need(current<=2030,'2020s series ended; update decade source and crosswalk')
-    for vintage in range(min(current,2029),floor-1,-1):
-        url=vintage_url(vintage)
-        try:
-            raw=fetch(url)
-        except urllib.error.HTTPError as e:
-            if e.code not in (404,410) or vintage==floor:raise
-            print('Vintage',vintage,'not yet available (HTTP',e.code,')',flush=True)
-            continue
-        d=parse(raw,vintage,url)
-        break
-    else:raise RuntimeError('no official vintage available')
+    # Official release page, not guessed future file paths (which may return HTTP 200 HTML).
+    req=urllib.request.Request(SOURCE,headers={'User-Agent':'WealthAtlas-public-data/1.0'})
+    with urllib.request.urlopen(req,timeout=30) as res:
+        need(res.status==200 and res.geturl()==SOURCE,'unexpected release page response')
+        html=res.read(5000001)
+    need(0<len(html)<=5000000,'invalid release page size')
+    text=html.decode('utf-8',errors='strict')
+    found=set()
+    for year in re.findall(r'co-est(20[2-3][0-9])-alldata\.csv',text,re.I):
+        found.add(int(year))
+    need(bool(found),'official county data link not found; retain prior')
+    vintage=max(found)
+    need(floor<=vintage<=min(dt.datetime.now(dt.timezone.utc).year,2029),'official vintage regressed or decade ended')
+    url=vintage_url(vintage)
+    raw=fetch(url);d=parse(raw,vintage,url)
+    print('Official release page lists Vintage',vintage,flush=True)
     if prior:
         need(set(prior['counties'])<=set(d['counties']),'county boundary/coverage changed; crosswalk required')
         if vintage==floor and prior['source']['rawSHA256']==d['source']['rawSHA256']:
