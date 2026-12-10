@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - 'pipeline/us_county_pop.py'
+      - 'pipeline/us_county_partitions.py'
       - '.github/workflows/collect-us-county-pop.yml'
   schedule:
     - cron: '11 6 7 * *'
@@ -19,11 +20,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 pipeline/us_county_pop.py
-      - name: Commit verified candidate and original table
+      - run: python3 pipeline/us_county_partitions.py
+      - name: Commit verified candidate, partitions and original table
         run: |
           git config user.name 'wealthatlas-data-bot'
           git config user.email 'wealthatlas-data-bot@users.noreply.github.com'
-          git add -- pilot/us-county-pop
+          git add -- pilot/us-county-pop pilot/us-county-partitions
           if ! git diff --cached --quiet; then
             git commit -m 'Stage official US Census county population candidate'
             git pull --rebase origin main
