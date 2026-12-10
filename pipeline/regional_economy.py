@@ -21,6 +21,48 @@ def get(url,limit=80_000_000):
             if attempt==2:raise
             time.sleep(2**attempt)
 
+def bea_periods(header,member,table,current_year):
+    # Discover the published vintage from the official ZIP member and CSV header.
+    # The previous year is a ceiling, not an obligation before the next release.
+    match=re.fullmatch(table+r'__ALL_AREAS_(\d{4})_(\d{4})\.csv',Path(member).name,re.I)
+    need(match is not None,'invalid BEA member vintage')
+    start,end=map(int,match.groups())
+    actual=sorted(int(y) for y in header if re.fullmatch(r'\d{4}',y))
+    need(actual==list(range(start,end+1)) and end<=current_year-1,'BEA header/member vintage mismatch')
+    years=[str(y) for y in actual if y>=2020]
+    need(len(years)>=5,'insufficient BEA historical coverage')
+    return years
+
+def preserve_bea_history(prior,obj):
+    need(prior['schema']==obj['schema'] and prior['source']['table']==obj['source']['table'],'incompatible BEA candidate')
+    need(set(prior['periods'])<=set(obj['periods']),'BEA vintage regression')
+    need(set(prior['series'])==set(obj['series']),'BEA metric coverage changed')
+    for k,series in prior['series'].items():
+        new=obj['series'][k]
+        need(all(series[field]==new[field] for field in ('lineCode','sourceUnit','unit','scale')),'BEA metric definition changed')
+        need(set(series['regions'])<=set(new['regions']),'geography regression; manual crosswalk needed')
+        for code,region in series['regions'].items():
+            need(set(region['values'])<=set(new['regions'][code]['values']),'BEA observation removed; manual review needed '+code)
+
+def self_test():
+    # Synthetic checks, not production observations.
+    header=['GeoFIPS']+[str(y) for y in range(2001,2026)]
+    need(bea_periods(header,'CAGDP1__ALL_AREAS_2001_2025.csv','CAGDP1',2027)[-1]=='2025','pre-release vintage test')
+    def rejects(fn):
+        try:fn()
+        except (ValueError,RuntimeError,AssertionError):return
+        raise RuntimeError('regression was accepted')
+    rejects(lambda:bea_periods(header,'CAGDP1__ALL_AREAS_2001_2024.csv','CAGDP1',2027))
+    import copy
+    old={'schema':'test','source':{'table':'CAGDP1'},'periods':['2025'],'series':{'GDP':{'lineCode':'1','sourceUnit':'test','unit':'USD','scale':1,'regions':{'01001':{'values':{'2025':1}}}}}}
+    new=copy.deepcopy(old);new['series']['GDP']['regions']['01001']['values']['2025']=2
+    preserve_bea_history(old,new)
+    new['series']['GDP']['regions']['01001']['values'].clear()
+    rejects(lambda:preserve_bea_history(old,new))
+    new=copy.deepcopy(old);new['periods']=['2024']
+    rejects(lambda:preserve_bea_history(old,new))
+    print('BEA vintage and historical retention tests PASS',flush=True)
+
 def bea(table):
     url='https://apps.bea.gov/regional/zip/'+table+'.zip'
     raw=get(url)
@@ -31,8 +73,7 @@ def bea(table):
         body=z.read(files[0]).decode('utf-8-sig',errors='strict') if z.read(files[0]).startswith(b'\xef\xbb\xbf') else z.read(files[0]).decode('cp1252')
     reader=csv.DictReader(io.StringIO(body))
     need({'GeoFIPS','GeoName','LineCode','Description','Unit'}<=set(reader.fieldnames or []),'bad header')
-    years=[str(y) for y in YEARS if str(y) in reader.fieldnames]
-    need(len(years)>=5 and years[-1]==str(TODAY.year-1),'latest annual data absent')
+    years=bea_periods(reader.fieldnames,member,table,TODAY.year)
     series={}
     for row in reader:
         if not row.get('Description') or not row.get('Unit'):
@@ -137,12 +178,17 @@ def write(name,obj,rawfiles):
         prior=json.loads(target.read_text())
         if 'regions' in obj:need(set(prior['regions'])<=set(obj['regions']),'geography regression; manual crosswalk needed')
         else:
-            for k,series in prior['series'].items():need(set(series['regions'])<=set(obj['series'][k]['regions']),'geography regression; manual crosswalk needed')
+            preserve_bea_history(prior,obj)
+            if prior['source']['rawSHA256']==obj['source']['rawSHA256'] and prior['series']==obj['series'] and prior['periods']==obj['periods']:
+                print(name,'UNCHANGED: prior validated candidate retained',flush=True)
+                return
     body=json_bytes(obj);tmp.write_bytes(body);need(tmp.read_bytes()==body,'readback');tmp.replace(target)
     print(name,'STAGED',digest(body),flush=True)
 
 if __name__=='__main__':
     import sys
+    self_test()
     name=sys.argv[1]
+    if name=='--self-test':sys.exit(0)
     obj,raw=bea(name) if name in ('CAGDP1','CAINC1') else eurostat()
     write(name,obj,raw)
