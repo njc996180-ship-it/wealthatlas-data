@@ -1,0 +1,33 @@
+name: Prepare immutable US population release
+on:
+  push:
+    paths:
+      - 'pipeline/us_population_release.py'
+      - 'pipeline/us_population_navigation.json'
+      - '.github/workflows/prepare-us-population-release.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: us-population-release
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Generate unsigned proposal and immutable public shards
+        run: python3 pipeline/us_population_release.py
+      - name: Save candidate files without activating production manifest
+        run: |
+          set -eu
+          git config user.name 'wealthatlas-data[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add production/us-population/v1/releases pilot/us-population-contract
+          if git diff --cached --quiet; then echo 'UNCHANGED'; exit 0; fi
+          git commit -m 'Stage immutable state population shards for external signature'
+          git pull --rebase origin main
+          git push origin HEAD:main
