@@ -1,0 +1,286 @@
+{
+  "counties": {
+    "32001": {
+      "fips": "32001",
+      "name": "Churchill County",
+      "population": {
+        "2020-07-01": 25570,
+        "2021-07-01": 25663,
+        "2022-07-01": 25799,
+        "2023-07-01": 25852,
+        "2024-07-01": 25955,
+        "2025-07-01": 25851
+      },
+      "stateFips": "32",
+      "stateName": "Nevada"
+    },
+    "32003": {
+      "fips": "32003",
+      "name": "Clark County",
+      "population": {
+        "2020-07-01": 2275833,
+        "2021-07-01": 2296793,
+        "2022-07-01": 2323145,
+        "2023-07-01": 2351008,
+        "2024-07-01": 2385746,
+        "2025-07-01": 2407226
+      },
+      "stateFips": "32",
+      "stateName": "Nevada"
+    },
+    "32005": {
+      "fips": "32005",
+      "name": "Douglas County",
+      "population": {
+        "2020-07-01": 49525,
+        "2021-07-01": 50014,
+        "2022-07-01": 49588,
+        "2023-07-01": 49407,
+        "2024-07-01": 49591,
+        "2025-07-01": 50111
+      },
+      "stateFips": "32",
+      "stateName": "Nevada"
+    },
+    "32007": {
+      "fips": "32007",
+      "name": "Elko County",
+      "population": {
+        "2020-07-01": 53677,
+        "2021-07-01": 53879,
+        "2022-07-01": 54075,
+        "2023-07-01": 54566,
+        "2024-07-01": 54686,
+        "2025-07-01": 54815
+      },
+      "stateFips": "32",
+      "stateName": "Nevada"
+    },
+    "32009": {
+      "fips": "32009",
+      "name": "Esmeralda County",
+      "population": {
+        "2020-07-01": 735,
+        "2021-07-01": 744,
+        "2022-07-01": 751,
+        "2023-07-01": 737,
+        "2024-07-01": 739,
+        "2025-07-01": 729
+      },
+      "stateFips": "32",
+      "stateName": "Nevada"
+    },
+    "32011": {
+      "fips": "32011",
+      "name": "Eureka County",
+      "population": {
+        "2020-07-01": 1852,
+        "2021-07-01": 1906,
+        "2022-07-01": 1858,
+        "2023-07-01": 1904,
+        "2024-07-01": 1917,
+        "2025-07-01": 1867
+      },
+      "stateFips": "32",
+      "stateName": "Nevada"
+    },
+    "32013": {
+      "fips": "32013",
+      "name": "Humboldt County",
+      "population": {
+        "2020-07-01": 17270,
+        "2021-07-01": 17631,
+        "2022-07-01": 17258,
+        "2023-07-01": 17176,
+        "2024-07-01": 17178,
+        "2025-07-01": 17267
+      },
+      "stateFips": "32",
+      "stateName": "Nevada"
+    },
+    "32015": {
+      "fips": "32015",
+      "name": "Lander County",
+      "population": {
+        "2020-07-01": 5723,
+        "2021-07-01": 5758,
+        "2022-07-01": 5765,
+        "2023-07-01": 5804,
+        "2024-07-01": 5775,
+        "2025-07-01": 5872
+      },
+      "stateFips": "32",
+      "stateName": "Nevada"
+    },
+    "32017": {
+      "fips": "32017",
+      "name": "Lincoln County",
+      "population": {
+        "2020-07-01": 4435,
+        "2021-07-01": 4397,
+        "2022-07-01": 4440,
+        "2023-07-01": 4441,
+        "2024-07-01": 4376,
+        "2025-07-01": 4320
+      },
+      "stateFips": "32",
+      "stateName": "Nevada"
+    },
+    "32019": {
+      "fips": "32019",
+      "name": "Lyon County",
+      "population": {
+        "2020-07-01": 59464,
+        "2021-07-01": 60961,
+        "2022-07-01": 61541,
+        "2023-07-01": 62658,
+        "2024-07-01": 63776,
+        "2025-07-01": 65088
+      },
+      "stateFips": "32",
+      "stateName": "Nevada"
+    },
+    "32021": {
+      "fips": "32021",
+      "name": "Mineral County",
+      "population": {
+        "2020-07-01": 4554,
+        "2021-07-01": 4622,
+        "2022-07-01": 4542,
+        "2023-07-01": 4520,
+        "2024-07-01": 4481,
+        "2025-07-01": 4407
+      },
+      "stateFips": "32",
+      "stateName": "Nevada"
+    },
+    "32023": {
+      "fips": "32023",
+      "name": "Nye County",
+      "population": {
+        "2020-07-01": 51986,
+        "2021-07-01": 53351,
+        "2022-07-01": 54815,
+        "2023-07-01": 55914,
+        "2024-07-01": 56361,
+        "2025-07-01": 57336
+      },
+      "stateFips": "32",
+      "stateName": "Nevada"
+    },
+    "32027": {
+      "fips": "32027",
+      "name": "Pershing County",
+      "population": {
+        "2020-07-01": 6635,
+        "2021-07-01": 6435,
+        "2022-07-01": 6439,
+        "2023-07-01": 6368,
+        "2024-07-01": 6465,
+        "2025-07-01": 6421
+      },
+      "stateFips": "32",
+      "stateName": "Nevada"
+    },
+    "32029": {
+      "fips": "32029",
+      "name": "Storey County",
+      "population": {
+        "2020-07-01": 4108,
+        "2021-07-01": 4151,
+        "2022-07-01": 4176,
+        "2023-07-01": 4203,
+        "2024-07-01": 4181,
+        "2025-07-01": 4260
+      },
+      "stateFips": "32",
+      "stateName": "Nevada"
+    },
+    "32031": {
+      "fips": "32031",
+      "name": "Washoe County",
+      "population": {
+        "2020-07-01": 487728,
+        "2021-07-01": 494481,
+        "2022-07-01": 496521,
+        "2023-07-01": 499599,
+        "2024-07-01": 505384,
+        "2025-07-01": 509386
+      },
+      "stateFips": "32",
+      "stateName": "Nevada"
+    },
+    "32033": {
+      "fips": "32033",
+      "name": "White Pine County",
+      "population": {
+        "2020-07-01": 9068,
+        "2021-07-01": 8851,
+        "2022-07-01": 8736,
+        "2023-07-01": 8553,
+        "2024-07-01": 8632,
+        "2025-07-01": 8661
+      },
+      "stateFips": "32",
+      "stateName": "Nevada"
+    },
+    "32510": {
+      "fips": "32510",
+      "name": "Carson City",
+      "population": {
+        "2020-07-01": 58688,
+        "2021-07-01": 58835,
+        "2022-07-01": 58223,
+        "2023-07-01": 58367,
+        "2024-07-01": 58300,
+        "2025-07-01": 58571
+      },
+      "stateFips": "32",
+      "stateName": "Nevada"
+    }
+  },
+  "countyCount": 17,
+  "geographyNote": "County-equivalent FIPS preserved. NYC five boroughs are county equivalents, not additive duplicate city rows. Historical estimates are Vintage 2025, not historic boundaries.",
+  "metric": {
+    "id": "population",
+    "scope": "resident population on July 1, Census PEP Vintage 2025",
+    "status": "official_estimate",
+    "unit": "people"
+  },
+  "observationCount": 108,
+  "periods": [
+    "2020-07-01",
+    "2021-07-01",
+    "2022-07-01",
+    "2023-07-01",
+    "2024-07-01",
+    "2025-07-01"
+  ],
+  "productionFeed": false,
+  "schema": "wealthatlas-us-population-state-candidate-v1",
+  "source": {
+    "citationPolicy": "https://www.census.gov/about/policies/citation.html",
+    "dataset": "CO-EST2025-ALLDATA",
+    "datasetPage": "https://www.census.gov/data/datasets/time-series/demo/popest/2020s-counties-total.html",
+    "organization": "U.S. Census Bureau",
+    "rawBytes": 2071735,
+    "rawSHA256": "4f5a499d851e2cb48fd7a5405e5a9235453a8a66933657aacd10df0e264f35d5",
+    "sourceUrl": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv",
+    "vintage": 2025
+  },
+  "state": {
+    "fips": "32",
+    "name": "Nevada",
+    "population": {
+      "2020-07-01": 3116851,
+      "2021-07-01": 3148472,
+      "2022-07-01": 3177672,
+      "2023-07-01": 3211077,
+      "2024-07-01": 3253543,
+      "2025-07-01": 3282188
+    },
+    "stateFips": "32",
+    "stateName": "Nevada"
+  },
+  "stateFips": "32"
+}

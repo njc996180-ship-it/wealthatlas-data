@@ -1,0 +1,118 @@
+{
+  "counties": {
+    "44001": {
+      "fips": "44001",
+      "name": "Bristol County",
+      "population": {
+        "2020-07-01": 50781,
+        "2021-07-01": 50785,
+        "2022-07-01": 50372,
+        "2023-07-01": 50342,
+        "2024-07-01": 50148,
+        "2025-07-01": 50001
+      },
+      "stateFips": "44",
+      "stateName": "Rhode Island"
+    },
+    "44003": {
+      "fips": "44003",
+      "name": "Kent County",
+      "population": {
+        "2020-07-01": 170419,
+        "2021-07-01": 171132,
+        "2022-07-01": 171386,
+        "2023-07-01": 171563,
+        "2024-07-01": 172278,
+        "2025-07-01": 173495
+      },
+      "stateFips": "44",
+      "stateName": "Rhode Island"
+    },
+    "44005": {
+      "fips": "44005",
+      "name": "Newport County",
+      "population": {
+        "2020-07-01": 85498,
+        "2021-07-01": 85561,
+        "2022-07-01": 84770,
+        "2023-07-01": 83734,
+        "2024-07-01": 83357,
+        "2025-07-01": 83051
+      },
+      "stateFips": "44",
+      "stateName": "Rhode Island"
+    },
+    "44007": {
+      "fips": "44007",
+      "name": "Providence County",
+      "population": {
+        "2020-07-01": 660014,
+        "2021-07-01": 659048,
+        "2022-07-01": 661306,
+        "2023-07-01": 665393,
+        "2024-07-01": 674674,
+        "2025-07-01": 678179
+      },
+      "stateFips": "44",
+      "stateName": "Rhode Island"
+    },
+    "44009": {
+      "fips": "44009",
+      "name": "Washington County",
+      "population": {
+        "2020-07-01": 129775,
+        "2021-07-01": 130855,
+        "2022-07-01": 130441,
+        "2023-07-01": 130151,
+        "2024-07-01": 129958,
+        "2025-07-01": 129795
+      },
+      "stateFips": "44",
+      "stateName": "Rhode Island"
+    }
+  },
+  "countyCount": 5,
+  "geographyNote": "County-equivalent FIPS preserved. NYC five boroughs are county equivalents, not additive duplicate city rows. Historical estimates are Vintage 2025, not historic boundaries.",
+  "metric": {
+    "id": "population",
+    "scope": "resident population on July 1, Census PEP Vintage 2025",
+    "status": "official_estimate",
+    "unit": "people"
+  },
+  "observationCount": 36,
+  "periods": [
+    "2020-07-01",
+    "2021-07-01",
+    "2022-07-01",
+    "2023-07-01",
+    "2024-07-01",
+    "2025-07-01"
+  ],
+  "productionFeed": false,
+  "schema": "wealthatlas-us-population-state-candidate-v1",
+  "source": {
+    "citationPolicy": "https://www.census.gov/about/policies/citation.html",
+    "dataset": "CO-EST2025-ALLDATA",
+    "datasetPage": "https://www.census.gov/data/datasets/time-series/demo/popest/2020s-counties-total.html",
+    "organization": "U.S. Census Bureau",
+    "rawBytes": 2071735,
+    "rawSHA256": "4f5a499d851e2cb48fd7a5405e5a9235453a8a66933657aacd10df0e264f35d5",
+    "sourceUrl": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv",
+    "vintage": 2025
+  },
+  "state": {
+    "fips": "44",
+    "name": "Rhode Island",
+    "population": {
+      "2020-07-01": 1096487,
+      "2021-07-01": 1097381,
+      "2022-07-01": 1098275,
+      "2023-07-01": 1101183,
+      "2024-07-01": 1110415,
+      "2025-07-01": 1114521
+    },
+    "stateFips": "44",
+    "stateName": "Rhode Island"
+  },
+  "stateFips": "44"
+}

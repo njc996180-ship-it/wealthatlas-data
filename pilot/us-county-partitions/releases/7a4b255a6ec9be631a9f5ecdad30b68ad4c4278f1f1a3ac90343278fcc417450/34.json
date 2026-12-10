@@ -1,0 +1,342 @@
+{
+  "counties": {
+    "34001": {
+      "fips": "34001",
+      "name": "Atlantic County",
+      "population": {
+        "2020-07-01": 274192,
+        "2021-07-01": 274909,
+        "2022-07-01": 275872,
+        "2023-07-01": 276643,
+        "2024-07-01": 278467,
+        "2025-07-01": 278657
+      },
+      "stateFips": "34",
+      "stateName": "New Jersey"
+    },
+    "34003": {
+      "fips": "34003",
+      "name": "Bergen County",
+      "population": {
+        "2020-07-01": 953848,
+        "2021-07-01": 955376,
+        "2022-07-01": 956251,
+        "2023-07-01": 964156,
+        "2024-07-01": 973477,
+        "2025-07-01": 977026
+      },
+      "stateFips": "34",
+      "stateName": "New Jersey"
+    },
+    "34005": {
+      "fips": "34005",
+      "name": "Burlington County",
+      "population": {
+        "2020-07-01": 461700,
+        "2021-07-01": 464490,
+        "2022-07-01": 467822,
+        "2023-07-01": 472273,
+        "2024-07-01": 477522,
+        "2025-07-01": 481439
+      },
+      "stateFips": "34",
+      "stateName": "New Jersey"
+    },
+    "34007": {
+      "fips": "34007",
+      "name": "Camden County",
+      "population": {
+        "2020-07-01": 523239,
+        "2021-07-01": 524366,
+        "2022-07-01": 525833,
+        "2023-07-01": 529977,
+        "2024-07-01": 533595,
+        "2025-07-01": 535799
+      },
+      "stateFips": "34",
+      "stateName": "New Jersey"
+    },
+    "34009": {
+      "fips": "34009",
+      "name": "Cape May County",
+      "population": {
+        "2020-07-01": 95029,
+        "2021-07-01": 95667,
+        "2022-07-01": 95165,
+        "2023-07-01": 94577,
+        "2024-07-01": 94094,
+        "2025-07-01": 93390
+      },
+      "stateFips": "34",
+      "stateName": "New Jersey"
+    },
+    "34011": {
+      "fips": "34011",
+      "name": "Cumberland County",
+      "population": {
+        "2020-07-01": 153733,
+        "2021-07-01": 152124,
+        "2022-07-01": 152025,
+        "2023-07-01": 154497,
+        "2024-07-01": 156407,
+        "2025-07-01": 157148
+      },
+      "stateFips": "34",
+      "stateName": "New Jersey"
+    },
+    "34013": {
+      "fips": "34013",
+      "name": "Essex County",
+      "population": {
+        "2020-07-01": 859934,
+        "2021-07-01": 854485,
+        "2022-07-01": 855294,
+        "2023-07-01": 871153,
+        "2024-07-01": 891241,
+        "2025-07-01": 896379
+      },
+      "stateFips": "34",
+      "stateName": "New Jersey"
+    },
+    "34015": {
+      "fips": "34015",
+      "name": "Gloucester County",
+      "population": {
+        "2020-07-01": 302564,
+        "2021-07-01": 304700,
+        "2022-07-01": 306718,
+        "2023-07-01": 308693,
+        "2024-07-01": 311263,
+        "2025-07-01": 312638
+      },
+      "stateFips": "34",
+      "stateName": "New Jersey"
+    },
+    "34017": {
+      "fips": "34017",
+      "name": "Hudson County",
+      "population": {
+        "2020-07-01": 721800,
+        "2021-07-01": 703186,
+        "2022-07-01": 707743,
+        "2023-07-01": 719682,
+        "2024-07-01": 731028,
+        "2025-07-01": 735033
+      },
+      "stateFips": "34",
+      "stateName": "New Jersey"
+    },
+    "34019": {
+      "fips": "34019",
+      "name": "Hunterdon County",
+      "population": {
+        "2020-07-01": 128773,
+        "2021-07-01": 129700,
+        "2022-07-01": 129859,
+        "2023-07-01": 130313,
+        "2024-07-01": 131097,
+        "2025-07-01": 131781
+      },
+      "stateFips": "34",
+      "stateName": "New Jersey"
+    },
+    "34021": {
+      "fips": "34021",
+      "name": "Mercer County",
+      "population": {
+        "2020-07-01": 386434,
+        "2021-07-01": 382139,
+        "2022-07-01": 387024,
+        "2023-07-01": 391369,
+        "2024-07-01": 397329,
+        "2025-07-01": 399289
+      },
+      "stateFips": "34",
+      "stateName": "New Jersey"
+    },
+    "34023": {
+      "fips": "34023",
+      "name": "Middlesex County",
+      "population": {
+        "2020-07-01": 861248,
+        "2021-07-01": 861965,
+        "2022-07-01": 864552,
+        "2023-07-01": 873281,
+        "2024-07-01": 881620,
+        "2025-07-01": 883335
+      },
+      "stateFips": "34",
+      "stateName": "New Jersey"
+    },
+    "34025": {
+      "fips": "34025",
+      "name": "Monmouth County",
+      "population": {
+        "2020-07-01": 642385,
+        "2021-07-01": 645873,
+        "2022-07-01": 645026,
+        "2023-07-01": 645796,
+        "2024-07-01": 648673,
+        "2025-07-01": 651035
+      },
+      "stateFips": "34",
+      "stateName": "New Jersey"
+    },
+    "34027": {
+      "fips": "34027",
+      "name": "Morris County",
+      "population": {
+        "2020-07-01": 508211,
+        "2021-07-01": 510240,
+        "2022-07-01": 511860,
+        "2023-07-01": 516902,
+        "2024-07-01": 521355,
+        "2025-07-01": 524251
+      },
+      "stateFips": "34",
+      "stateName": "New Jersey"
+    },
+    "34029": {
+      "fips": "34029",
+      "name": "Ocean County",
+      "population": {
+        "2020-07-01": 638143,
+        "2021-07-01": 649331,
+        "2022-07-01": 656066,
+        "2023-07-01": 661368,
+        "2024-07-01": 668395,
+        "2025-07-01": 673746
+      },
+      "stateFips": "34",
+      "stateName": "New Jersey"
+    },
+    "34031": {
+      "fips": "34031",
+      "name": "Passaic County",
+      "population": {
+        "2020-07-01": 523156,
+        "2021-07-01": 518136,
+        "2022-07-01": 516941,
+        "2023-07-01": 524011,
+        "2024-07-01": 531117,
+        "2025-07-01": 531624
+      },
+      "stateFips": "34",
+      "stateName": "New Jersey"
+    },
+    "34033": {
+      "fips": "34033",
+      "name": "Salem County",
+      "population": {
+        "2020-07-01": 64781,
+        "2021-07-01": 64945,
+        "2022-07-01": 65110,
+        "2023-07-01": 65488,
+        "2024-07-01": 65940,
+        "2025-07-01": 66280
+      },
+      "stateFips": "34",
+      "stateName": "New Jersey"
+    },
+    "34035": {
+      "fips": "34035",
+      "name": "Somerset County",
+      "population": {
+        "2020-07-01": 344516,
+        "2021-07-01": 346069,
+        "2022-07-01": 347621,
+        "2023-07-01": 351042,
+        "2024-07-01": 355122,
+        "2025-07-01": 356486
+      },
+      "stateFips": "34",
+      "stateName": "New Jersey"
+    },
+    "34037": {
+      "fips": "34037",
+      "name": "Sussex County",
+      "population": {
+        "2020-07-01": 143877,
+        "2021-07-01": 145706,
+        "2022-07-01": 145668,
+        "2023-07-01": 146328,
+        "2024-07-01": 147445,
+        "2025-07-01": 148063
+      },
+      "stateFips": "34",
+      "stateName": "New Jersey"
+    },
+    "34039": {
+      "fips": "34039",
+      "name": "Union County",
+      "population": {
+        "2020-07-01": 573482,
+        "2021-07-01": 572522,
+        "2022-07-01": 574934,
+        "2023-07-01": 586115,
+        "2024-07-01": 598743,
+        "2025-07-01": 601863
+      },
+      "stateFips": "34",
+      "stateName": "New Jersey"
+    },
+    "34041": {
+      "fips": "34041",
+      "name": "Warren County",
+      "population": {
+        "2020-07-01": 109431,
+        "2021-07-01": 110580,
+        "2022-07-01": 111018,
+        "2023-07-01": 111651,
+        "2024-07-01": 112424,
+        "2025-07-01": 112953
+      },
+      "stateFips": "34",
+      "stateName": "New Jersey"
+    }
+  },
+  "countyCount": 21,
+  "geographyNote": "County-equivalent FIPS preserved. NYC five boroughs are county equivalents, not additive duplicate city rows. Historical estimates are Vintage 2025, not historic boundaries.",
+  "metric": {
+    "id": "population",
+    "scope": "resident population on July 1, Census PEP Vintage 2025",
+    "status": "official_estimate",
+    "unit": "people"
+  },
+  "observationCount": 132,
+  "periods": [
+    "2020-07-01",
+    "2021-07-01",
+    "2022-07-01",
+    "2023-07-01",
+    "2024-07-01",
+    "2025-07-01"
+  ],
+  "productionFeed": false,
+  "schema": "wealthatlas-us-population-state-candidate-v1",
+  "source": {
+    "citationPolicy": "https://www.census.gov/about/policies/citation.html",
+    "dataset": "CO-EST2025-ALLDATA",
+    "datasetPage": "https://www.census.gov/data/datasets/time-series/demo/popest/2020s-counties-total.html",
+    "organization": "U.S. Census Bureau",
+    "rawBytes": 2071735,
+    "rawSHA256": "4f5a499d851e2cb48fd7a5405e5a9235453a8a66933657aacd10df0e264f35d5",
+    "sourceUrl": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv",
+    "vintage": 2025
+  },
+  "state": {
+    "fips": "34",
+    "name": "New Jersey",
+    "population": {
+      "2020-07-01": 9270476,
+      "2021-07-01": 9266509,
+      "2022-07-01": 9298402,
+      "2023-07-01": 9395315,
+      "2024-07-01": 9506354,
+      "2025-07-01": 9548215
+    },
+    "stateFips": "34",
+    "stateName": "New Jersey"
+  },
+  "stateFips": "34"
+}

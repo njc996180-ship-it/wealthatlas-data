@@ -1,0 +1,272 @@
+{
+  "counties": {
+    "23001": {
+      "fips": "23001",
+      "name": "Androscoggin County",
+      "population": {
+        "2020-07-01": 111181,
+        "2021-07-01": 112760,
+        "2022-07-01": 113437,
+        "2023-07-01": 114587,
+        "2024-07-01": 115600,
+        "2025-07-01": 116487
+      },
+      "stateFips": "23",
+      "stateName": "Maine"
+    },
+    "23003": {
+      "fips": "23003",
+      "name": "Aroostook County",
+      "population": {
+        "2020-07-01": 67051,
+        "2021-07-01": 67075,
+        "2022-07-01": 67295,
+        "2023-07-01": 67330,
+        "2024-07-01": 66925,
+        "2025-07-01": 66609
+      },
+      "stateFips": "23",
+      "stateName": "Maine"
+    },
+    "23005": {
+      "fips": "23005",
+      "name": "Cumberland County",
+      "population": {
+        "2020-07-01": 303588,
+        "2021-07-01": 306150,
+        "2022-07-01": 309532,
+        "2023-07-01": 311645,
+        "2024-07-01": 314665,
+        "2025-07-01": 317222
+      },
+      "stateFips": "23",
+      "stateName": "Maine"
+    },
+    "23007": {
+      "fips": "23007",
+      "name": "Franklin County",
+      "population": {
+        "2020-07-01": 29463,
+        "2021-07-01": 30256,
+        "2022-07-01": 30574,
+        "2023-07-01": 30773,
+        "2024-07-01": 30875,
+        "2025-07-01": 30824
+      },
+      "stateFips": "23",
+      "stateName": "Maine"
+    },
+    "23009": {
+      "fips": "23009",
+      "name": "Hancock County",
+      "population": {
+        "2020-07-01": 55512,
+        "2021-07-01": 56349,
+        "2022-07-01": 56636,
+        "2023-07-01": 56865,
+        "2024-07-01": 57130,
+        "2025-07-01": 57171
+      },
+      "stateFips": "23",
+      "stateName": "Maine"
+    },
+    "23011": {
+      "fips": "23011",
+      "name": "Kennebec County",
+      "population": {
+        "2020-07-01": 124732,
+        "2021-07-01": 125803,
+        "2022-07-01": 127182,
+        "2023-07-01": 128254,
+        "2024-07-01": 128672,
+        "2025-07-01": 129067
+      },
+      "stateFips": "23",
+      "stateName": "Maine"
+    },
+    "23013": {
+      "fips": "23013",
+      "name": "Knox County",
+      "population": {
+        "2020-07-01": 40663,
+        "2021-07-01": 41089,
+        "2022-07-01": 41291,
+        "2023-07-01": 41077,
+        "2024-07-01": 40964,
+        "2025-07-01": 41117
+      },
+      "stateFips": "23",
+      "stateName": "Maine"
+    },
+    "23015": {
+      "fips": "23015",
+      "name": "Lincoln County",
+      "population": {
+        "2020-07-01": 35244,
+        "2021-07-01": 36015,
+        "2022-07-01": 36248,
+        "2023-07-01": 36418,
+        "2024-07-01": 36524,
+        "2025-07-01": 36595
+      },
+      "stateFips": "23",
+      "stateName": "Maine"
+    },
+    "23017": {
+      "fips": "23017",
+      "name": "Oxford County",
+      "population": {
+        "2020-07-01": 57894,
+        "2021-07-01": 58699,
+        "2022-07-01": 59534,
+        "2023-07-01": 60076,
+        "2024-07-01": 59970,
+        "2025-07-01": 60346
+      },
+      "stateFips": "23",
+      "stateName": "Maine"
+    },
+    "23019": {
+      "fips": "23019",
+      "name": "Penobscot County",
+      "population": {
+        "2020-07-01": 152174,
+        "2021-07-01": 153367,
+        "2022-07-01": 154948,
+        "2023-07-01": 156839,
+        "2024-07-01": 157283,
+        "2025-07-01": 157967
+      },
+      "stateFips": "23",
+      "stateName": "Maine"
+    },
+    "23021": {
+      "fips": "23021",
+      "name": "Piscataquis County",
+      "population": {
+        "2020-07-01": 16815,
+        "2021-07-01": 17226,
+        "2022-07-01": 17379,
+        "2023-07-01": 17474,
+        "2024-07-01": 17463,
+        "2025-07-01": 17409
+      },
+      "stateFips": "23",
+      "stateName": "Maine"
+    },
+    "23023": {
+      "fips": "23023",
+      "name": "Sagadahoc County",
+      "population": {
+        "2020-07-01": 36731,
+        "2021-07-01": 37178,
+        "2022-07-01": 37423,
+        "2023-07-01": 37576,
+        "2024-07-01": 37694,
+        "2025-07-01": 37979
+      },
+      "stateFips": "23",
+      "stateName": "Maine"
+    },
+    "23025": {
+      "fips": "23025",
+      "name": "Somerset County",
+      "population": {
+        "2020-07-01": 50469,
+        "2021-07-01": 50791,
+        "2022-07-01": 51052,
+        "2023-07-01": 51293,
+        "2024-07-01": 51490,
+        "2025-07-01": 51620
+      },
+      "stateFips": "23",
+      "stateName": "Maine"
+    },
+    "23027": {
+      "fips": "23027",
+      "name": "Waldo County",
+      "population": {
+        "2020-07-01": 39666,
+        "2021-07-01": 39988,
+        "2022-07-01": 40196,
+        "2023-07-01": 40475,
+        "2024-07-01": 40611,
+        "2025-07-01": 40693
+      },
+      "stateFips": "23",
+      "stateName": "Maine"
+    },
+    "23029": {
+      "fips": "23029",
+      "name": "Washington County",
+      "population": {
+        "2020-07-01": 31091,
+        "2021-07-01": 31200,
+        "2022-07-01": 31482,
+        "2023-07-01": 31471,
+        "2024-07-01": 31466,
+        "2025-07-01": 31334
+      },
+      "stateFips": "23",
+      "stateName": "Maine"
+    },
+    "23031": {
+      "fips": "23031",
+      "name": "York County",
+      "population": {
+        "2020-07-01": 212272,
+        "2021-07-01": 215063,
+        "2022-07-01": 217376,
+        "2023-07-01": 219839,
+        "2024-07-01": 221106,
+        "2025-07-01": 222434
+      },
+      "stateFips": "23",
+      "stateName": "Maine"
+    }
+  },
+  "countyCount": 16,
+  "geographyNote": "County-equivalent FIPS preserved. NYC five boroughs are county equivalents, not additive duplicate city rows. Historical estimates are Vintage 2025, not historic boundaries.",
+  "metric": {
+    "id": "population",
+    "scope": "resident population on July 1, Census PEP Vintage 2025",
+    "status": "official_estimate",
+    "unit": "people"
+  },
+  "observationCount": 102,
+  "periods": [
+    "2020-07-01",
+    "2021-07-01",
+    "2022-07-01",
+    "2023-07-01",
+    "2024-07-01",
+    "2025-07-01"
+  ],
+  "productionFeed": false,
+  "schema": "wealthatlas-us-population-state-candidate-v1",
+  "source": {
+    "citationPolicy": "https://www.census.gov/about/policies/citation.html",
+    "dataset": "CO-EST2025-ALLDATA",
+    "datasetPage": "https://www.census.gov/data/datasets/time-series/demo/popest/2020s-counties-total.html",
+    "organization": "U.S. Census Bureau",
+    "rawBytes": 2071735,
+    "rawSHA256": "4f5a499d851e2cb48fd7a5405e5a9235453a8a66933657aacd10df0e264f35d5",
+    "sourceUrl": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv",
+    "vintage": 2025
+  },
+  "state": {
+    "fips": "23",
+    "name": "Maine",
+    "population": {
+      "2020-07-01": 1364546,
+      "2021-07-01": 1379009,
+      "2022-07-01": 1391585,
+      "2023-07-01": 1401992,
+      "2024-07-01": 1408438,
+      "2025-07-01": 1414874
+    },
+    "stateFips": "23",
+    "stateName": "Maine"
+  },
+  "stateFips": "23"
+}

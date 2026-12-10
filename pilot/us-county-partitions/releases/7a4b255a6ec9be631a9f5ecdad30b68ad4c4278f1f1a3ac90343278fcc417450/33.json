@@ -1,0 +1,188 @@
+{
+  "counties": {
+    "33001": {
+      "fips": "33001",
+      "name": "Belknap County",
+      "population": {
+        "2020-07-01": 63779,
+        "2021-07-01": 64612,
+        "2022-07-01": 64643,
+        "2023-07-01": 65039,
+        "2024-07-01": 65169,
+        "2025-07-01": 65147
+      },
+      "stateFips": "33",
+      "stateName": "New Hampshire"
+    },
+    "33003": {
+      "fips": "33003",
+      "name": "Carroll County",
+      "population": {
+        "2020-07-01": 50251,
+        "2021-07-01": 51741,
+        "2022-07-01": 52093,
+        "2023-07-01": 52398,
+        "2024-07-01": 52566,
+        "2025-07-01": 52784
+      },
+      "stateFips": "33",
+      "stateName": "New Hampshire"
+    },
+    "33005": {
+      "fips": "33005",
+      "name": "Cheshire County",
+      "population": {
+        "2020-07-01": 76541,
+        "2021-07-01": 76858,
+        "2022-07-01": 77380,
+        "2023-07-01": 77680,
+        "2024-07-01": 78168,
+        "2025-07-01": 78269
+      },
+      "stateFips": "33",
+      "stateName": "New Hampshire"
+    },
+    "33007": {
+      "fips": "33007",
+      "name": "Coos County",
+      "population": {
+        "2020-07-01": 31235,
+        "2021-07-01": 31402,
+        "2022-07-01": 31444,
+        "2023-07-01": 31247,
+        "2024-07-01": 31377,
+        "2025-07-01": 31343
+      },
+      "stateFips": "33",
+      "stateName": "New Hampshire"
+    },
+    "33009": {
+      "fips": "33009",
+      "name": "Grafton County",
+      "population": {
+        "2020-07-01": 91193,
+        "2021-07-01": 90518,
+        "2022-07-01": 92918,
+        "2023-07-01": 92764,
+        "2024-07-01": 92993,
+        "2025-07-01": 93225
+      },
+      "stateFips": "33",
+      "stateName": "New Hampshire"
+    },
+    "33011": {
+      "fips": "33011",
+      "name": "Hillsborough County",
+      "population": {
+        "2020-07-01": 422902,
+        "2021-07-01": 424484,
+        "2022-07-01": 426329,
+        "2023-07-01": 427475,
+        "2024-07-01": 430442,
+        "2025-07-01": 433415
+      },
+      "stateFips": "33",
+      "stateName": "New Hampshire"
+    },
+    "33013": {
+      "fips": "33013",
+      "name": "Merrimack County",
+      "population": {
+        "2020-07-01": 154061,
+        "2021-07-01": 154660,
+        "2022-07-01": 156220,
+        "2023-07-01": 156883,
+        "2024-07-01": 157547,
+        "2025-07-01": 158078
+      },
+      "stateFips": "33",
+      "stateName": "New Hampshire"
+    },
+    "33015": {
+      "fips": "33015",
+      "name": "Rockingham County",
+      "population": {
+        "2020-07-01": 314633,
+        "2021-07-01": 318370,
+        "2022-07-01": 319262,
+        "2023-07-01": 320441,
+        "2024-07-01": 322001,
+        "2025-07-01": 324077
+      },
+      "stateFips": "33",
+      "stateName": "New Hampshire"
+    },
+    "33017": {
+      "fips": "33017",
+      "name": "Strafford County",
+      "population": {
+        "2020-07-01": 131084,
+        "2021-07-01": 131643,
+        "2022-07-01": 132469,
+        "2023-07-01": 133595,
+        "2024-07-01": 134331,
+        "2025-07-01": 135043
+      },
+      "stateFips": "33",
+      "stateName": "New Hampshire"
+    },
+    "33019": {
+      "fips": "33019",
+      "name": "Sullivan County",
+      "population": {
+        "2020-07-01": 43073,
+        "2021-07-01": 43619,
+        "2022-07-01": 43889,
+        "2023-07-01": 44008,
+        "2024-07-01": 43924,
+        "2025-07-01": 43961
+      },
+      "stateFips": "33",
+      "stateName": "New Hampshire"
+    }
+  },
+  "countyCount": 10,
+  "geographyNote": "County-equivalent FIPS preserved. NYC five boroughs are county equivalents, not additive duplicate city rows. Historical estimates are Vintage 2025, not historic boundaries.",
+  "metric": {
+    "id": "population",
+    "scope": "resident population on July 1, Census PEP Vintage 2025",
+    "status": "official_estimate",
+    "unit": "people"
+  },
+  "observationCount": 66,
+  "periods": [
+    "2020-07-01",
+    "2021-07-01",
+    "2022-07-01",
+    "2023-07-01",
+    "2024-07-01",
+    "2025-07-01"
+  ],
+  "productionFeed": false,
+  "schema": "wealthatlas-us-population-state-candidate-v1",
+  "source": {
+    "citationPolicy": "https://www.census.gov/about/policies/citation.html",
+    "dataset": "CO-EST2025-ALLDATA",
+    "datasetPage": "https://www.census.gov/data/datasets/time-series/demo/popest/2020s-counties-total.html",
+    "organization": "U.S. Census Bureau",
+    "rawBytes": 2071735,
+    "rawSHA256": "4f5a499d851e2cb48fd7a5405e5a9235453a8a66933657aacd10df0e264f35d5",
+    "sourceUrl": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv",
+    "vintage": 2025
+  },
+  "state": {
+    "fips": "33",
+    "name": "New Hampshire",
+    "population": {
+      "2020-07-01": 1378752,
+      "2021-07-01": 1387907,
+      "2022-07-01": 1396647,
+      "2023-07-01": 1401530,
+      "2024-07-01": 1408518,
+      "2025-07-01": 1415342
+    },
+    "stateFips": "33",
+    "stateName": "New Hampshire"
+  },
+  "stateFips": "33"
+}

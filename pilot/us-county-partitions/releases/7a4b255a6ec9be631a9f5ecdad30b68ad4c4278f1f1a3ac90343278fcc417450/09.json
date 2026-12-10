@@ -1,0 +1,174 @@
+{
+  "counties": {
+    "09110": {
+      "fips": "09110",
+      "name": "Capitol Planning Region",
+      "population": {
+        "2020-07-01": 964034,
+        "2021-07-01": 971972,
+        "2022-07-01": 975074,
+        "2023-07-01": 981775,
+        "2024-07-01": 989194,
+        "2025-07-01": 994115
+      },
+      "stateFips": "09",
+      "stateName": "Connecticut"
+    },
+    "09120": {
+      "fips": "09120",
+      "name": "Greater Bridgeport Planning Region",
+      "population": {
+        "2020-07-01": 324360,
+        "2021-07-01": 326850,
+        "2022-07-01": 328996,
+        "2023-07-01": 332081,
+        "2024-07-01": 336391,
+        "2025-07-01": 337697
+      },
+      "stateFips": "09",
+      "stateName": "Connecticut"
+    },
+    "09130": {
+      "fips": "09130",
+      "name": "Lower Connecticut River Valley Planning Region",
+      "population": {
+        "2020-07-01": 173266,
+        "2021-07-01": 175512,
+        "2022-07-01": 176095,
+        "2023-07-01": 176419,
+        "2024-07-01": 177047,
+        "2025-07-01": 177311
+      },
+      "stateFips": "09",
+      "stateName": "Connecticut"
+    },
+    "09140": {
+      "fips": "09140",
+      "name": "Naugatuck Valley Planning Region",
+      "population": {
+        "2020-07-01": 448993,
+        "2021-07-01": 452117,
+        "2022-07-01": 453927,
+        "2023-07-01": 457384,
+        "2024-07-01": 461480,
+        "2025-07-01": 463349
+      },
+      "stateFips": "09",
+      "stateName": "Connecticut"
+    },
+    "09150": {
+      "fips": "09150",
+      "name": "Northeastern Connecticut Planning Region",
+      "population": {
+        "2020-07-01": 95212,
+        "2021-07-01": 95622,
+        "2022-07-01": 96121,
+        "2023-07-01": 96790,
+        "2024-07-01": 97627,
+        "2025-07-01": 98096
+      },
+      "stateFips": "09",
+      "stateName": "Connecticut"
+    },
+    "09160": {
+      "fips": "09160",
+      "name": "Northwest Hills Planning Region",
+      "population": {
+        "2020-07-01": 112206,
+        "2021-07-01": 112974,
+        "2022-07-01": 113247,
+        "2023-07-01": 113508,
+        "2024-07-01": 114280,
+        "2025-07-01": 114690
+      },
+      "stateFips": "09",
+      "stateName": "Connecticut"
+    },
+    "09170": {
+      "fips": "09170",
+      "name": "South Central Connecticut Planning Region",
+      "population": {
+        "2020-07-01": 564449,
+        "2021-07-01": 569020,
+        "2022-07-01": 569606,
+        "2023-07-01": 572366,
+        "2024-07-01": 577538,
+        "2025-07-01": 578741
+      },
+      "stateFips": "09",
+      "stateName": "Connecticut"
+    },
+    "09180": {
+      "fips": "09180",
+      "name": "Southeastern Connecticut Planning Region",
+      "population": {
+        "2020-07-01": 278383,
+        "2021-07-01": 279596,
+        "2022-07-01": 279495,
+        "2023-07-01": 280776,
+        "2024-07-01": 283171,
+        "2025-07-01": 284015
+      },
+      "stateFips": "09",
+      "stateName": "Connecticut"
+    },
+    "09190": {
+      "fips": "09190",
+      "name": "Western Connecticut Planning Region",
+      "population": {
+        "2020-07-01": 618740,
+        "2021-07-01": 624102,
+        "2022-07-01": 626146,
+        "2023-07-01": 630270,
+        "2024-07-01": 637721,
+        "2025-07-01": 640482
+      },
+      "stateFips": "09",
+      "stateName": "Connecticut"
+    }
+  },
+  "countyCount": 9,
+  "geographyNote": "County-equivalent FIPS preserved. NYC five boroughs are county equivalents, not additive duplicate city rows. Historical estimates are Vintage 2025, not historic boundaries.",
+  "metric": {
+    "id": "population",
+    "scope": "resident population on July 1, Census PEP Vintage 2025",
+    "status": "official_estimate",
+    "unit": "people"
+  },
+  "observationCount": 60,
+  "periods": [
+    "2020-07-01",
+    "2021-07-01",
+    "2022-07-01",
+    "2023-07-01",
+    "2024-07-01",
+    "2025-07-01"
+  ],
+  "productionFeed": false,
+  "schema": "wealthatlas-us-population-state-candidate-v1",
+  "source": {
+    "citationPolicy": "https://www.census.gov/about/policies/citation.html",
+    "dataset": "CO-EST2025-ALLDATA",
+    "datasetPage": "https://www.census.gov/data/datasets/time-series/demo/popest/2020s-counties-total.html",
+    "organization": "U.S. Census Bureau",
+    "rawBytes": 2071735,
+    "rawSHA256": "4f5a499d851e2cb48fd7a5405e5a9235453a8a66933657aacd10df0e264f35d5",
+    "sourceUrl": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv",
+    "vintage": 2025
+  },
+  "state": {
+    "fips": "09",
+    "name": "Connecticut",
+    "population": {
+      "2020-07-01": 3579643,
+      "2021-07-01": 3607765,
+      "2022-07-01": 3618707,
+      "2023-07-01": 3641369,
+      "2024-07-01": 3674449,
+      "2025-07-01": 3688496
+    },
+    "stateFips": "09",
+    "stateName": "Connecticut"
+  },
+  "stateFips": "09"
+}

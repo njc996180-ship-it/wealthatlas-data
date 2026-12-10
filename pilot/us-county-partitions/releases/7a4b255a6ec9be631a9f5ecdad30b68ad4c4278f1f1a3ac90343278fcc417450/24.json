@@ -1,0 +1,384 @@
+{
+  "counties": {
+    "24001": {
+      "fips": "24001",
+      "name": "Allegany County",
+      "population": {
+        "2020-07-01": 67967,
+        "2021-07-01": 67581,
+        "2022-07-01": 67013,
+        "2023-07-01": 67084,
+        "2024-07-01": 66984,
+        "2025-07-01": 66848
+      },
+      "stateFips": "24",
+      "stateName": "Maryland"
+    },
+    "24003": {
+      "fips": "24003",
+      "name": "Anne Arundel County",
+      "population": {
+        "2020-07-01": 593487,
+        "2021-07-01": 595789,
+        "2022-07-01": 598102,
+        "2023-07-01": 599327,
+        "2024-07-01": 601141,
+        "2025-07-01": 603380
+      },
+      "stateFips": "24",
+      "stateName": "Maryland"
+    },
+    "24005": {
+      "fips": "24005",
+      "name": "Baltimore County",
+      "population": {
+        "2020-07-01": 853350,
+        "2021-07-01": 850038,
+        "2022-07-01": 847672,
+        "2023-07-01": 846378,
+        "2024-07-01": 848438,
+        "2025-07-01": 847650
+      },
+      "stateFips": "24",
+      "stateName": "Maryland"
+    },
+    "24009": {
+      "fips": "24009",
+      "name": "Calvert County",
+      "population": {
+        "2020-07-01": 92922,
+        "2021-07-01": 94273,
+        "2022-07-01": 94655,
+        "2023-07-01": 94753,
+        "2024-07-01": 94621,
+        "2025-07-01": 94484
+      },
+      "stateFips": "24",
+      "stateName": "Maryland"
+    },
+    "24011": {
+      "fips": "24011",
+      "name": "Caroline County",
+      "population": {
+        "2020-07-01": 33274,
+        "2021-07-01": 33444,
+        "2022-07-01": 33528,
+        "2023-07-01": 33768,
+        "2024-07-01": 34059,
+        "2025-07-01": 34116
+      },
+      "stateFips": "24",
+      "stateName": "Maryland"
+    },
+    "24013": {
+      "fips": "24013",
+      "name": "Carroll County",
+      "population": {
+        "2020-07-01": 172923,
+        "2021-07-01": 174216,
+        "2022-07-01": 175494,
+        "2023-07-01": 176625,
+        "2024-07-01": 176790,
+        "2025-07-01": 176677
+      },
+      "stateFips": "24",
+      "stateName": "Maryland"
+    },
+    "24015": {
+      "fips": "24015",
+      "name": "Cecil County",
+      "population": {
+        "2020-07-01": 103798,
+        "2021-07-01": 104094,
+        "2022-07-01": 104908,
+        "2023-07-01": 105789,
+        "2024-07-01": 106567,
+        "2025-07-01": 107131
+      },
+      "stateFips": "24",
+      "stateName": "Maryland"
+    },
+    "24017": {
+      "fips": "24017",
+      "name": "Charles County",
+      "population": {
+        "2020-07-01": 166734,
+        "2021-07-01": 168826,
+        "2022-07-01": 170246,
+        "2023-07-01": 172174,
+        "2024-07-01": 174499,
+        "2025-07-01": 176593
+      },
+      "stateFips": "24",
+      "stateName": "Maryland"
+    },
+    "24019": {
+      "fips": "24019",
+      "name": "Dorchester County",
+      "population": {
+        "2020-07-01": 32523,
+        "2021-07-01": 32596,
+        "2022-07-01": 32605,
+        "2023-07-01": 32981,
+        "2024-07-01": 33208,
+        "2025-07-01": 33628
+      },
+      "stateFips": "24",
+      "stateName": "Maryland"
+    },
+    "24021": {
+      "fips": "24021",
+      "name": "Frederick County",
+      "population": {
+        "2020-07-01": 272767,
+        "2021-07-01": 280520,
+        "2022-07-01": 287899,
+        "2023-07-01": 293742,
+        "2024-07-01": 298855,
+        "2025-07-01": 302883
+      },
+      "stateFips": "24",
+      "stateName": "Maryland"
+    },
+    "24023": {
+      "fips": "24023",
+      "name": "Garrett County",
+      "population": {
+        "2020-07-01": 28798,
+        "2021-07-01": 28739,
+        "2022-07-01": 28558,
+        "2023-07-01": 28485,
+        "2024-07-01": 28417,
+        "2025-07-01": 28370
+      },
+      "stateFips": "24",
+      "stateName": "Maryland"
+    },
+    "24025": {
+      "fips": "24025",
+      "name": "Harford County",
+      "population": {
+        "2020-07-01": 261235,
+        "2021-07-01": 263245,
+        "2022-07-01": 263749,
+        "2023-07-01": 264739,
+        "2024-07-01": 265624,
+        "2025-07-01": 266446
+      },
+      "stateFips": "24",
+      "stateName": "Maryland"
+    },
+    "24027": {
+      "fips": "24027",
+      "name": "Howard County",
+      "population": {
+        "2020-07-01": 332809,
+        "2021-07-01": 335267,
+        "2022-07-01": 335900,
+        "2023-07-01": 336321,
+        "2024-07-01": 337795,
+        "2025-07-01": 339183
+      },
+      "stateFips": "24",
+      "stateName": "Maryland"
+    },
+    "24029": {
+      "fips": "24029",
+      "name": "Kent County",
+      "population": {
+        "2020-07-01": 19125,
+        "2021-07-01": 19227,
+        "2022-07-01": 19342,
+        "2023-07-01": 19448,
+        "2024-07-01": 19517,
+        "2025-07-01": 19565
+      },
+      "stateFips": "24",
+      "stateName": "Maryland"
+    },
+    "24031": {
+      "fips": "24031",
+      "name": "Montgomery County",
+      "population": {
+        "2020-07-01": 1060926,
+        "2021-07-01": 1055869,
+        "2022-07-01": 1058546,
+        "2023-07-01": 1064369,
+        "2024-07-01": 1073045,
+        "2025-07-01": 1074582
+      },
+      "stateFips": "24",
+      "stateName": "Maryland"
+    },
+    "24033": {
+      "fips": "24033",
+      "name": "Prince George's County",
+      "population": {
+        "2020-07-01": 965578,
+        "2021-07-01": 956631,
+        "2022-07-01": 952326,
+        "2023-07-01": 954813,
+        "2024-07-01": 964596,
+        "2025-07-01": 970374
+      },
+      "stateFips": "24",
+      "stateName": "Maryland"
+    },
+    "24035": {
+      "fips": "24035",
+      "name": "Queen Anne's County",
+      "population": {
+        "2020-07-01": 50039,
+        "2021-07-01": 50921,
+        "2022-07-01": 51785,
+        "2023-07-01": 52624,
+        "2024-07-01": 53681,
+        "2025-07-01": 54448
+      },
+      "stateFips": "24",
+      "stateName": "Maryland"
+    },
+    "24037": {
+      "fips": "24037",
+      "name": "St. Mary's County",
+      "population": {
+        "2020-07-01": 113992,
+        "2021-07-01": 114567,
+        "2022-07-01": 114841,
+        "2023-07-01": 115242,
+        "2024-07-01": 116216,
+        "2025-07-01": 116692
+      },
+      "stateFips": "24",
+      "stateName": "Maryland"
+    },
+    "24039": {
+      "fips": "24039",
+      "name": "Somerset County",
+      "population": {
+        "2020-07-01": 24557,
+        "2021-07-01": 24095,
+        "2022-07-01": 24104,
+        "2023-07-01": 24596,
+        "2024-07-01": 24753,
+        "2025-07-01": 24973
+      },
+      "stateFips": "24",
+      "stateName": "Maryland"
+    },
+    "24041": {
+      "fips": "24041",
+      "name": "Talbot County",
+      "population": {
+        "2020-07-01": 37488,
+        "2021-07-01": 37719,
+        "2022-07-01": 37901,
+        "2023-07-01": 38019,
+        "2024-07-01": 38295,
+        "2025-07-01": 38238
+      },
+      "stateFips": "24",
+      "stateName": "Maryland"
+    },
+    "24043": {
+      "fips": "24043",
+      "name": "Washington County",
+      "population": {
+        "2020-07-01": 154699,
+        "2021-07-01": 154425,
+        "2022-07-01": 154503,
+        "2023-07-01": 155437,
+        "2024-07-01": 157140,
+        "2025-07-01": 157731
+      },
+      "stateFips": "24",
+      "stateName": "Maryland"
+    },
+    "24045": {
+      "fips": "24045",
+      "name": "Wicomico County",
+      "population": {
+        "2020-07-01": 103577,
+        "2021-07-01": 104073,
+        "2022-07-01": 105131,
+        "2023-07-01": 106024,
+        "2024-07-01": 106639,
+        "2025-07-01": 106899
+      },
+      "stateFips": "24",
+      "stateName": "Maryland"
+    },
+    "24047": {
+      "fips": "24047",
+      "name": "Worcester County",
+      "population": {
+        "2020-07-01": 52524,
+        "2021-07-01": 53377,
+        "2022-07-01": 53974,
+        "2023-07-01": 54237,
+        "2024-07-01": 54381,
+        "2025-07-01": 54459
+      },
+      "stateFips": "24",
+      "stateName": "Maryland"
+    },
+    "24510": {
+      "fips": "24510",
+      "name": "Baltimore city",
+      "population": {
+        "2020-07-01": 583295,
+        "2021-07-01": 576503,
+        "2022-07-01": 570475,
+        "2023-07-01": 567952,
+        "2024-07-01": 570053,
+        "2025-07-01": 569997
+      },
+      "stateFips": "24",
+      "stateName": "Maryland"
+    }
+  },
+  "countyCount": 24,
+  "geographyNote": "County-equivalent FIPS preserved. NYC five boroughs are county equivalents, not additive duplicate city rows. Historical estimates are Vintage 2025, not historic boundaries.",
+  "metric": {
+    "id": "population",
+    "scope": "resident population on July 1, Census PEP Vintage 2025",
+    "status": "official_estimate",
+    "unit": "people"
+  },
+  "observationCount": 150,
+  "periods": [
+    "2020-07-01",
+    "2021-07-01",
+    "2022-07-01",
+    "2023-07-01",
+    "2024-07-01",
+    "2025-07-01"
+  ],
+  "productionFeed": false,
+  "schema": "wealthatlas-us-population-state-candidate-v1",
+  "source": {
+    "citationPolicy": "https://www.census.gov/about/policies/citation.html",
+    "dataset": "CO-EST2025-ALLDATA",
+    "datasetPage": "https://www.census.gov/data/datasets/time-series/demo/popest/2020s-counties-total.html",
+    "organization": "U.S. Census Bureau",
+    "rawBytes": 2071735,
+    "rawSHA256": "4f5a499d851e2cb48fd7a5405e5a9235453a8a66933657aacd10df0e264f35d5",
+    "sourceUrl": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv",
+    "vintage": 2025
+  },
+  "state": {
+    "fips": "24",
+    "name": "Maryland",
+    "population": {
+      "2020-07-01": 6178387,
+      "2021-07-01": 6176035,
+      "2022-07-01": 6183257,
+      "2023-07-01": 6204927,
+      "2024-07-01": 6245314,
+      "2025-07-01": 6265347
+    },
+    "stateFips": "24",
+    "stateName": "Maryland"
+  },
+  "stateFips": "24"
+}

@@ -1,0 +1,244 @@
+{
+  "counties": {
+    "25001": {
+      "fips": "25001",
+      "name": "Barnstable County",
+      "population": {
+        "2020-07-01": 228055,
+        "2021-07-01": 232449,
+        "2022-07-01": 232970,
+        "2023-07-01": 233592,
+        "2024-07-01": 233951,
+        "2025-07-01": 233539
+      },
+      "stateFips": "25",
+      "stateName": "Massachusetts"
+    },
+    "25003": {
+      "fips": "25003",
+      "name": "Berkshire County",
+      "population": {
+        "2020-07-01": 129816,
+        "2021-07-01": 130225,
+        "2022-07-01": 129592,
+        "2023-07-01": 129026,
+        "2024-07-01": 129049,
+        "2025-07-01": 128224
+      },
+      "stateFips": "25",
+      "stateName": "Massachusetts"
+    },
+    "25005": {
+      "fips": "25005",
+      "name": "Bristol County",
+      "population": {
+        "2020-07-01": 576723,
+        "2021-07-01": 579699,
+        "2022-07-01": 581598,
+        "2023-07-01": 586182,
+        "2024-07-01": 590865,
+        "2025-07-01": 593640
+      },
+      "stateFips": "25",
+      "stateName": "Massachusetts"
+    },
+    "25007": {
+      "fips": "25007",
+      "name": "Dukes County",
+      "population": {
+        "2020-07-01": 20580,
+        "2021-07-01": 21110,
+        "2022-07-01": 21081,
+        "2023-07-01": 21063,
+        "2024-07-01": 21354,
+        "2025-07-01": 21219
+      },
+      "stateFips": "25",
+      "stateName": "Massachusetts"
+    },
+    "25009": {
+      "fips": "25009",
+      "name": "Essex County",
+      "population": {
+        "2020-07-01": 807799,
+        "2021-07-01": 807387,
+        "2022-07-01": 810054,
+        "2023-07-01": 817647,
+        "2024-07-01": 826170,
+        "2025-07-01": 826653
+      },
+      "stateFips": "25",
+      "stateName": "Massachusetts"
+    },
+    "25011": {
+      "fips": "25011",
+      "name": "Franklin County",
+      "population": {
+        "2020-07-01": 70938,
+        "2021-07-01": 71059,
+        "2022-07-01": 71058,
+        "2023-07-01": 70858,
+        "2024-07-01": 70911,
+        "2025-07-01": 70698
+      },
+      "stateFips": "25",
+      "stateName": "Massachusetts"
+    },
+    "25013": {
+      "fips": "25013",
+      "name": "Hampden County",
+      "population": {
+        "2020-07-01": 463651,
+        "2021-07-01": 462628,
+        "2022-07-01": 461294,
+        "2023-07-01": 462133,
+        "2024-07-01": 463418,
+        "2025-07-01": 464338
+      },
+      "stateFips": "25",
+      "stateName": "Massachusetts"
+    },
+    "25015": {
+      "fips": "25015",
+      "name": "Hampshire County",
+      "population": {
+        "2020-07-01": 148597,
+        "2021-07-01": 165218,
+        "2022-07-01": 165193,
+        "2023-07-01": 165217,
+        "2024-07-01": 164679,
+        "2025-07-01": 164065
+      },
+      "stateFips": "25",
+      "stateName": "Massachusetts"
+    },
+    "25017": {
+      "fips": "25017",
+      "name": "Middlesex County",
+      "population": {
+        "2020-07-01": 1624461,
+        "2021-07-01": 1614929,
+        "2022-07-01": 1630890,
+        "2023-07-01": 1644193,
+        "2024-07-01": 1663929,
+        "2025-07-01": 1669979
+      },
+      "stateFips": "25",
+      "stateName": "Massachusetts"
+    },
+    "25019": {
+      "fips": "25019",
+      "name": "Nantucket County",
+      "population": {
+        "2020-07-01": 14240,
+        "2021-07-01": 14518,
+        "2022-07-01": 14502,
+        "2023-07-01": 14562,
+        "2024-07-01": 14713,
+        "2025-07-01": 14758
+      },
+      "stateFips": "25",
+      "stateName": "Massachusetts"
+    },
+    "25021": {
+      "fips": "25021",
+      "name": "Norfolk County",
+      "population": {
+        "2020-07-01": 723647,
+        "2021-07-01": 724970,
+        "2022-07-01": 727727,
+        "2023-07-01": 730453,
+        "2024-07-01": 737601,
+        "2025-07-01": 739749
+      },
+      "stateFips": "25",
+      "stateName": "Massachusetts"
+    },
+    "25023": {
+      "fips": "25023",
+      "name": "Plymouth County",
+      "population": {
+        "2020-07-01": 528413,
+        "2021-07-01": 532772,
+        "2022-07-01": 534977,
+        "2023-07-01": 539691,
+        "2024-07-01": 544663,
+        "2025-07-01": 546829
+      },
+      "stateFips": "25",
+      "stateName": "Massachusetts"
+    },
+    "25025": {
+      "fips": "25025",
+      "name": "Suffolk County",
+      "population": {
+        "2020-07-01": 791372,
+        "2021-07-01": 777600,
+        "2022-07-01": 778090,
+        "2023-07-01": 784637,
+        "2024-07-01": 793535,
+        "2025-07-01": 791891
+      },
+      "stateFips": "25",
+      "stateName": "Massachusetts"
+    },
+    "25027": {
+      "fips": "25027",
+      "name": "Worcester County",
+      "population": {
+        "2020-07-01": 857028,
+        "2021-07-01": 862157,
+        "2022-07-01": 866439,
+        "2023-07-01": 874225,
+        "2024-07-01": 883722,
+        "2025-07-01": 888502
+      },
+      "stateFips": "25",
+      "stateName": "Massachusetts"
+    }
+  },
+  "countyCount": 14,
+  "geographyNote": "County-equivalent FIPS preserved. NYC five boroughs are county equivalents, not additive duplicate city rows. Historical estimates are Vintage 2025, not historic boundaries.",
+  "metric": {
+    "id": "population",
+    "scope": "resident population on July 1, Census PEP Vintage 2025",
+    "status": "official_estimate",
+    "unit": "people"
+  },
+  "observationCount": 90,
+  "periods": [
+    "2020-07-01",
+    "2021-07-01",
+    "2022-07-01",
+    "2023-07-01",
+    "2024-07-01",
+    "2025-07-01"
+  ],
+  "productionFeed": false,
+  "schema": "wealthatlas-us-population-state-candidate-v1",
+  "source": {
+    "citationPolicy": "https://www.census.gov/about/policies/citation.html",
+    "dataset": "CO-EST2025-ALLDATA",
+    "datasetPage": "https://www.census.gov/data/datasets/time-series/demo/popest/2020s-counties-total.html",
+    "organization": "U.S. Census Bureau",
+    "rawBytes": 2071735,
+    "rawSHA256": "4f5a499d851e2cb48fd7a5405e5a9235453a8a66933657aacd10df0e264f35d5",
+    "sourceUrl": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv",
+    "vintage": 2025
+  },
+  "state": {
+    "fips": "25",
+    "name": "Massachusetts",
+    "population": {
+      "2020-07-01": 6985320,
+      "2021-07-01": 6996721,
+      "2022-07-01": 7025465,
+      "2023-07-01": 7073479,
+      "2024-07-01": 7138560,
+      "2025-07-01": 7154084
+    },
+    "stateFips": "25",
+    "stateName": "Massachusetts"
+  },
+  "stateFips": "25"
+}

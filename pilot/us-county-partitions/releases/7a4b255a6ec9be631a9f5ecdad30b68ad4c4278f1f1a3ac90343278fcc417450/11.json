@@ -1,0 +1,62 @@
+{
+  "counties": {
+    "11001": {
+      "fips": "11001",
+      "name": "District of Columbia",
+      "population": {
+        "2020-07-01": 670958,
+        "2021-07-01": 669637,
+        "2022-07-01": 674501,
+        "2023-07-01": 682559,
+        "2024-07-01": 691310,
+        "2025-07-01": 693645
+      },
+      "stateFips": "11",
+      "stateName": "District of Columbia"
+    }
+  },
+  "countyCount": 1,
+  "geographyNote": "County-equivalent FIPS preserved. NYC five boroughs are county equivalents, not additive duplicate city rows. Historical estimates are Vintage 2025, not historic boundaries.",
+  "metric": {
+    "id": "population",
+    "scope": "resident population on July 1, Census PEP Vintage 2025",
+    "status": "official_estimate",
+    "unit": "people"
+  },
+  "observationCount": 12,
+  "periods": [
+    "2020-07-01",
+    "2021-07-01",
+    "2022-07-01",
+    "2023-07-01",
+    "2024-07-01",
+    "2025-07-01"
+  ],
+  "productionFeed": false,
+  "schema": "wealthatlas-us-population-state-candidate-v1",
+  "source": {
+    "citationPolicy": "https://www.census.gov/about/policies/citation.html",
+    "dataset": "CO-EST2025-ALLDATA",
+    "datasetPage": "https://www.census.gov/data/datasets/time-series/demo/popest/2020s-counties-total.html",
+    "organization": "U.S. Census Bureau",
+    "rawBytes": 2071735,
+    "rawSHA256": "4f5a499d851e2cb48fd7a5405e5a9235453a8a66933657aacd10df0e264f35d5",
+    "sourceUrl": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv",
+    "vintage": 2025
+  },
+  "state": {
+    "fips": "11",
+    "name": "District of Columbia",
+    "population": {
+      "2020-07-01": 670958,
+      "2021-07-01": 669637,
+      "2022-07-01": 674501,
+      "2023-07-01": 682559,
+      "2024-07-01": 691310,
+      "2025-07-01": 693645
+    },
+    "stateFips": "11",
+    "stateName": "District of Columbia"
+  },
+  "stateFips": "11"
+}

@@ -1,0 +1,244 @@
+{
+  "counties": {
+    "50001": {
+      "fips": "50001",
+      "name": "Addison County",
+      "population": {
+        "2020-07-01": 37362,
+        "2021-07-01": 37412,
+        "2022-07-01": 37590,
+        "2023-07-01": 37856,
+        "2024-07-01": 37956,
+        "2025-07-01": 38048
+      },
+      "stateFips": "50",
+      "stateName": "Vermont"
+    },
+    "50003": {
+      "fips": "50003",
+      "name": "Bennington County",
+      "population": {
+        "2020-07-01": 37318,
+        "2021-07-01": 37463,
+        "2022-07-01": 37346,
+        "2023-07-01": 37175,
+        "2024-07-01": 36985,
+        "2025-07-01": 36630
+      },
+      "stateFips": "50",
+      "stateName": "Vermont"
+    },
+    "50005": {
+      "fips": "50005",
+      "name": "Caledonia County",
+      "population": {
+        "2020-07-01": 30180,
+        "2021-07-01": 30466,
+        "2022-07-01": 30568,
+        "2023-07-01": 30617,
+        "2024-07-01": 30508,
+        "2025-07-01": 30414
+      },
+      "stateFips": "50",
+      "stateName": "Vermont"
+    },
+    "50007": {
+      "fips": "50007",
+      "name": "Chittenden County",
+      "population": {
+        "2020-07-01": 168412,
+        "2021-07-01": 169370,
+        "2022-07-01": 169727,
+        "2023-07-01": 169533,
+        "2024-07-01": 169667,
+        "2025-07-01": 169115
+      },
+      "stateFips": "50",
+      "stateName": "Vermont"
+    },
+    "50009": {
+      "fips": "50009",
+      "name": "Essex County",
+      "population": {
+        "2020-07-01": 5921,
+        "2021-07-01": 5974,
+        "2022-07-01": 5987,
+        "2023-07-01": 5978,
+        "2024-07-01": 6003,
+        "2025-07-01": 6051
+      },
+      "stateFips": "50",
+      "stateName": "Vermont"
+    },
+    "50011": {
+      "fips": "50011",
+      "name": "Franklin County",
+      "population": {
+        "2020-07-01": 50041,
+        "2021-07-01": 50424,
+        "2022-07-01": 50708,
+        "2023-07-01": 50871,
+        "2024-07-01": 51141,
+        "2025-07-01": 51177
+      },
+      "stateFips": "50",
+      "stateName": "Vermont"
+    },
+    "50013": {
+      "fips": "50013",
+      "name": "Grand Isle County",
+      "population": {
+        "2020-07-01": 7277,
+        "2021-07-01": 7425,
+        "2022-07-01": 7500,
+        "2023-07-01": 7492,
+        "2024-07-01": 7506,
+        "2025-07-01": 7511
+      },
+      "stateFips": "50",
+      "stateName": "Vermont"
+    },
+    "50015": {
+      "fips": "50015",
+      "name": "Lamoille County",
+      "population": {
+        "2020-07-01": 25927,
+        "2021-07-01": 26155,
+        "2022-07-01": 26141,
+        "2023-07-01": 26152,
+        "2024-07-01": 26149,
+        "2025-07-01": 26294
+      },
+      "stateFips": "50",
+      "stateName": "Vermont"
+    },
+    "50017": {
+      "fips": "50017",
+      "name": "Orange County",
+      "population": {
+        "2020-07-01": 29296,
+        "2021-07-01": 29638,
+        "2022-07-01": 29883,
+        "2023-07-01": 29907,
+        "2024-07-01": 30011,
+        "2025-07-01": 30002
+      },
+      "stateFips": "50",
+      "stateName": "Vermont"
+    },
+    "50019": {
+      "fips": "50019",
+      "name": "Orleans County",
+      "population": {
+        "2020-07-01": 27404,
+        "2021-07-01": 27602,
+        "2022-07-01": 27623,
+        "2023-07-01": 27684,
+        "2024-07-01": 27714,
+        "2025-07-01": 27600
+      },
+      "stateFips": "50",
+      "stateName": "Vermont"
+    },
+    "50021": {
+      "fips": "50021",
+      "name": "Rutland County",
+      "population": {
+        "2020-07-01": 60476,
+        "2021-07-01": 60739,
+        "2022-07-01": 60393,
+        "2023-07-01": 60356,
+        "2024-07-01": 60073,
+        "2025-07-01": 59653
+      },
+      "stateFips": "50",
+      "stateName": "Vermont"
+    },
+    "50023": {
+      "fips": "50023",
+      "name": "Washington County",
+      "population": {
+        "2020-07-01": 59766,
+        "2021-07-01": 60045,
+        "2022-07-01": 60145,
+        "2023-07-01": 60241,
+        "2024-07-01": 59821,
+        "2025-07-01": 59652
+      },
+      "stateFips": "50",
+      "stateName": "Vermont"
+    },
+    "50025": {
+      "fips": "50025",
+      "name": "Windham County",
+      "population": {
+        "2020-07-01": 45858,
+        "2021-07-01": 46168,
+        "2022-07-01": 45925,
+        "2023-07-01": 45923,
+        "2024-07-01": 45479,
+        "2025-07-01": 45204
+      },
+      "stateFips": "50",
+      "stateName": "Vermont"
+    },
+    "50027": {
+      "fips": "50027",
+      "name": "Windsor County",
+      "population": {
+        "2020-07-01": 57727,
+        "2021-07-01": 58357,
+        "2022-07-01": 58078,
+        "2023-07-01": 57937,
+        "2024-07-01": 57508,
+        "2025-07-01": 57312
+      },
+      "stateFips": "50",
+      "stateName": "Vermont"
+    }
+  },
+  "countyCount": 14,
+  "geographyNote": "County-equivalent FIPS preserved. NYC five boroughs are county equivalents, not additive duplicate city rows. Historical estimates are Vintage 2025, not historic boundaries.",
+  "metric": {
+    "id": "population",
+    "scope": "resident population on July 1, Census PEP Vintage 2025",
+    "status": "official_estimate",
+    "unit": "people"
+  },
+  "observationCount": 90,
+  "periods": [
+    "2020-07-01",
+    "2021-07-01",
+    "2022-07-01",
+    "2023-07-01",
+    "2024-07-01",
+    "2025-07-01"
+  ],
+  "productionFeed": false,
+  "schema": "wealthatlas-us-population-state-candidate-v1",
+  "source": {
+    "citationPolicy": "https://www.census.gov/about/policies/citation.html",
+    "dataset": "CO-EST2025-ALLDATA",
+    "datasetPage": "https://www.census.gov/data/datasets/time-series/demo/popest/2020s-counties-total.html",
+    "organization": "U.S. Census Bureau",
+    "rawBytes": 2071735,
+    "rawSHA256": "4f5a499d851e2cb48fd7a5405e5a9235453a8a66933657aacd10df0e264f35d5",
+    "sourceUrl": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv",
+    "vintage": 2025
+  },
+  "state": {
+    "fips": "50",
+    "name": "Vermont",
+    "population": {
+      "2020-07-01": 642965,
+      "2021-07-01": 647238,
+      "2022-07-01": 647614,
+      "2023-07-01": 647722,
+      "2024-07-01": 646521,
+      "2025-07-01": 644663
+    },
+    "stateFips": "50",
+    "stateName": "Vermont"
+  },
+  "stateFips": "50"
+}

@@ -1,0 +1,370 @@
+{
+  "counties": {
+    "56001": {
+      "fips": "56001",
+      "name": "Albany County",
+      "population": {
+        "2020-07-01": 37107,
+        "2021-07-01": 37851,
+        "2022-07-01": 38253,
+        "2023-07-01": 38337,
+        "2024-07-01": 38545,
+        "2025-07-01": 38558
+      },
+      "stateFips": "56",
+      "stateName": "Wyoming"
+    },
+    "56003": {
+      "fips": "56003",
+      "name": "Big Horn County",
+      "population": {
+        "2020-07-01": 11480,
+        "2021-07-01": 11644,
+        "2022-07-01": 11870,
+        "2023-07-01": 12034,
+        "2024-07-01": 12014,
+        "2025-07-01": 12024
+      },
+      "stateFips": "56",
+      "stateName": "Wyoming"
+    },
+    "56005": {
+      "fips": "56005",
+      "name": "Campbell County",
+      "population": {
+        "2020-07-01": 47146,
+        "2021-07-01": 46556,
+        "2022-07-01": 47058,
+        "2023-07-01": 47580,
+        "2024-07-01": 48092,
+        "2025-07-01": 48145
+      },
+      "stateFips": "56",
+      "stateName": "Wyoming"
+    },
+    "56007": {
+      "fips": "56007",
+      "name": "Carbon County",
+      "population": {
+        "2020-07-01": 14508,
+        "2021-07-01": 14720,
+        "2022-07-01": 14509,
+        "2023-07-01": 14293,
+        "2024-07-01": 14084,
+        "2025-07-01": 14013
+      },
+      "stateFips": "56",
+      "stateName": "Wyoming"
+    },
+    "56009": {
+      "fips": "56009",
+      "name": "Converse County",
+      "population": {
+        "2020-07-01": 13748,
+        "2021-07-01": 13671,
+        "2022-07-01": 13773,
+        "2023-07-01": 13873,
+        "2024-07-01": 13790,
+        "2025-07-01": 13824
+      },
+      "stateFips": "56",
+      "stateName": "Wyoming"
+    },
+    "56011": {
+      "fips": "56011",
+      "name": "Crook County",
+      "population": {
+        "2020-07-01": 7183,
+        "2021-07-01": 7311,
+        "2022-07-01": 7418,
+        "2023-07-01": 7591,
+        "2024-07-01": 7791,
+        "2025-07-01": 7852
+      },
+      "stateFips": "56",
+      "stateName": "Wyoming"
+    },
+    "56013": {
+      "fips": "56013",
+      "name": "Fremont County",
+      "population": {
+        "2020-07-01": 39192,
+        "2021-07-01": 39401,
+        "2022-07-01": 39519,
+        "2023-07-01": 39754,
+        "2024-07-01": 39664,
+        "2025-07-01": 39464
+      },
+      "stateFips": "56",
+      "stateName": "Wyoming"
+    },
+    "56015": {
+      "fips": "56015",
+      "name": "Goshen County",
+      "population": {
+        "2020-07-01": 12520,
+        "2021-07-01": 12571,
+        "2022-07-01": 12633,
+        "2023-07-01": 12664,
+        "2024-07-01": 12639,
+        "2025-07-01": 12640
+      },
+      "stateFips": "56",
+      "stateName": "Wyoming"
+    },
+    "56017": {
+      "fips": "56017",
+      "name": "Hot Springs County",
+      "population": {
+        "2020-07-01": 4621,
+        "2021-07-01": 4600,
+        "2022-07-01": 4612,
+        "2023-07-01": 4651,
+        "2024-07-01": 4606,
+        "2025-07-01": 4600
+      },
+      "stateFips": "56",
+      "stateName": "Wyoming"
+    },
+    "56019": {
+      "fips": "56019",
+      "name": "Johnson County",
+      "population": {
+        "2020-07-01": 8469,
+        "2021-07-01": 8631,
+        "2022-07-01": 8736,
+        "2023-07-01": 8799,
+        "2024-07-01": 8829,
+        "2025-07-01": 8908
+      },
+      "stateFips": "56",
+      "stateName": "Wyoming"
+    },
+    "56021": {
+      "fips": "56021",
+      "name": "Laramie County",
+      "population": {
+        "2020-07-01": 100727,
+        "2021-07-01": 100826,
+        "2022-07-01": 100806,
+        "2023-07-01": 100995,
+        "2024-07-01": 101687,
+        "2025-07-01": 102938
+      },
+      "stateFips": "56",
+      "stateName": "Wyoming"
+    },
+    "56023": {
+      "fips": "56023",
+      "name": "Lincoln County",
+      "population": {
+        "2020-07-01": 19654,
+        "2021-07-01": 20171,
+        "2022-07-01": 20674,
+        "2023-07-01": 20893,
+        "2024-07-01": 20988,
+        "2025-07-01": 21180
+      },
+      "stateFips": "56",
+      "stateName": "Wyoming"
+    },
+    "56025": {
+      "fips": "56025",
+      "name": "Natrona County",
+      "population": {
+        "2020-07-01": 80299,
+        "2021-07-01": 79665,
+        "2022-07-01": 79585,
+        "2023-07-01": 79976,
+        "2024-07-01": 80271,
+        "2025-07-01": 80526
+      },
+      "stateFips": "56",
+      "stateName": "Wyoming"
+    },
+    "56027": {
+      "fips": "56027",
+      "name": "Niobrara County",
+      "population": {
+        "2020-07-01": 2451,
+        "2021-07-01": 2415,
+        "2022-07-01": 2341,
+        "2023-07-01": 2320,
+        "2024-07-01": 2315,
+        "2025-07-01": 2341
+      },
+      "stateFips": "56",
+      "stateName": "Wyoming"
+    },
+    "56029": {
+      "fips": "56029",
+      "name": "Park County",
+      "population": {
+        "2020-07-01": 29670,
+        "2021-07-01": 30149,
+        "2022-07-01": 30526,
+        "2023-07-01": 30817,
+        "2024-07-01": 31107,
+        "2025-07-01": 31171
+      },
+      "stateFips": "56",
+      "stateName": "Wyoming"
+    },
+    "56031": {
+      "fips": "56031",
+      "name": "Platte County",
+      "population": {
+        "2020-07-01": 8632,
+        "2021-07-01": 8681,
+        "2022-07-01": 8653,
+        "2023-07-01": 8604,
+        "2024-07-01": 8563,
+        "2025-07-01": 8634
+      },
+      "stateFips": "56",
+      "stateName": "Wyoming"
+    },
+    "56033": {
+      "fips": "56033",
+      "name": "Sheridan County",
+      "population": {
+        "2020-07-01": 31006,
+        "2021-07-01": 31670,
+        "2022-07-01": 32050,
+        "2023-07-01": 32617,
+        "2024-07-01": 32933,
+        "2025-07-01": 33241
+      },
+      "stateFips": "56",
+      "stateName": "Wyoming"
+    },
+    "56035": {
+      "fips": "56035",
+      "name": "Sublette County",
+      "population": {
+        "2020-07-01": 8740,
+        "2021-07-01": 8722,
+        "2022-07-01": 8760,
+        "2023-07-01": 8968,
+        "2024-07-01": 8949,
+        "2025-07-01": 8929
+      },
+      "stateFips": "56",
+      "stateName": "Wyoming"
+    },
+    "56037": {
+      "fips": "56037",
+      "name": "Sweetwater County",
+      "population": {
+        "2020-07-01": 42194,
+        "2021-07-01": 41636,
+        "2022-07-01": 41319,
+        "2023-07-01": 41294,
+        "2024-07-01": 41350,
+        "2025-07-01": 41267
+      },
+      "stateFips": "56",
+      "stateName": "Wyoming"
+    },
+    "56039": {
+      "fips": "56039",
+      "name": "Teton County",
+      "population": {
+        "2020-07-01": 23381,
+        "2021-07-01": 23607,
+        "2022-07-01": 23324,
+        "2023-07-01": 23354,
+        "2024-07-01": 23345,
+        "2025-07-01": 23333
+      },
+      "stateFips": "56",
+      "stateName": "Wyoming"
+    },
+    "56041": {
+      "fips": "56041",
+      "name": "Uinta County",
+      "population": {
+        "2020-07-01": 20462,
+        "2021-07-01": 20691,
+        "2022-07-01": 20715,
+        "2023-07-01": 20693,
+        "2024-07-01": 20653,
+        "2025-07-01": 20728
+      },
+      "stateFips": "56",
+      "stateName": "Wyoming"
+    },
+    "56043": {
+      "fips": "56043",
+      "name": "Washakie County",
+      "population": {
+        "2020-07-01": 7659,
+        "2021-07-01": 7723,
+        "2022-07-01": 7738,
+        "2023-07-01": 7731,
+        "2024-07-01": 7637,
+        "2025-07-01": 7597
+      },
+      "stateFips": "56",
+      "stateName": "Wyoming"
+    },
+    "56045": {
+      "fips": "56045",
+      "name": "Weston County",
+      "population": {
+        "2020-07-01": 6820,
+        "2021-07-01": 6750,
+        "2022-07-01": 6870,
+        "2023-07-01": 6828,
+        "2024-07-01": 6870,
+        "2025-07-01": 6840
+      },
+      "stateFips": "56",
+      "stateName": "Wyoming"
+    }
+  },
+  "countyCount": 23,
+  "geographyNote": "County-equivalent FIPS preserved. NYC five boroughs are county equivalents, not additive duplicate city rows. Historical estimates are Vintage 2025, not historic boundaries.",
+  "metric": {
+    "id": "population",
+    "scope": "resident population on July 1, Census PEP Vintage 2025",
+    "status": "official_estimate",
+    "unit": "people"
+  },
+  "observationCount": 144,
+  "periods": [
+    "2020-07-01",
+    "2021-07-01",
+    "2022-07-01",
+    "2023-07-01",
+    "2024-07-01",
+    "2025-07-01"
+  ],
+  "productionFeed": false,
+  "schema": "wealthatlas-us-population-state-candidate-v1",
+  "source": {
+    "citationPolicy": "https://www.census.gov/about/policies/citation.html",
+    "dataset": "CO-EST2025-ALLDATA",
+    "datasetPage": "https://www.census.gov/data/datasets/time-series/demo/popest/2020s-counties-total.html",
+    "organization": "U.S. Census Bureau",
+    "rawBytes": 2071735,
+    "rawSHA256": "4f5a499d851e2cb48fd7a5405e5a9235453a8a66933657aacd10df0e264f35d5",
+    "sourceUrl": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv",
+    "vintage": 2025
+  },
+  "state": {
+    "fips": "56",
+    "name": "Wyoming",
+    "population": {
+      "2020-07-01": 577669,
+      "2021-07-01": 579662,
+      "2022-07-01": 581742,
+      "2023-07-01": 584666,
+      "2024-07-01": 586722,
+      "2025-07-01": 588753
+    },
+    "stateFips": "56",
+    "stateName": "Wyoming"
+  },
+  "stateFips": "56"
+}

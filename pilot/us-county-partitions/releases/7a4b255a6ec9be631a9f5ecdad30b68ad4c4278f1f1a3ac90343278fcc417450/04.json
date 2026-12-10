@@ -1,0 +1,258 @@
+{
+  "counties": {
+    "04001": {
+      "fips": "04001",
+      "name": "Apache County",
+      "population": {
+        "2020-07-01": 65913,
+        "2021-07-01": 65339,
+        "2022-07-01": 65361,
+        "2023-07-01": 65055,
+        "2024-07-01": 64695,
+        "2025-07-01": 64445
+      },
+      "stateFips": "04",
+      "stateName": "Arizona"
+    },
+    "04003": {
+      "fips": "04003",
+      "name": "Cochise County",
+      "population": {
+        "2020-07-01": 125527,
+        "2021-07-01": 126215,
+        "2022-07-01": 125418,
+        "2023-07-01": 124716,
+        "2024-07-01": 125199,
+        "2025-07-01": 126332
+      },
+      "stateFips": "04",
+      "stateName": "Arizona"
+    },
+    "04005": {
+      "fips": "04005",
+      "name": "Coconino County",
+      "population": {
+        "2020-07-01": 145182,
+        "2021-07-01": 142851,
+        "2022-07-01": 144078,
+        "2023-07-01": 144554,
+        "2024-07-01": 144658,
+        "2025-07-01": 144368
+      },
+      "stateFips": "04",
+      "stateName": "Arizona"
+    },
+    "04007": {
+      "fips": "04007",
+      "name": "Gila County",
+      "population": {
+        "2020-07-01": 53338,
+        "2021-07-01": 53522,
+        "2022-07-01": 53902,
+        "2023-07-01": 54040,
+        "2024-07-01": 54126,
+        "2025-07-01": 53801
+      },
+      "stateFips": "04",
+      "stateName": "Arizona"
+    },
+    "04009": {
+      "fips": "04009",
+      "name": "Graham County",
+      "population": {
+        "2020-07-01": 38626,
+        "2021-07-01": 38906,
+        "2022-07-01": 38784,
+        "2023-07-01": 39552,
+        "2024-07-01": 40239,
+        "2025-07-01": 40157
+      },
+      "stateFips": "04",
+      "stateName": "Arizona"
+    },
+    "04011": {
+      "fips": "04011",
+      "name": "Greenlee County",
+      "population": {
+        "2020-07-01": 9531,
+        "2021-07-01": 9398,
+        "2022-07-01": 9311,
+        "2023-07-01": 9356,
+        "2024-07-01": 9334,
+        "2025-07-01": 9312
+      },
+      "stateFips": "04",
+      "stateName": "Arizona"
+    },
+    "04012": {
+      "fips": "04012",
+      "name": "La Paz County",
+      "population": {
+        "2020-07-01": 16562,
+        "2021-07-01": 16358,
+        "2022-07-01": 16460,
+        "2023-07-01": 16615,
+        "2024-07-01": 16670,
+        "2025-07-01": 16711
+      },
+      "stateFips": "04",
+      "stateName": "Arizona"
+    },
+    "04013": {
+      "fips": "04013",
+      "name": "Maricopa County",
+      "population": {
+        "2020-07-01": 4445025,
+        "2021-07-01": 4500059,
+        "2022-07-01": 4559561,
+        "2023-07-01": 4601077,
+        "2024-07-01": 4654147,
+        "2025-07-01": 4689558
+      },
+      "stateFips": "04",
+      "stateName": "Arizona"
+    },
+    "04015": {
+      "fips": "04015",
+      "name": "Mohave County",
+      "population": {
+        "2020-07-01": 214167,
+        "2021-07-01": 217232,
+        "2022-07-01": 220791,
+        "2023-07-01": 223586,
+        "2024-07-01": 226262,
+        "2025-07-01": 228102
+      },
+      "stateFips": "04",
+      "stateName": "Arizona"
+    },
+    "04017": {
+      "fips": "04017",
+      "name": "Navajo County",
+      "population": {
+        "2020-07-01": 106748,
+        "2021-07-01": 107679,
+        "2022-07-01": 108671,
+        "2023-07-01": 109197,
+        "2024-07-01": 109563,
+        "2025-07-01": 109946
+      },
+      "stateFips": "04",
+      "stateName": "Arizona"
+    },
+    "04019": {
+      "fips": "04019",
+      "name": "Pima County",
+      "population": {
+        "2020-07-01": 1045245,
+        "2021-07-01": 1049271,
+        "2022-07-01": 1058224,
+        "2023-07-01": 1065239,
+        "2024-07-01": 1073456,
+        "2025-07-01": 1074685
+      },
+      "stateFips": "04",
+      "stateName": "Arizona"
+    },
+    "04021": {
+      "fips": "04021",
+      "name": "Pinal County",
+      "population": {
+        "2020-07-01": 430231,
+        "2021-07-01": 449128,
+        "2022-07-01": 465550,
+        "2023-07-01": 486554,
+        "2024-07-01": 515726,
+        "2025-07-01": 539380
+      },
+      "stateFips": "04",
+      "stateName": "Arizona"
+    },
+    "04023": {
+      "fips": "04023",
+      "name": "Santa Cruz County",
+      "population": {
+        "2020-07-01": 47711,
+        "2021-07-01": 47956,
+        "2022-07-01": 48600,
+        "2023-07-01": 49204,
+        "2024-07-01": 49765,
+        "2025-07-01": 50020
+      },
+      "stateFips": "04",
+      "stateName": "Arizona"
+    },
+    "04025": {
+      "fips": "04025",
+      "name": "Yavapai County",
+      "population": {
+        "2020-07-01": 237223,
+        "2021-07-01": 242454,
+        "2022-07-01": 246237,
+        "2023-07-01": 249100,
+        "2024-07-01": 251196,
+        "2025-07-01": 252552
+      },
+      "stateFips": "04",
+      "stateName": "Arizona"
+    },
+    "04027": {
+      "fips": "04027",
+      "name": "Yuma County",
+      "population": {
+        "2020-07-01": 205618,
+        "2021-07-01": 207654,
+        "2022-07-01": 209117,
+        "2023-07-01": 214228,
+        "2024-07-01": 221388,
+        "2025-07-01": 224449
+      },
+      "stateFips": "04",
+      "stateName": "Arizona"
+    }
+  },
+  "countyCount": 15,
+  "geographyNote": "County-equivalent FIPS preserved. NYC five boroughs are county equivalents, not additive duplicate city rows. Historical estimates are Vintage 2025, not historic boundaries.",
+  "metric": {
+    "id": "population",
+    "scope": "resident population on July 1, Census PEP Vintage 2025",
+    "status": "official_estimate",
+    "unit": "people"
+  },
+  "observationCount": 96,
+  "periods": [
+    "2020-07-01",
+    "2021-07-01",
+    "2022-07-01",
+    "2023-07-01",
+    "2024-07-01",
+    "2025-07-01"
+  ],
+  "productionFeed": false,
+  "schema": "wealthatlas-us-population-state-candidate-v1",
+  "source": {
+    "citationPolicy": "https://www.census.gov/about/policies/citation.html",
+    "dataset": "CO-EST2025-ALLDATA",
+    "datasetPage": "https://www.census.gov/data/datasets/time-series/demo/popest/2020s-counties-total.html",
+    "organization": "U.S. Census Bureau",
+    "rawBytes": 2071735,
+    "rawSHA256": "4f5a499d851e2cb48fd7a5405e5a9235453a8a66933657aacd10df0e264f35d5",
+    "sourceUrl": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv",
+    "vintage": 2025
+  },
+  "state": {
+    "fips": "04",
+    "name": "Arizona",
+    "population": {
+      "2020-07-01": 7186647,
+      "2021-07-01": 7274022,
+      "2022-07-01": 7370065,
+      "2023-07-01": 7452073,
+      "2024-07-01": 7556424,
+      "2025-07-01": 7623818
+    },
+    "stateFips": "04",
+    "stateName": "Arizona"
+  },
+  "stateFips": "04"
+}

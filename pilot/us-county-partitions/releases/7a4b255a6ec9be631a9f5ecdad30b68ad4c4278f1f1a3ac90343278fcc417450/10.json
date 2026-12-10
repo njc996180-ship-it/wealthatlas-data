@@ -1,0 +1,90 @@
+{
+  "counties": {
+    "10001": {
+      "fips": "10001",
+      "name": "Kent County",
+      "population": {
+        "2020-07-01": 182322,
+        "2021-07-01": 185132,
+        "2022-07-01": 187830,
+        "2023-07-01": 190241,
+        "2024-07-01": 192876,
+        "2025-07-01": 194786
+      },
+      "stateFips": "10",
+      "stateName": "Delaware"
+    },
+    "10003": {
+      "fips": "10003",
+      "name": "New Castle County",
+      "population": {
+        "2020-07-01": 570941,
+        "2021-07-01": 572097,
+        "2022-07-01": 575913,
+        "2023-07-01": 581067,
+        "2024-07-01": 586014,
+        "2025-07-01": 588026
+      },
+      "stateFips": "10",
+      "stateName": "Delaware"
+    },
+    "10005": {
+      "fips": "10005",
+      "name": "Sussex County",
+      "population": {
+        "2020-07-01": 238627,
+        "2021-07-01": 247901,
+        "2022-07-01": 256536,
+        "2023-07-01": 264046,
+        "2024-07-01": 271233,
+        "2025-07-01": 277140
+      },
+      "stateFips": "10",
+      "stateName": "Delaware"
+    }
+  },
+  "countyCount": 3,
+  "geographyNote": "County-equivalent FIPS preserved. NYC five boroughs are county equivalents, not additive duplicate city rows. Historical estimates are Vintage 2025, not historic boundaries.",
+  "metric": {
+    "id": "population",
+    "scope": "resident population on July 1, Census PEP Vintage 2025",
+    "status": "official_estimate",
+    "unit": "people"
+  },
+  "observationCount": 24,
+  "periods": [
+    "2020-07-01",
+    "2021-07-01",
+    "2022-07-01",
+    "2023-07-01",
+    "2024-07-01",
+    "2025-07-01"
+  ],
+  "productionFeed": false,
+  "schema": "wealthatlas-us-population-state-candidate-v1",
+  "source": {
+    "citationPolicy": "https://www.census.gov/about/policies/citation.html",
+    "dataset": "CO-EST2025-ALLDATA",
+    "datasetPage": "https://www.census.gov/data/datasets/time-series/demo/popest/2020s-counties-total.html",
+    "organization": "U.S. Census Bureau",
+    "rawBytes": 2071735,
+    "rawSHA256": "4f5a499d851e2cb48fd7a5405e5a9235453a8a66933657aacd10df0e264f35d5",
+    "sourceUrl": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv",
+    "vintage": 2025
+  },
+  "state": {
+    "fips": "10",
+    "name": "Delaware",
+    "population": {
+      "2020-07-01": 991890,
+      "2021-07-01": 1005130,
+      "2022-07-01": 1020279,
+      "2023-07-01": 1035354,
+      "2024-07-01": 1050123,
+      "2025-07-01": 1059952
+    },
+    "stateFips": "10",
+    "stateName": "Delaware"
+  },
+  "stateFips": "10"
+}
