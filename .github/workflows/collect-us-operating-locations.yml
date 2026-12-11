@@ -1,0 +1,42 @@
+name: Collect US nationwide operating-location evidence
+on:
+  push:
+    paths: ['pipeline/us_operating_locations.py', '.github/workflows/collect-us-operating-locations.yml']
+  workflow_dispatch:
+  schedule:
+    - cron: '20 5 15 * *'
+permissions:
+  contents: write
+concurrency:
+  group: us-operating-locations
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m pip install openpyxl
+      - name: Independently collect EIA, EPA and reuse FDIC
+        shell: bash
+        run: |
+          set +e
+          python pipeline/us_operating_locations.py eia & a=$!
+          python pipeline/us_operating_locations.py epa & b=$!
+          python pipeline/us_operating_locations.py fdic & c=$!
+          wait "$a"; aa=$?
+          wait "$b"; bb=$?
+          wait "$c"; cc=$?
+          echo "EIA=$aa EPA=$bb FDIC=$cc"
+          test "$aa" = 0 -o "$bb" = 0 -o "$cc" = 0
+      - name: Persist successful source candidates
+        if: always()
+        run: |
+          git config user.name 'wealthatlas-data-bot'
+          git config user.email 'wealthatlas-data-bot@users.noreply.github.com'
+          if [ -d pilot/us-operating-locations ]; then git add pilot/us-operating-locations; fi
+          if ! git diff --cached --quiet; then
+            git commit -m 'Archive observed national operating-location evidence'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
