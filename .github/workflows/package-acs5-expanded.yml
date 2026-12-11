@@ -1,0 +1,29 @@
+name: Package existing ACS for compatible signed update
+on:
+  push:
+    paths: ['pipeline/package_acs5_expanded.py','.github/workflows/package-acs5-expanded.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: us-expanded-package
+  cancel-in-progress: false
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python pipeline/package_acs5_expanded.py
+      - run: |
+          git config user.name wealthatlas-data-bot
+          git config user.email wealthatlas-data-bot@users.noreply.github.com
+          git add production/us-expanded pilot/acs5-2024/packaged-receipt.json
+          git diff --cached --quiet || git commit -m 'Prepare ACS five-year population and MOE compact objects'
+          git pull --rebase
+          git push
+      - uses: actions/upload-artifact@v4
+        with:
+          name: expanded-acs-sequence2
+          path: |
+            production/us-expanded/v1/
+            pilot/acs5-2024/packaged-receipt.json
