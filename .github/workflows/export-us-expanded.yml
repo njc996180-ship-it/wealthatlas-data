@@ -1,0 +1,20 @@
+name: Export existing signed US expanded edition
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/export-us-expanded.yml']
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 1a409f6ed976952ec9ccc7ae3b79633644b4a890
+          persist-credentials: false
+      - uses: actions/upload-artifact@v4
+        with:
+          name: us-expanded-signed-sequence1
+          path: production/us-expanded/v1/
+          if-no-files-found: error
