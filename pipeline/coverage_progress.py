@@ -42,5 +42,18 @@ def main():
         v['after']['population'].update(available=15980,official=15980,missing=0,percent=100)
     v['indexBefore']=index(v['before']);v['indexAfter']=index(v['after']);v['deltaPercentagePoints']=round(v['indexAfter']-v['indexBefore'],4)
     v['publishedSourceCoverage']={'sequence':d['sequence'],'manifestSHA256':d['manifestSHA256'],'numeric':d['numeric'],'ACSCompleteTables':out}
+    # Candidate-only evidence is not added to the seven published lenses.
+    candidate=R/'pilot/us-operating-locations'
+    if (candidate/'epa.json').exists():
+        f=read(candidate/'epa.json');cells=f['cells']
+        eligible=[(a,b,x) for a,b,x in cells if (a=='US' or a in target) and b!='92']
+        v['candidateFacilityCoverage']={'source':'ECHO FRS subset','classifiedCells':len(eligible),'threePlusFacilityCells':sum(x['facilityCount']>=3 for a,b,x in eligible),'geographies':len({a for a,b,x in eligible}),'denominator':v['detailed']['representativeSectorGeoCells']['denominator'],'note':'facility evidence only, not enterprise coverage'}
+    if (candidate/'eia-operators.json').exists():
+        v['candidateEIAOperators']=read(candidate/'eia-operators.json')['receipt']
+    if (candidate/'fdic.json').exists():
+        f=read(candidate/'fdic.json')['cells']
+        v['candidateFDIC']={'regions':len(f),'threePlusInstitutions':sum(x['institutions']>=3 for x in f.values()),'note':'candidate source-code joins; retain fixed published coverage until same app audit'}
+    if (R/'pilot/census-stc/2025-candidate.json').exists():
+        v['candidateStateTaxFY2025']=read(R/'pilot/census-stc/2025-candidate.json')['receipt']
     print(json.dumps(v,ensure_ascii=False,indent=2))
 if __name__=='__main__':main()

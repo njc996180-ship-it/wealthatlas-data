@@ -27,11 +27,14 @@ def geo(st,county):
     if s in {'02','09'}:return s,None
     keys=N.get((s,norm(county)),set()) | N.get((s,namekey(county)),set())
     return s,next(iter(keys)) if len(keys)==1 else None
-def download(src,p):
+def download(src,p,prior=None):
     u=URLS[src];h=hashlib.sha256();n=0
     with urlopen(Request(u,headers={'User-Agent':'WealthAtlas public statistics contact: https://github.com/njc996180-ship-it/wealthatlas-data'}),timeout=120) as r,p.open('wb') as f:
         if r.status!=200:raise ValueError(r.status)
         headers={k:r.headers.get(k) for k in ('Last-Modified','ETag','Content-Length')}
+        previous=(prior or {}).get('evidence',{}).get('headers',{})
+        if headers.get('ETag') and headers['ETag']==previous.get('ETag'):
+            return None
         while b:=r.read(1024*1024):
             n+=len(b)
             if n>1500000000:raise ValueError('download limit')
@@ -75,7 +78,7 @@ def eia(z):
         name,typ=utilities.get(uid,('', ''))
         # EIA entity type retained; only explicit investor-owned or commercial/industrial entities counted as enterprise.
         nt=norm(typ)
-        kind='enterprise' if nt in {'investorowned','investorownedutility','commercial','industrial','independentpowerproducer','ipp','wholesalepowermarketer'} else 'public_or_cooperative' if nt in {'municipal','municipality','politicalsubdivision','federal','state','cooperative','municipalutility'} else 'operator_unclassified'
+        kind={'I':'investor_owned_utility','Q':'independent_power_producer_or_qualifying_facility','M':'public_operator','P':'public_operator','F':'public_operator','S':'public_operator','C':'cooperative','COM':'commercial_or_industrial_host','IND':'commercial_or_industrial_host'}.get(typ.upper(),'unknown')
         out.append([k,str(r.get('plantname') or '').strip(),s,g,uid,name,typ,kind,str(r.get('county') or '')])
     if not out:raise ValueError('no national plants')
     return {'columns':['plantId','plantName','stateFIPS','countyFIPS','operatorId','operatorName','entityType','operatorKind','sourceCountyName'],'sector':'22','rows':out,'counts':dict(counts),'scope':'EIA-860 surveyed plant and reported utility/operator; not parent company, local GDP, or company ranking. Name joins are navigation evidence, not boundary equivalence.'}
@@ -126,7 +129,15 @@ def main():
         t=Path(t)
         if src=='fdic':d=fdic();e={}
         else:
-            e=download(src,t/'source.zip')
+            p=OUT/(src+'.json');prior=json.loads(p.read_text()) if p.exists() else None
+            e=download(src,t/'source.zip',prior)
+            if e is None:
+                print(src,'unchanged source ETag; reusing candidate',flush=True)
+                if src=='eia':
+                    for row in prior['rows']:
+                        row[7]={'I':'investor_owned_utility','Q':'independent_power_producer_or_qualifying_facility','M':'public_operator','P':'public_operator','F':'public_operator','S':'public_operator','C':'cooperative','COM':'commercial_or_industrial_host','IND':'commercial_or_industrial_host'}.get(row[6].upper(),'unknown')
+                    write(p,prior)
+                return
             with zipfile.ZipFile(t/'source.zip') as z:
                 d=eia(z) if src=='eia' else epa(z,t)
         d.update(schema='wealthatlas-operating-evidence-v1',source=src,evidence=e,productionReady=False)

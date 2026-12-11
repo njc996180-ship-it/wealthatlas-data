@@ -29,6 +29,9 @@ jobs:
           wait "$c"; cc=$?
           echo "EIA=$aa EPA=$bb FDIC=$cc"
           test "$aa" = 0 -o "$bb" = 0 -o "$cc" = 0
+      - name: Reuse fixed coverage audit and report candidate evidence separately
+        if: always()
+        run: python pipeline/coverage_progress.py > pilot/us-operating-locations/coverage-receipt.json
       - name: Persist successful source candidates
         if: always()
         run: |

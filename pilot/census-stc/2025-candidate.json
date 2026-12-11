@@ -2,7 +2,7 @@
   "schema": "wealthatlas-stc-candidate-v1",
   "source": "https://www2.census.gov/programs-surveys/stc/datasets/2025/FY2025-Flat-File.txt",
   "period": "FY2025",
-  "scope": "State government taxes only; US total and 50 states + DC. X not applicable; preserve distinction from reported zero. National total not added to states. Raw extracted text, not claimed byte-identical HTTP response. Unit pending independent data dictionary confirmation.",
+  "scope": "State government taxes only; US total and 50 states + DC. X not applicable; preserve distinction from reported zero. National total not added to states. Raw extracted text, not claimed byte-identical HTTP response. Unit pending independent data dictionary confirmation. National totals exactly reconcile with 50 states excluding DC in all 25 rows; DC retained separately.",
   "sourceMetadata": {
     "etag": null,
     "lastModified": null
@@ -1444,7 +1444,9 @@
     "items": 25,
     "numeric": 1179,
     "notApplicable": 121,
-    "maximumNationalStateSumDifferenceRawUnits": 3605177
+    "maximumNationalStateSumDifferenceRawUnits": 3605177,
+    "maximumNationalVs50StatesSumDifferenceRawUnits": 0,
+    "nationalExcludesDC": true
   },
   "productionReady": false
 }

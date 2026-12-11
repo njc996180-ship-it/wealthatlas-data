@@ -410,5 +410,54 @@
       "local wealth components",
       "all monetary instruments and holders"
     ]
+  },
+  "latestBatch": {
+    "baseApp": "3.1.19",
+    "baseData": "de360f315ceb7a5b77f0dacc365062774d01c228",
+    "collectionRun": 48885449059,
+    "collectionCommit": "a1a51b734fc0d8fb066629382e695d0a7ba35cf2",
+    "status": "new candidates saved; signed sequence 2 unchanged",
+    "newCandidateSources": {
+      "EPA": {
+        "scope": "ECHO FRS subset; facilities not enterprises",
+        "facilityRows": 3301019,
+        "classifiedRegionSectorCells": 41782,
+        "sha256": "a5e35048b32b30dc032f50d9aaff44a8ee6d634cbe2352fe4e0a24a2aa2c760a"
+      },
+      "EIA": {
+        "plants": 17349,
+        "countyMatched": 16877,
+        "sourceSHA256": "2b27929d26cc1da9ad6a530da1cac6718cd8496098ee560c4d47cfffd96d08ba",
+        "operatorAssociations": {
+          "regions": 2090,
+          "states": 51,
+          "counties": 2038,
+          "uniqueOperators": 5162,
+          "threePlus": 1000,
+          "investorOwnedThreePlus": 69
+        }
+      },
+      "FDIC": {
+        "regions": 3158,
+        "threePlusInstitutions": 2631,
+        "branches": 75545,
+        "scope": "reused existing data; not new source observations"
+      },
+      "STC": {
+        "regions": 52,
+        "items": 25,
+        "numeric": 1179,
+        "notApplicable": 121,
+        "maximumNationalStateSumDifferenceRawUnits": 3605177,
+        "maximumNationalVs50StatesSumDifferenceRawUnits": 0,
+        "nationalExcludesDC": true
+      }
+    },
+    "fixedIndex": 75.9401,
+    "deltaPercentagePointsPublished": 0,
+    "models": "existing code and GDP holdout retained; no defensible new estimates",
+    "automation": "new operating-locations monthly scheduled workflow ran successfully on push; unchanged ETag reuse added, not yet independently witnessed; signing remains manual",
+    "publication": "candidate files only, no APK or signed-index changes",
+    "next": "read coverage-receipt.json, inspect candidate geometry and registration compatibility; sign approved compatible additions; continue fiscal and model gaps"
   }
 }
