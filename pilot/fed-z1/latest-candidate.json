@@ -400,22 +400,22 @@
   "sources": [
     {
       "bytes": 124864,
-      "sha256": "c630c5d730e1f9caae5b2bcc83960c890594b43874afe506c3da1b39d01e937b",
+      "sha256": "18453b90799f3e3c4d9a97ee8d5e8a7d44c1410f8e9aac8eb5a5d06accb8a52c",
       "url": "https://www.federalreserve.gov/releases/z1/current/html/S1M_s.htm"
     },
     {
       "bytes": 131417,
-      "sha256": "14301ecb3fa1874c344cbbb7032da3238b8b478486a21e914f343bba206cc2bf",
+      "sha256": "50be53681c8dfb281fd9c5e80b68d54a54a90d71949e4972f1b1576f957ca3dd",
       "url": "https://www.federalreserve.gov/releases/z1/current/html/S11_s.htm"
     },
     {
       "bytes": 133516,
-      "sha256": "283866e529414372c3ec5fb74332e79ce76a6a701c716e77c29c564c868be346",
+      "sha256": "443398cef0b00a16a1ee998757cd127cb79b19046d364be2d1902bf02fde534f",
       "url": "https://www.federalreserve.gov/releases/z1/current/html/S13_s.htm"
     },
     {
       "bytes": 153229,
-      "sha256": "e1398f25f0baf80e9d13ffedb3442641c8899881c356a2e26c45b973b1d7ae5f",
+      "sha256": "91eee2c97d23d662a319b632b6606d6af96866abd46776caf3f9f8ee89e9043a",
       "url": "https://www.federalreserve.gov/releases/z1/current/html/S12_s.htm"
     }
   ]
