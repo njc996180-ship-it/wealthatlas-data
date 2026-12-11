@@ -6,15 +6,15 @@
   "previousDataHead": "a805c3c587decc4d27ed90f1992309983549cb75",
   "newSignedDataset": {
     "path": "production/us-expanded/v1/index.json",
-    "sequence": 1,
-    "minAppVersion": 83,
-    "observations": 80119,
-    "breakdown": {
-      "FedS1b": 315,
-      "FDICSOD": 19096,
-      "BEAAdvantage": 60708
-    },
-    "status": "signed and published; separate verification workflow; no current build82 client registration"
+    "sequence": 2,
+    "minAppVersion": 84,
+    "observations": 1054612,
+    "previousObservations": 80119,
+    "addedOfficialSurveyEstimates": 488988,
+    "addedMarginsOfError": 485505,
+    "missingMarginOfError": 3483,
+    "manifestSHA256": "b816f319bc23b1c0f2a559e0d989371e9ba36f432d5a1ecc1995442a33194242",
+    "status": "signed and published, independent CI 48884024648 passed; embedded in build 84; new phone acceptance pending"
   },
   "sourceReceipts": [
     "pilot/fdic-sod/2026/receipt.json",
@@ -51,14 +51,364 @@
   },
   "automation": {
     "collection": "FDIC and BEA/Fed workflows completed; schedules configured; cron execution not witnessed",
-    "ACS": "push/manual workflow completed",
-    "publication": "offline signature required; no private key in GitHub; new source adapter and compatibility test needed before app use"
+    "ACS": "4 existing tables packaged; no recollection; collector manual/push only",
+    "publication": "sequence2 signed, CI passed; build84 supports registered ACS sources; future compatible update no APK"
   },
   "next": [
-    "register new signed compact source in software only when separately authorized; bind FDIC and BEA geography through explicit crosswalk",
-    "package ACS five-year observations and preserve MOE",
-    "obtain independent market comparable equity valuation samples and region wealth components; validate actual models",
-    "expand nonbank institution relationships and international sources"
+    "Reuse fixed v1 target script and previous app evidence",
+    "Expand actual nonbank operating-location associations with bulk official data",
+    "Local net wealth and private-equity model calibration",
+    "Scheduled ACS acquisition and secure release"
   ],
-  "noAPK": true
+  "noAPK": true,
+  "previousSignedDataset": {
+    "path": "production/us-expanded/v1/index.json",
+    "sequence": 1,
+    "minAppVersion": 83,
+    "observations": 80119,
+    "breakdown": {
+      "FedS1b": 315,
+      "FDICSOD": 19096,
+      "BEAAdvantage": 60708
+    },
+    "status": "signed and published; separate verification workflow; no current build82 client registration"
+  },
+  "coverageProgress": {
+    "targetVersion": "v1",
+    "weights": "seven lenses each 1/7; freeze denominators",
+    "scope": "Fixed measurable US pilot targets, not all US companies/wealth. PEP 2025 1+51+3144; 88 original companies, 85 listed; wealth 2 slots/geo, GDP+20 sectors/geo, branch deposits/geo, total population+4 complete ACS tables/geo. NYC boroughs already county equivalents. Geographic source code association is not proof of identical boundaries.",
+    "before": {
+      "geography": {
+        "available": 3196,
+        "denominator": 3196,
+        "official": 3196,
+        "disclosedOrPublicMarket": 0,
+        "estimated": 0,
+        "missing": 0,
+        "percent": 100
+      },
+      "wealth": {
+        "available": 2,
+        "denominator": 6392,
+        "official": 2,
+        "disclosedOrPublicMarket": 0,
+        "estimated": 0,
+        "missing": 6390,
+        "percent": 0.0313
+      },
+      "production": {
+        "available": 47502,
+        "denominator": 67116,
+        "official": 47502,
+        "disclosedOrPublicMarket": 0,
+        "estimated": 0,
+        "missing": 19614,
+        "percent": 70.776
+      },
+      "enterprise": {
+        "available": 72,
+        "denominator": 88,
+        "official": 0,
+        "disclosedOrPublicMarket": 72,
+        "estimated": 0,
+        "missing": 16,
+        "percent": 81.8182
+      },
+      "market": {
+        "available": 69,
+        "denominator": 85,
+        "official": 0,
+        "disclosedOrPublicMarket": 69,
+        "estimated": 0,
+        "missing": 16,
+        "percent": 81.1765
+      },
+      "money": {
+        "available": 3125,
+        "denominator": 3196,
+        "official": 3125,
+        "disclosedOrPublicMarket": 0,
+        "estimated": 0,
+        "missing": 71,
+        "percent": 97.7785
+      },
+      "population": {
+        "available": 6787,
+        "denominator": 15980,
+        "official": 6787,
+        "disclosedOrPublicMarket": 0,
+        "estimated": 0,
+        "missing": 9193,
+        "percent": 42.4718
+      }
+    },
+    "after": {
+      "geography": {
+        "available": 3196,
+        "denominator": 3196,
+        "official": 3196,
+        "disclosedOrPublicMarket": 0,
+        "estimated": 0,
+        "missing": 0,
+        "percent": 100
+      },
+      "wealth": {
+        "available": 2,
+        "denominator": 6392,
+        "official": 2,
+        "disclosedOrPublicMarket": 0,
+        "estimated": 0,
+        "missing": 6390,
+        "percent": 0.0313
+      },
+      "production": {
+        "available": 47502,
+        "denominator": 67116,
+        "official": 47502,
+        "disclosedOrPublicMarket": 0,
+        "estimated": 0,
+        "missing": 19614,
+        "percent": 70.776
+      },
+      "enterprise": {
+        "available": 72,
+        "denominator": 88,
+        "official": 0,
+        "disclosedOrPublicMarket": 72,
+        "estimated": 0,
+        "missing": 16,
+        "percent": 81.8182
+      },
+      "market": {
+        "available": 69,
+        "denominator": 85,
+        "official": 0,
+        "disclosedOrPublicMarket": 69,
+        "estimated": 0,
+        "missing": 16,
+        "percent": 81.1765
+      },
+      "money": {
+        "available": 3125,
+        "denominator": 3196,
+        "official": 3125,
+        "disclosedOrPublicMarket": 0,
+        "estimated": 0,
+        "missing": 71,
+        "percent": 97.7785
+      },
+      "population": {
+        "available": 15980,
+        "denominator": 15980,
+        "official": 15980,
+        "disclosedOrPublicMarket": 0,
+        "estimated": 0,
+        "missing": 0,
+        "percent": 100
+      }
+    },
+    "indexBefore": 67.7217,
+    "indexAfter": 75.9401,
+    "deltaPercentagePoints": 8.2184,
+    "geographicSlots": {
+      "country": {
+        "available": 30,
+        "denominator": 30,
+        "official": 30,
+        "disclosedOrPublicMarket": 0,
+        "estimated": 0,
+        "missing": 0,
+        "percent": 100
+      },
+      "state": {
+        "available": 1428,
+        "denominator": 1530,
+        "official": 1428,
+        "disclosedOrPublicMarket": 0,
+        "estimated": 0,
+        "missing": 102,
+        "percent": 93.3333
+      },
+      "countyBefore": {
+        "available": 59154,
+        "denominator": 94320,
+        "official": 59154,
+        "disclosedOrPublicMarket": 0,
+        "estimated": 0,
+        "missing": 35166,
+        "percent": 62.7163
+      },
+      "county": {
+        "available": 68347,
+        "denominator": 94320,
+        "official": 68347,
+        "disclosedOrPublicMarket": 0,
+        "estimated": 0,
+        "missing": 25973,
+        "percent": 72.4629
+      },
+      "NYCBoroughs": {
+        "available": 132,
+        "denominator": 150,
+        "official": 132,
+        "disclosedOrPublicMarket": 0,
+        "estimated": 0,
+        "missing": 18,
+        "percent": 88
+      }
+    },
+    "detailed": {
+      "gdp": {
+        "available": 3015,
+        "denominator": 3196,
+        "official": 3015,
+        "disclosedOrPublicMarket": 0,
+        "estimated": 0,
+        "missing": 181,
+        "percent": 94.3367
+      },
+      "income": {
+        "available": 3015,
+        "denominator": 3196,
+        "official": 3015,
+        "disclosedOrPublicMarket": 0,
+        "estimated": 0,
+        "missing": 181,
+        "percent": 94.3367
+      },
+      "industryAny": {
+        "available": 3015,
+        "denominator": 3196,
+        "official": 3015,
+        "disclosedOrPublicMarket": 0,
+        "estimated": 0,
+        "missing": 181,
+        "percent": 94.3367
+      },
+      "specialization3plus": {
+        "available": 2735,
+        "denominator": 3196,
+        "official": 2735,
+        "disclosedOrPublicMarket": 0,
+        "estimated": 0,
+        "missing": 461,
+        "percent": 85.5757
+      },
+      "representativeBanks3plus": {
+        "available": 2613,
+        "denominator": 3196,
+        "official": 2613,
+        "disclosedOrPublicMarket": 0,
+        "estimated": 0,
+        "missing": 583,
+        "percent": 81.7584
+      },
+      "representativeSectorGeoCells": {
+        "available": 2613,
+        "denominator": 60724,
+        "official": 2613,
+        "disclosedOrPublicMarket": 0,
+        "estimated": 0,
+        "missing": 58111,
+        "percent": 4.3031
+      },
+      "fiscal2022": {
+        "available": 24814,
+        "denominator": 49264,
+        "official": 24814,
+        "disclosedOrPublicMarket": 0,
+        "estimated": 0,
+        "missing": 24450,
+        "percent": 50.3694
+      },
+      "tax2022": {
+        "available": 5175,
+        "denominator": 15395,
+        "official": 5175,
+        "disclosedOrPublicMarket": 0,
+        "estimated": 0,
+        "missing": 10220,
+        "percent": 33.6148
+      },
+      "fiscal2024Sample": {
+        "available": 7842,
+        "denominator": 10806,
+        "official": 7842,
+        "disclosedOrPublicMarket": 0,
+        "estimated": 0,
+        "missing": 2964,
+        "percent": 72.5708
+      },
+      "tax2024Sample": {
+        "available": 2960,
+        "denominator": 5403,
+        "official": 2960,
+        "disclosedOrPublicMarket": 0,
+        "estimated": 0,
+        "missing": 2443,
+        "percent": 54.7844
+      },
+      "signedIssuerStatements": {
+        "available": 13,
+        "denominator": 13,
+        "official": 0,
+        "disclosedOrPublicMarket": 13,
+        "estimated": 0,
+        "missing": 0,
+        "percent": 100
+      },
+      "fdicBankRawFields": {
+        "available": 17119,
+        "denominator": 17136,
+        "official": 17119,
+        "disclosedOrPublicMarket": 0,
+        "estimated": 0,
+        "missing": 17,
+        "percent": 99.9008
+      }
+    },
+    "appEvidence": {
+      "build": 84,
+      "registeredExpanded": 1054612,
+      "embeddedExpanded": 1054612,
+      "actualDevice": "not verified for build84",
+      "sourceArchiveFile": "file_00000000b4008206934bc7024254fd81",
+      "reportFile": "file_0000000092f48206a4be04e2ca3e5d17",
+      "script": "app/us_coverage.py",
+      "targets": "app/us_coverage_targets.json",
+      "report": "acceptance/us-coverage-v1.json",
+      "note": "program-generated old APK/new APK-equivalent asset counts, full source evidence in archive"
+    },
+    "models": {
+      "implemented": [
+        3,
+        3
+      ],
+      "realPredictiveValidation": [
+        1,
+        3
+      ]
+    },
+    "automation": {
+      "expandedSourcePeriodic": [
+        3,
+        7
+      ],
+      "signedNewACS": [
+        4,
+        4
+      ],
+      "publishedExpanded": [
+        1054612,
+        1054612
+      ],
+      "autoSigning": "manual secure signature; no private key in repo"
+    },
+    "unbounded": [
+      "all US companies and listed issues",
+      "subcounty geography",
+      "local wealth components",
+      "all monetary instruments and holders"
+    ]
+  }
 }
