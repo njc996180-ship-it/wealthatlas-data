@@ -1,0 +1,22 @@
+{
+  "schema": "wealthatlas-domain-source-policy-v1",
+  "notice": "Official aggregate public data; no personal records, no endorsement. Separate scopes, no repeated GDP addition.",
+  "sources": [
+    {
+      "dataset": "us-industry",
+      "policy": "https://www.bea.gov/help/faq/147"
+    },
+    {
+      "dataset": "us-dfa",
+      "policy": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "dataset": "us-debt",
+      "policy": "https://fiscaldata.treasury.gov/about-us/"
+    }
+  ],
+  "sequence": 1,
+  "sourceNumeric": 764448,
+  "knownOverlapExistingGDP": 18998,
+  "transport": "Content-addressed base64 of gzip parts; decoded SHA-256 and exact sizes pinned by original-key manifests."
+}
