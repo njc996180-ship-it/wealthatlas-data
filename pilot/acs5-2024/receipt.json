@@ -1,0 +1,58 @@
+[
+  {
+    "table": "B01001",
+    "numericValues": 156604,
+    "missing": 0,
+    "marginOfErrorValues": 153121,
+    "geographyCounts": {
+      "010": 1,
+      "040": 51,
+      "050": 3144
+    },
+    "sha256": "fa02e1ecf6ea409af0494a4b481310dc4276ab28263099a195e83bd9e93d33f2",
+    "sourceBytes": 200356282
+  },
+  {
+    "table": "B14001",
+    "numericValues": 31960,
+    "missing": 0,
+    "marginOfErrorValues": 31960,
+    "geographyCounts": {
+      "010": 1,
+      "040": 51,
+      "050": 3144
+    },
+    "sha256": "6fb42bfa0e0d1065eb040b956c9caf5dfa9a87dfa017e28997ed29382b678afb",
+    "sourceBytes": 27312329
+  },
+  {
+    "table": "B24080",
+    "numericValues": 67116,
+    "missing": 0,
+    "marginOfErrorValues": 67116,
+    "geographyCounts": {
+      "010": 1,
+      "040": 51,
+      "050": 3144
+    },
+    "sha256": "001ed47f81ec6fcbacb8b682c527badd37c791c7bf558243e868df1c6c8fa74a",
+    "sourceBytes": 84256627
+  },
+  {
+    "table": "C24010",
+    "numericValues": 233308,
+    "missing": 0,
+    "marginOfErrorValues": 233308,
+    "geographyCounts": {
+      "010": 1,
+      "040": 51,
+      "050": 3144
+    },
+    "sha256": "00467525c06314fc3c6ad7c491ec0af34cdf54a7a700dcc0d1a24f5996bde659",
+    "sourceBytes": 245510052
+  },
+  {
+    "table": "B25080",
+    "error": "AssertionError({'010': 1, '040': 49, '050': 733})"
+  }
+]
