@@ -1,0 +1,13 @@
+name: Verify signed expanded US dataset
+on:
+  workflow_dispatch:
+  push:
+    paths: ['production/us-expanded/v1/index.json', 'pipeline/verify_us_expanded.py']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python pipeline/verify_us_expanded.py

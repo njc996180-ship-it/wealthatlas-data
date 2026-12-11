@@ -1,0 +1,64 @@
+{
+  "schema": "wealthatlas-data-checkpoint-v1",
+  "date": "2026-12-12",
+  "scope": "US only; existing production and app untouched",
+  "baseSource": "999dae3c4e3b3b83f21839a5765e2e88a8f57e95",
+  "previousDataHead": "a805c3c587decc4d27ed90f1992309983549cb75",
+  "newSignedDataset": {
+    "path": "production/us-expanded/v1/index.json",
+    "sequence": 1,
+    "minAppVersion": 83,
+    "observations": 80119,
+    "breakdown": {
+      "FedS1b": 315,
+      "FDICSOD": 19096,
+      "BEAAdvantage": 60708
+    },
+    "status": "signed and published; separate verification workflow; no current build82 client registration"
+  },
+  "sourceReceipts": [
+    "pilot/fdic-sod/2026/receipt.json",
+    "pilot/fed-net-wealth/latest-candidate.json",
+    "pilot/us-derived/receipt.json",
+    "pilot/acs5-2024/receipt.json"
+  ],
+  "models": {
+    "gdp": "42 state source partitions, 2843 counties per test year, 5686 holdout predictions, 2024 WAPE 0.0124520551, 2025 WAPE 0.0123392399; no new missing-area estimates yet",
+    "industry": "LQ observed derivation, not estimation model",
+    "privateEquity": "guarded multi-method code; real peer holdout unavailable",
+    "localNetWealth": "guarded accounting code; Fed S1.b national identity reconciled; local estimates withheld"
+  },
+  "coverage": {
+    "FDIC": {
+      "states": 51,
+      "denominator": 51,
+      "countySourceCodes": 3108,
+      "branches": 75545
+    },
+    "BEA": {
+      "states": 51,
+      "countyOrArea": 3115,
+      "sourceGeographyDenominator": 3179,
+      "withThreeSpecialized": 2866
+    },
+    "ACS": {
+      "states": 51,
+      "countyEquivalent": 3144,
+      "tables": 4,
+      "observations": 488988,
+      "failed": "B25080 source geography completeness gate"
+    }
+  },
+  "automation": {
+    "collection": "FDIC and BEA/Fed workflows completed; schedules configured; cron execution not witnessed",
+    "ACS": "push/manual workflow completed",
+    "publication": "offline signature required; no private key in GitHub; new source adapter and compatibility test needed before app use"
+  },
+  "next": [
+    "register new signed compact source in software only when separately authorized; bind FDIC and BEA geography through explicit crosswalk",
+    "package ACS five-year observations and preserve MOE",
+    "obtain independent market comparable equity valuation samples and region wealth components; validate actual models",
+    "expand nonbank institution relationships and international sources"
+  ],
+  "noAPK": true
+}
