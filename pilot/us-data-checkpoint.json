@@ -416,13 +416,21 @@
     "baseData": "de360f315ceb7a5b77f0dacc365062774d01c228",
     "collectionRun": 48885449059,
     "collectionCommit": "a1a51b734fc0d8fb066629382e695d0a7ba35cf2",
-    "status": "new candidates saved; signed sequence 2 unchanged",
+    "status": "candidate source acquisition and coverage audit completed; signed production sequence 2 unchanged",
     "newCandidateSources": {
       "EPA": {
         "scope": "ECHO FRS subset; facilities not enterprises",
         "facilityRows": 3301019,
         "classifiedRegionSectorCells": 41782,
-        "sha256": "a5e35048b32b30dc032f50d9aaff44a8ee6d634cbe2352fe4e0a24a2aa2c760a"
+        "sha256": "a5e35048b32b30dc032f50d9aaff44a8ee6d634cbe2352fe4e0a24a2aa2c760a",
+        "fixedSectorEvidence": {
+          "source": "ECHO FRS subset",
+          "classifiedCells": 39447,
+          "threePlusFacilityCells": 28347,
+          "geographies": 3151,
+          "denominator": 60724,
+          "note": "facility evidence only, not enterprise coverage"
+        }
       },
       "EIA": {
         "plants": 17349,
@@ -456,8 +464,10 @@
     "fixedIndex": 75.9401,
     "deltaPercentagePointsPublished": 0,
     "models": "existing code and GDP holdout retained; no defensible new estimates",
-    "automation": "new operating-locations monthly scheduled workflow ran successfully on push; unchanged ETag reuse added, not yet independently witnessed; signing remains manual",
+    "automation": "EPA/EIA/FDIC push workflow verified; second run 48886216099 reused ETags without downloading unchanged source bodies; fixed coverage audit succeeded. Scheduled execution configured but not yet observed. EIA associations refreshed by same coverage program; signing remains manual.",
     "publication": "candidate files only, no APK or signed-index changes",
-    "next": "read coverage-receipt.json, inspect candidate geometry and registration compatibility; sign approved compatible additions; continue fiscal and model gaps"
+    "next": "Continue gaps: EPA organization/ownership evidence separate from facilities; validate and sign compatible source additions; county fiscal and GDP gaps; model validation. No APK rebuild for ordinary data.",
+    "coverageReceipt": "pilot/us-operating-locations/coverage-receipt.json",
+    "coverageAuditRun": 48886216099
   }
 }

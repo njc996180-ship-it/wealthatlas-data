@@ -13,6 +13,28 @@ def digest(b):return hashlib.sha256(b).hexdigest()
 def index(lenses):
     assert len(lenses)==7
     return round(float(sum(Fraction(v['available'],v['denominator']) for v in lenses.values())/7)*100,4)
+def summarize_eia(p,target):
+    raw=p.read_bytes();e=json.loads(raw);groups={};kind_counts=Counter()
+    kinds={'I':'investor_owned_utility','Q':'independent_power_producer_or_qualifying_facility','M':'public_operator','P':'public_operator','F':'public_operator','S':'public_operator','C':'cooperative','COM':'commercial_or_industrial_host','IND':'commercial_or_industrial_host'}
+    for row in e['rows']:
+        _,_,st,co,uid,name,typ,*_=row
+        kind=kinds.get(typ,'unknown');kind_counts[kind]+=1
+        if not uid or not name or typ not in ('I','Q'):continue
+        for g in ('US',st,co):
+            if g!='US' and g not in target:continue
+            group=groups.setdefault(g,{})
+            x=group.setdefault(uid,{'id':'EIA-'+uid,'name':name,'kind':kind,'reportedPlants':0})
+            x['reportedPlants']+=1
+    cells={}
+    for g,m in sorted(groups.items()):
+        items=list(m.values())
+        cells[g]={'operatorCount':len(items),'investorOwned':sum(x['kind']=='investor_owned_utility' for x in items),'examples':sorted(items,key=lambda x:x['id'])[:5]}
+    receipt={'regions':len(cells),'states':sum(g!='US' and len(g)==2 for g in cells),'counties':sum(len(g)==5 for g in cells),'uniqueOperators':cells.get('US',{}).get('operatorCount',0),'threePlus':sum(x['operatorCount']>=3 for x in cells.values()),'investorOwnedThreePlus':sum(x['investorOwned']>=3 for x in cells.values())}
+    summary={'schema':'wealthatlas-eia-operator-associations-v1','source':'EIA860','sourceSHA256':e['evidence']['sha256'],'sourceCandidateBlob':hashlib.sha1(('blob '+str(len(raw))+'\0').encode()+raw).hexdigest(),'period':2025,'scope':'I and Q are reported power operators, not verified active parent companies; no local GDP ranking; public operators, cooperatives, COM/IND hosts excluded from power-operator examples. Examples sorted by stable ID, not economic ranking.','kindCounts':dict(kind_counts),'cells':cells,'receipt':receipt,'productionReady':False}
+    output=p.parent/'eia-operators.json'
+    text=json.dumps(summary,ensure_ascii=False,separators=(',',':'))+'\n'
+    if not output.exists() or output.read_text()!=text:output.write_text(text)
+    return receipt
 def main():
     c=read(C);v=c['coverageProgress']
     d=json.loads(base64.b64decode(read(P/'index.json')['payload'],validate=True))
@@ -48,8 +70,8 @@ def main():
         f=read(candidate/'epa.json');cells=f['cells']
         eligible=[(a,b,x) for a,b,x in cells if (a=='US' or a in target) and b!='92']
         v['candidateFacilityCoverage']={'source':'ECHO FRS subset','classifiedCells':len(eligible),'threePlusFacilityCells':sum(x['facilityCount']>=3 for a,b,x in eligible),'geographies':len({a for a,b,x in eligible}),'denominator':v['detailed']['representativeSectorGeoCells']['denominator'],'note':'facility evidence only, not enterprise coverage'}
-    if (candidate/'eia-operators.json').exists():
-        v['candidateEIAOperators']=read(candidate/'eia-operators.json')['receipt']
+    if (candidate/'eia.json').exists():
+        v['candidateEIAOperators']=summarize_eia(candidate/'eia.json',target)
     if (candidate/'fdic.json').exists():
         f=read(candidate/'fdic.json')['cells']
         v['candidateFDIC']={'regions':len(f),'threePlusInstitutions':sum(x['institutions']>=3 for x in f.values()),'note':'candidate source-code joins; retain fixed published coverage until same app audit'}
