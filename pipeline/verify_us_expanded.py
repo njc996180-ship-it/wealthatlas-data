@@ -10,7 +10,7 @@ def main():
         t=Path(t);(t/'key.der').write_bytes(base64.b64decode(PUBLIC));(t/'payload').write_bytes(p);(t/'signature').write_bytes(sig)
         subprocess.run(['openssl','pkey','-pubin','-inform','DER','-in',str(t/'key.der'),'-out',str(t/'key.pem')],check=True)
         subprocess.run(['openssl','dgst','-sha256','-verify',str(t/'key.pem'),'-signature',str(t/'signature'),str(t/'payload')],check=True)
-    d=json.loads(p);assert d['dataset']=='us-expanded' and d['minAppVersion']==83
+    d=json.loads(p);assert d['dataset']=='us-expanded' and d['minAppVersion']>=83
     assert d['path']=='manifests/'+d['manifestSHA256']+'.json'
     b=(ROOT/d['path']).read_bytes();assert len(b)==d['manifestBytes'] and sha(b)==d['manifestSHA256']
     m=json.loads(b);assert m['schema']=='wealthatlas-compact-fact-shards-v1'
