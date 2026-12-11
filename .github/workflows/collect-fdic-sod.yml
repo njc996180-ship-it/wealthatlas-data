@@ -1,0 +1,34 @@
+name: Collect FDIC branch deposits and locations
+on:
+  push:
+    paths:
+      - 'pipeline/fdic_sod.py'
+      - '.github/workflows/collect-fdic-sod.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '23 4 8 * *'
+permissions:
+  contents: write
+concurrency:
+  group: fdic-sod-candidate
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 pipeline/fdic_sod.py
+      - name: Persist verified source candidates (not signed release)
+        if: always()
+        run: |
+          git config user.name 'wealthatlas-data-bot'
+          git config user.email 'wealthatlas-data-bot@users.noreply.github.com'
+          if [ -d pilot/fdic-sod ]; then
+            git add pilot/fdic-sod
+            if ! git diff --cached --quiet; then
+              git commit -m 'Archive FDIC branch data and coverage'
+              git pull --rebase origin main
+              git push origin HEAD:main
+            fi
+          fi
