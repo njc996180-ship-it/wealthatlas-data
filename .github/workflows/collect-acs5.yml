@@ -1,0 +1,21 @@
+name: Collect ACS five-year coverage
+on:
+  workflow_dispatch:
+  push:
+    paths: ['pipeline/acs5.py', '.github/workflows/collect-acs5.yml']
+permissions:
+  contents: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python pipeline/acs5.py
+      - run: |
+          git config user.name 'wealthatlas-data-bot'
+          git config user.email 'wealthatlas-data-bot@users.noreply.github.com'
+          git add pilot/acs5-2024
+          git diff --cached --quiet || git commit -m 'Archive Census ACS five-year source coverage'
+          git pull --rebase
+          git push

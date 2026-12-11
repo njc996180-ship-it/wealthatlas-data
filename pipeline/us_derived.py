@@ -28,6 +28,7 @@ def industry():
     return json.loads(raw),m
 # mutually exclusive broad NAICS sectors, not aggregate subtotals
 SECTORS={'3':'农林牧渔','6':'采矿与油气','10':'公用事业','11':'建筑','12':'制造业','34':'批发','35':'零售','36':'运输与仓储','45':'信息产业','51':'金融与保险','56':'房地产及租赁','60':'专业科技服务','64':'企业管理','65':'行政支持及废物管理','69':'教育服务','70':'医疗与社会援助','76':'艺术娱乐休闲','79':'住宿餐饮','82':'其他服务','83':'政府及政府企业'}
+STATES=set('01 02 04 05 06 08 09 10 11 12 13 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 44 45 46 47 48 49 50 51 53 54 55 56'.split())
 def advantages(d,m):
     codes={a[0]:i for i,a in enumerate(d['metrics'])};year=d['periods'][-1];idx=len(d['periods'])-1
     def val(geo,line):
@@ -37,6 +38,7 @@ def advantages(d,m):
     national=val('00000','1');assert national>0
     result=defaultdict(dict);counts=defaultdict(int)
     for geo,meta in d['geography'].items():
+        if geo!='00000' and geo[:2] not in STATES:continue
         total=val(geo,'1')
         if total is None or total<=0:continue
         items=[]
@@ -53,8 +55,10 @@ def advantages(d,m):
         group='US' if geo=='00000' else geo[:2]
         result[group][geo]={'geoId':meta[1],'sourceGeoId':geo,'sourceName':meta[0],'totalGDP':total*1000,'status':'official','sectorCoverage':len(items),'sectorDenominator':len(SECTORS),'sizeTop5':sorted(items,key=lambda x:(-x['value'],x['metricId']))[:5],'specializationTop5':strong}
     source={'provider':'BEA CAGDP2','period':year,'sourceURL':m['sourceURL'],'sourceSHA256':m['sourceSHA256'],'signedDataSHA256':m['dataSHA256'],'classification':d['classification'],'method':'local industry GDP / local total GDP divided by national same industry GDP / national total GDP. National share = local industry GDP / national industry GDP. Excludes withheld and negative values; no redistribution or estimates. LQ >= 1 and local share >= 1% is a descriptive specialization rule, not competitive performance. Source scope preserved; no crosswalk invented.'}
+    for old in (OUT/'advantages').glob('*.json'):
+        if old.stem not in result:old.unlink()
     for group,rows in result.items():save(OUT/'advantages'/f'{group}.json',{'schema':'wealthatlas-regional-advantage-v1','productionReady':False,'source':source,'regions':rows})
-    return {'coverage':dict(counts),'denominator':{'sourceGeographies':len(d['geography']),'stateOrDC':51,'sectorsPerRegion':20},'period':year,'source':source}
+    return {'coverage':dict(counts),'denominator':{'sourceGeographies':sum(k=='00000' or k[:2] in STATES for k in d['geography']),'stateOrDC':51,'sectorsPerRegion':20},'period':year,'source':source}
 def backtest():
     gd=load(ROOT/'pilot/regional-economy/CAGDP1/latest-candidate.json');inc=load(ROOT/'pilot/regional-economy/CAINC1/latest-candidate.json')
     g=gd['series']['gdp_current_usd']['regions'];i=inc['series']['personal_income_current_usd']['regions']
