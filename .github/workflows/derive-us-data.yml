@@ -1,0 +1,42 @@
+name: Derive regional advantages and validate estimation
+on:
+  push:
+    paths:
+      - 'pipeline/us_derived.py'
+      - 'pipeline/estimation.py'
+      - 'pipeline/fed_net_wealth.py'
+      - 'production/us-industry/v1/manifest.json'
+      - 'pilot/regional-economy/CAGDP1/latest-candidate.json'
+      - 'pilot/regional-economy/CAINC1/latest-candidate.json'
+      - '.github/workflows/derive-us-data.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '45 4 12 * *'
+permissions:
+  contents: write
+concurrency:
+  group: us-derived-data
+  cancel-in-progress: false
+jobs:
+  derive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 pipeline/us_derived.py
+      - name: Collect independent official Fed net wealth
+        continue-on-error: true
+        run: python3 pipeline/fed_net_wealth.py
+      - name: Persist actual candidate and validation
+        if: always()
+        run: |
+          git config user.name 'wealthatlas-data-bot'
+          git config user.email 'wealthatlas-data-bot@users.noreply.github.com'
+          for d in pilot/us-derived pilot/fed-net-wealth; do
+            if [ -d "$d" ]; then git add "$d"; fi
+          done
+          if ! git diff --cached --quiet; then
+            git commit -m 'Archive actual derived industry indicators and estimation validation'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

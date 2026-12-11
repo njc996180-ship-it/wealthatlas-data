@@ -27,7 +27,7 @@ def integer(v):
 def fetch_state(state,year):
     rows=[]; evidence=[];offset=0;seen=set();total=None
     while True:
-        query={'filters':f'YEAR:{year} AND STALPBR:{state}','fields':FIELDS,'limit':1000,'offset':offset,'sort_by':'UNINUMBR','sort_order':'ASC','format':'json'}
+        query={'filters':f'YEAR:{year} AND STALPBR:"{state}"','fields':FIELDS,'limit':1000,'offset':offset,'sort_by':'UNINUMBR','sort_order':'ASC','format':'json'}
         url=URL+'?'+urlencode(query)
         raw=get(url);j=json.loads(raw)
         n=int(j['meta']['total'])
@@ -65,10 +65,10 @@ def aggregate(state,rows,year):
         top=sorted(banks.values(),key=lambda b:(-b['branches'],b['id']))[:5]
         out[code]={'sourceArea':code,'branchCount':len(group),'institutions':len(banks),'reportedDepositsThousands':sum(r[4] for r in group if r[4] is not None),'missingDeposits':sum(r[4] is None for r in group),'representativeInstitutions':top}
     return {'schema':'wealthatlas-fdic-sod-candidate-v1','productionReady':False,'status':'official','period':f'{year}-06-30','state':state,'unit':'USD thousands','source':URL,'scope':'Deposits booked at reporting branches, not resident assets. FDIC certificate is institution ID, not listed parent; branch presence is operating location, not GDP contribution. County codes remain source namespace pending boundary review. Ranking by reported number of branches; no unsupported local GDP.','fields':['UNINUMBR','CERT','NAMEFULL','STCNTYBR','DEPSUMBR','BKMO'],'rows':rows,'groups':out}
-def run(year):
+def run(year,only=None):
     results={};errors={}
     with cf.ThreadPoolExecutor(max_workers=3) as pool:
-        jobs={pool.submit(fetch_state,s,year):s for s in STATES}
+        jobs={pool.submit(fetch_state,s,year):s for s in STATES if not only or s in only}
         for f in cf.as_completed(jobs):
             s=jobs[f]
             try:
@@ -89,5 +89,5 @@ def run(year):
     if not results:raise RuntimeError('all sources failed')
 if __name__=='__main__':
     import argparse
-    p=argparse.ArgumentParser();p.add_argument('--year',type=int,default=None);a=p.parse_args()
-    now=dt.date.today();year=a.year or (now.year if now.month>=10 else now.year-1);run(year)
+    p=argparse.ArgumentParser();p.add_argument('--year',type=int,default=None);p.add_argument('--only',nargs='+',choices=sorted(STATES));a=p.parse_args()
+    now=dt.date.today();year=a.year or (now.year if now.month>=10 else now.year-1);run(year,a.only)
