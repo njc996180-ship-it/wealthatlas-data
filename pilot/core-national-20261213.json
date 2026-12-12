@@ -1,0 +1,63 @@
+[
+  {
+    "iso": "FRA",
+    "name": "法国",
+    "currency": "EUR",
+    "period": "2025-12-31",
+    "scale": 1000000000,
+    "net": "20196",
+    "nf": "20292",
+    "ext": "-96",
+    "source": "https://www.insee.fr/fr/statistiques/9111734",
+    "locator": "Figure 5, total economy, INSEE / Banque de France, November 2026",
+    "status": "官方统计"
+  },
+  {
+    "iso": "JPN",
+    "name": "日本",
+    "currency": "JPY",
+    "period": "2024-12-31",
+    "scale": 1000000000000,
+    "net": "4549.5",
+    "nf": "4011.0",
+    "ext": "538.5",
+    "source": "https://www.esri.cao.go.jp/en/sna/data/kakuhou/files/2024/pdf/point_stock_en20260120.pdf",
+    "locator": "Table 1, PDF page 3, 2024 annual national accounts, Cabinet Office",
+    "status": "官方统计"
+  },
+  {
+    "iso": "GBR",
+    "name": "英国",
+    "currency": "GBP",
+    "period": "2025-12-31",
+    "scale": 1000000,
+    "net": "13508787",
+    "nf": "13569443",
+    "ext": "-60656",
+    "source": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/timeseries/cgda/bb",
+    "locator": "ONS Blue Book 2026 CGDA and NG2A; net financial calculated as B.90 - AN; https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/timeseries/ng2a/bb",
+    "status": "官方统计"
+  },
+  {
+    "iso": "KOR",
+    "name": "韩国",
+    "currency": "KRW",
+    "period": "2025-12-31",
+    "scale": 1000000000000,
+    "net": "24561.5",
+    "source": "https://www.bok.or.kr/eng/bbs/E0000634/view.do?menuNo=400423&nttId=11063048",
+    "locator": "BOK 2025 national balance sheet preliminary, published 2026-07-22; components not transcribed",
+    "status": "官方初步统计"
+  },
+  {
+    "iso": "AUS",
+    "name": "澳大利亚",
+    "currency": "AUD",
+    "period": "2026-06-30",
+    "scale": 1000000000000,
+    "net": "22.8",
+    "source": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-system-national-accounts/2025-26",
+    "locator": "ABS key statistics, 2025-26 financial year ending June 2026, published 2026-10-23; rounded to 0.1 trillion",
+    "status": "官方统计（公布值取整）"
+  }
+]

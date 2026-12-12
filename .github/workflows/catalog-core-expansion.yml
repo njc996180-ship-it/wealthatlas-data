@@ -1,0 +1,30 @@
+name: Core coverage additive staging
+on:
+  push:
+    paths: ['.github/workflows/catalog-core-expansion.yml','pipeline/catalog_core_expansion.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: catalogue-stage
+  cancel-in-progress: false
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - run: python pipeline/catalog_core_expansion.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: core-expansion
+          path: |
+            catalog-core-expansion-artifact
+            pilot/catalog-core-expansion-receipt.json
+      - run: |
+          git config user.name wealthatlas-data-bot
+          git config user.email wealthatlas-data-bot@users.noreply.github.com
+          git add production/catalog/v1/objects production/catalog/v1/manifests pilot/catalog-core-expansion-receipt.json
+          git diff --cached --quiet || git commit -m 'Stage additive core coverage catalogue; no index activation'
+          git pull --rebase origin main
+          git push origin HEAD:main
