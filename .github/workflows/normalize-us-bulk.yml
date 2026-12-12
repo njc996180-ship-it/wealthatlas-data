@@ -1,0 +1,25 @@
+name: Normalize observed US bulk candidates
+on:
+  push:
+    paths: ['pipeline/normalize_us_bulk.py', '.github/workflows/normalize-us-bulk.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: us-bulk-normalize
+  cancel-in-progress: false
+jobs:
+  normalize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: python pipeline/normalize_us_bulk.py
+      - name: Persist compact candidates
+        run: |
+          git config user.name 'wealthatlas-data-bot'
+          git config user.email 'wealthatlas-data-bot@users.noreply.github.com'
+          git add pilot/us-bulk-gaps/compact-candidate pilot/us-bulk-gaps/compact-receipt.json
+          git diff --cached --quiet || git commit -m 'Normalize nationwide official candidate facts into compact shards'
+          git pull --rebase origin main
+          git push origin HEAD:main
