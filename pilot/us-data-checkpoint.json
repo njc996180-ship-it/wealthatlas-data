@@ -54,12 +54,7 @@
     "ACS": "4 existing tables packaged; no recollection; collector manual/push only",
     "publication": "Original-key signed sequence4 active in v2; staged immutable shards, independent verification before activation; automatic signing not established."
   },
-  "next": [
-    "Prioritize household balance-sheet aggregates using verified SIPP microdata weighting, reference unit and top-coding limits; calibrate against published sample totals/medians and national sources. FHFA first-lien balances are not all liabilities; county estimates need independent validation.",
-    "Reuse verified fiscal compact bundle and TRI/FHFA candidates for one consolidated client compatibility and original-key signed release; retain sequence 5 until successful activation and scoped validation.",
-    "Complete private-equity peer holdout and frozen company missing slots using alternate sources; do not repeat SEC bulk 403 routes.",
-    "Replicate verified methods internationally; resolve WID dataset redistribution terms and register only compatible production data."
-  ],
+  "next": "Do not reacquire completed sources. Validate SIPP replicate-weight precision and official benchmarks, county-level household asset/liability model with independent county target and out-of-sample validation; keep household separate from social net wealth. Resolve market/share counts/rights; continue data-only releases using existing signed pipeline. Phone check new fiscal and association views when available.",
   "noAPK": false,
   "previousSignedDataset": {
     "path": "production/us-expanded/v1/index.json",
@@ -1451,52 +1446,71 @@
   },
   "latestReuseBatch": {
     "date": "2026-12-12",
-    "status": "candidate improvements; no production activation or APK change",
-    "baseProductionSequence": 5,
-    "baseAppVersion": "3.1.21",
-    "dataCommit": "a3eac486ed5b5dd77b948b0bb7adddb40c1614aa",
-    "model": {
-      "path": "pilot/us-wealth-model/mortgage-holdout-comparison.json",
-      "script": "pipeline/us_wealth_sector_reuse.mjs",
-      "stateUnits": 51,
-      "methods": 5,
-      "baselineWAPE": 0.1048120165253924,
-      "selectedWAPE": 0.0695782365805058,
-      "maxRelativeError": 0.22402579934362934,
-      "status": "leave-one-state-out model comparison only; selection optimism and scope mismatch remain; no independent county validation; no county wealth estimates released"
+    "baseApp": "3.1.21",
+    "newApp": "3.1.22",
+    "versionCode": 87,
+    "baseDataHead": "bc0f475e27d6df0b7a5892e72bc729826c1965e8",
+    "sourceHead": "03e5eab9d7c22aebb6f1ae7a9ad97a954d2224ac",
+    "status": "original-signed offline APK distributed to private project library; public online index remains sequence 5; device pending",
+    "fiscal": {
+      "newlyEmbeddedNumeric": 23433,
+      "metrics": 247,
+      "objects": 255,
+      "sources": {
+        "CensusGovFin2022ExtraTax": 8805,
+        "CensusGovFin2022LevelAgg": 4561,
+        "CensusGovFin2024ExtraTax": 5553,
+        "CensusGovFin2024LevelAgg": 4514
+      },
+      "source": "previous verified candidate, no reacquisition",
+      "validation": "all 247 real metric queries and directory membership checked offline with original data key; government units not county geographic totals; overlapping government levels cannot be added"
     },
     "industry": {
-      "path": "pilot/us-tri-parent/sector-representatives.json",
+      "source": "EPA TRI 2024 reported parent associations, not valuations or ownership claims",
+      "groups": 3369,
+      "countyGroups": 3117,
+      "stateGroups": 239,
+      "nationalGroups": 13,
+      "sourceCountyCodes": 2228,
+      "countyGroups3plus": 1296,
       "facilities": 15295,
       "parentLabels": 3915,
-      "countyCodes": 2228,
-      "countySectorCells": 3117,
-      "countySectorCellsAtLeast3Parents": 1296,
-      "countyCodesAtLeastOneSectorWith3Parents": 1213,
-      "status": "existing evidence regrouped to 20-sector classification; 13 sectors observed nationally; not new facility observations or ownership valuation"
+      "artifact": 16617080834,
+      "validation": "source association UI function test; Alaska/Connecticut county boundary guard; no claim all 2228 codes exactly match app geography"
+    },
+    "sipp": {
+      "workflow": 48974561883,
+      "artifact": 16617080834,
+      "path": "pilot/us-sipp-household/2024.json",
+      "sourceSHA256": "570798a6f512c8f82af311ee01a1668d178063c9076c18a05bc3a5a0039b67ed",
+      "sourceBytes": 88088487,
+      "period": "2024-12-31",
+      "sampleHouseholds": 13903,
+      "weightedHouseholds": 135326124.20203945,
+      "fields": 22,
+      "scopes": 52,
+      "aggregates": 1144,
+      "nationalAssetsUSD": 117179495006415.4,
+      "nationalLiabilitiesUSD": 17532559061144.21,
+      "nationalNetWorthUSD": 99646935945271.2,
+      "medianUSD": 202530,
+      "publishedMedianUSD": 204900,
+      "identitiesExact": 13903,
+      "method": "December reference-person ERELRPE 1/2, WPFINWGT",
+      "validation": "all national/state sums agree; national median differs -1.16%; effective sample size approx 11.59 to 1374 by state; no replicate-weight precision validation",
+      "status": "research preview only, not social net wealth, no county estimates, no fixed coverage credit"
     },
     "market": {
-      "missingSlots": 16,
-      "privateCandidates": 16,
-      "conflicting": 1,
-      "status": "private research; licensing and independent verification pending; no production addition",
-      "privatePath": "candidate/us-market/2026-12-11-missing-fixed.json"
+      "missingFrozenSamples": 16,
+      "status": "not published; prior provisional candidate amounts lack adequate independent source and redistribution evidence; do not treat as verified"
     },
-    "fiscal": {
-      "existingValues": 23433,
-      "existingObjects": 255,
-      "status": "archive restored and scope incompatibility located; four new source IDs require client compatibility and original signed release; no publication"
+    "fixedCoverage": {
+      "targetVersion": "v1",
+      "indexBefore": 75.9401,
+      "indexAfter": 75.9401,
+      "deltaPP": 0,
+      "reason": "new fiscal and operating-entity detail supplemental; SIPP household concept differs from all-sector social net wealth; frozen valuation and market samples unchanged"
     },
-    "wealth": {
-      "sippSource": "https://www.census.gov/data/datasets/2025/demo/sipp/2025-data.html",
-      "status": "2024 reference-year microdata source identified; bulk download and state totals not completed; no new wealth coverage"
-    },
-    "formalCoverageIndex": 75.9401,
-    "deltaPoints": 0,
-    "next": [
-      "Complete weighted SIPP household aggregate and independent validation, then county model with held-out geography",
-      "Consolidate four fiscal source contracts and TRI industry query adaptation into compatible signed release",
-      "Obtain redistributable price/share-count sources for missing listed slots; resolve conflicting quote; private-company valuations separately"
-    ]
+    "next": "Do not reacquire completed sources. Validate SIPP replicate-weight precision and official benchmarks, county-level household asset/liability model with independent county target and out-of-sample validation; keep household separate from social net wealth. Resolve market/share counts/rights; continue data-only releases using existing signed pipeline. Phone check new fiscal and association views when available."
   }
 }
