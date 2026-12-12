@@ -1,0 +1,29 @@
+name: Collect US bulk wealth industry and fiscal gaps
+on:
+  push:
+    paths: ['pipeline/us_bulk_gaps.py', '.github/workflows/collect-us-bulk-gaps.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: us-bulk-gaps
+  cancel-in-progress: false
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m pip install openpyxl
+      - run: python pipeline/us_bulk_gaps.py
+      - name: Save observed source candidates
+        if: always()
+        run: |
+          git config user.name 'wealthatlas-data-bot'
+          git config user.email 'wealthatlas-data-bot@users.noreply.github.com'
+          git add pilot/us-bulk-gaps
+          if ! git diff --cached --quiet; then
+            git commit -m 'Archive actual nationwide wealth, industry and fiscal sources'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
