@@ -1,0 +1,31 @@
+name: US core data focus
+on:
+  push:
+    paths: ['.github/workflows/us-core-focus.yml','pipeline/us_core_focus.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: catalogue-stage
+  cancel-in-progress: false
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python pipeline/us_core_focus.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: us-core-focus
+          path: |
+            us-core-focus-artifact
+            pilot/us-core-focus-receipt.json
+      - run: |
+          git config user.name wealthatlas-data-bot
+          git config user.email wealthatlas-data-bot@users.noreply.github.com
+          git add production/catalog/v1/objects production/catalog/v1/manifests pilot/us-core-focus-receipt.json
+          git diff --cached --quiet || git commit -m 'Stage US-only core work; no index activation'
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
