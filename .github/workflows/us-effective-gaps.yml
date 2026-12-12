@@ -1,0 +1,24 @@
+name: Targeted US wealth components and local tax gaps
+on:
+  push:
+    paths: ['pipeline/us_effective_gaps.py', '.github/workflows/us-effective-gaps.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: us-effective-gaps
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python pipeline/us_effective_gaps.py
+      - run: |
+          git config user.name 'wealthatlas-data-bot'
+          git config user.email 'wealthatlas-data-bot@users.noreply.github.com'
+          git add pilot/us-effective-gaps
+          git diff --cached --quiet || git commit -m 'Archive targeted housing asset components and additional local tax evidence'
+          git pull --rebase origin main
+          git push origin HEAD:main
