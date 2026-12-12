@@ -55,12 +55,12 @@
     "publication": "Original-key signed sequence4 active in v2; staged immutable shards, independent verification before activation; automatic signing not established."
   },
   "next": [
+    "Consume existing catalog sequence 2; next data-only expansion target frozen industry and enterprise/market gaps and independently reusable cross-economy wealth sources. No re-acquisition of this batch.",
     "Reuse active signed catalog for compatible future data-only releases. Do not recollect or rebuild this batch. Native device HTTPS and cache persistence check pending; prioritize remaining real coverage gaps.",
     "Replace weak aggregate-only county model with SIPP household-characteristic models and ACS matched household strata or PUMA microdata plus documented crosswalk. Validate on withheld state/year and independent county component evidence; do not rerun previous failed aggregate specifications unchanged.",
-    "Use state BRR precision results directly; prepare compatible publication for observed ACS income, Fed debt bands and pension records together, retaining source uncertainty and scope. Do not reacquire unchanged source data.",
     "Continue independent enterprise/market and BEA production gaps; do not count unverified quote candidates."
   ],
-  "noAPK": false,
+  "noAPK": true,
   "previousSignedDataset": {
     "path": "production/us-expanded/v1/index.json",
     "sequence": 1,
@@ -1717,5 +1717,110 @@
       "deltaPP": 0,
       "reason": "SIPP household estimates and WDI supplemental flows do not fill frozen all-sector US wealth or county-level industry targets; no change to denominators"
     }
+  },
+  "catalogExpansionBatch": {
+    "date": "2026-12-13 JST",
+    "status": "original-key signed cumulative catalogue sequence 2; production activation on same commit as this checkpoint; no APK change",
+    "stagingCommit": "db35b479f4625943b6ff98c82342958c966b8d1a",
+    "workflow": 48993985766,
+    "artifactId": 16624379775,
+    "index": "production/catalog/v1/index.json",
+    "sequence": 2,
+    "minAppVersion": 89,
+    "manifest": "5709be6c3fe72cd95aa414d373838b808382bb5100e4c6b272433701525f834e",
+    "numeric": 54783,
+    "rows": 55350,
+    "newCatalogNumeric": 49583,
+    "objects": 184,
+    "sources": 12,
+    "metrics": 64,
+    "bySource": {
+      "catalog:ACSIncome2024": {
+        "countries": 1,
+        "metrics": 6,
+        "numeric": 19176
+      },
+      "catalog:FedCountyDebtRanges": {
+        "countries": 1,
+        "metrics": 2,
+        "numeric": 11953
+      },
+      "catalog:PublicPensionUnits2025": {
+        "countries": 1,
+        "metrics": 9,
+        "numeric": 14254
+      },
+      "catalog:SIPP2024AssetDetail": {
+        "countries": 1,
+        "metrics": 16,
+        "numeric": 832
+      },
+      "catalog:SIPP2024WealthPrecision": {
+        "countries": 1,
+        "metrics": 24,
+        "numeric": 1248
+      },
+      "catalog:WDI:NE.GDI.FTOT.CD": {
+        "countries": 170,
+        "metrics": 1,
+        "numeric": 966
+      },
+      "catalog:WDI:NE.GDI.TOTL.CD": {
+        "countries": 175,
+        "metrics": 1,
+        "numeric": 995
+      },
+      "catalog:WDI:NV.AGR.TOTL.CD": {
+        "countries": 198,
+        "metrics": 1,
+        "numeric": 1126
+      },
+      "catalog:WDI:NV.IND.MANF.CD": {
+        "countries": 194,
+        "metrics": 1,
+        "numeric": 1068
+      },
+      "catalog:WDI:NV.IND.TOTL.CD": {
+        "countries": 201,
+        "metrics": 1,
+        "numeric": 1138
+      },
+      "catalog:WDI:NV.SRV.TOTL.CD": {
+        "countries": 201,
+        "metrics": 1,
+        "numeric": 1138
+      },
+      "catalog:WDI:NY.GNS.ICTR.CD": {
+        "countries": 163,
+        "metrics": 1,
+        "numeric": 889
+      }
+    },
+    "priorSequence": 1,
+    "oldCatalogEntriesPreserved": true,
+    "checks": {
+      "originalKeySignature": "pass",
+      "all184ReferencesHashAndRawHash": "pass",
+      "all101PeriodQueries": "pass",
+      "rows": 55350,
+      "numeric": 54783,
+      "refreshRequests": 2,
+      "rollbackRejected": true,
+      "transport": "actual staged files with existing v89 runtime, local transport; Android/live HTTPS not verified"
+    },
+    "fixedCoverage": {
+      "targetVersion": "v1",
+      "indexBefore": 75.9401,
+      "indexAfter": 75.9401,
+      "deltaPP": 0,
+      "reason": "new source-local income, debt ranges, household survey uncertainty, pension units and national WDI flows do not fill frozen US all-sector wealth, 2025 county GDP/industry or enterprise/market value slots; do not equate catalogue increments with project coverage"
+    },
+    "qualityNotes": [
+      "ACS 19176 numeric includes 9588 margins of error, BRR 1248 includes 936 uncertainty cells; no claim of unique observations across all older feeds",
+      "SIPP household not social wealth; high RSE visible",
+      "pension unit amounts with edit/source flags and weight, not residential assets; debt bands not balances; 567 open-bound nulls retained",
+      "WID candidate redistribution unconfirmed; 16 listed valuations withheld pending dated prices, correct share classes and rights"
+    ],
+    "next": "Consume existing catalog sequence 2; next data-only expansion target frozen industry and enterprise/market gaps and independently reusable cross-economy wealth sources. No re-acquisition of this batch."
   }
 }
