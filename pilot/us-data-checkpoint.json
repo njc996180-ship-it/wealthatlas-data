@@ -1448,5 +1448,55 @@
     "crossCountry": "Previous WID candidate retained; redistribution terms and production compatibility unresolved.",
     "formalCoverageIndex": 75.9401,
     "deltaPoints": 0
+  },
+  "latestReuseBatch": {
+    "date": "2026-12-12",
+    "status": "candidate improvements; no production activation or APK change",
+    "baseProductionSequence": 5,
+    "baseAppVersion": "3.1.21",
+    "dataCommit": "a3eac486ed5b5dd77b948b0bb7adddb40c1614aa",
+    "model": {
+      "path": "pilot/us-wealth-model/mortgage-holdout-comparison.json",
+      "script": "pipeline/us_wealth_sector_reuse.mjs",
+      "stateUnits": 51,
+      "methods": 5,
+      "baselineWAPE": 0.1048120165253924,
+      "selectedWAPE": 0.0695782365805058,
+      "maxRelativeError": 0.22402579934362934,
+      "status": "leave-one-state-out model comparison only; selection optimism and scope mismatch remain; no independent county validation; no county wealth estimates released"
+    },
+    "industry": {
+      "path": "pilot/us-tri-parent/sector-representatives.json",
+      "facilities": 15295,
+      "parentLabels": 3915,
+      "countyCodes": 2228,
+      "countySectorCells": 3117,
+      "countySectorCellsAtLeast3Parents": 1296,
+      "countyCodesAtLeastOneSectorWith3Parents": 1213,
+      "status": "existing evidence regrouped to 20-sector classification; 13 sectors observed nationally; not new facility observations or ownership valuation"
+    },
+    "market": {
+      "missingSlots": 16,
+      "privateCandidates": 16,
+      "conflicting": 1,
+      "status": "private research; licensing and independent verification pending; no production addition",
+      "privatePath": "candidate/us-market/2026-12-11-missing-fixed.json"
+    },
+    "fiscal": {
+      "existingValues": 23433,
+      "existingObjects": 255,
+      "status": "archive restored and scope incompatibility located; four new source IDs require client compatibility and original signed release; no publication"
+    },
+    "wealth": {
+      "sippSource": "https://www.census.gov/data/datasets/2025/demo/sipp/2025-data.html",
+      "status": "2024 reference-year microdata source identified; bulk download and state totals not completed; no new wealth coverage"
+    },
+    "formalCoverageIndex": 75.9401,
+    "deltaPoints": 0,
+    "next": [
+      "Complete weighted SIPP household aggregate and independent validation, then county model with held-out geography",
+      "Consolidate four fiscal source contracts and TRI industry query adaptation into compatible signed release",
+      "Obtain redistributable price/share-count sources for missing listed slots; resolve conflicting quote; private-company valuations separately"
+    ]
   }
 }
