@@ -24,7 +24,7 @@ for x in table('1 ENTITIES'):
  assert x['Entity Type']=='CON' and x['State']=='CA' and x['County Name'] in target
  assert x['Entity Name']==x['County Name'] and x['Entity ID'] not in entities
  entities[x['Entity ID']]=(target[x['County Name']],x['County Name'],x['Fiscal Year End'])
-assert len(entities)==57 and set(target.values())-set(x[0] for x in entities.values())=={'06023'}
+assert len(entities)==57 and set(target.values())-set(x[0] for x in entities.values())=={'06075'}
 audit_flags=defaultdict(set);bcu=defaultdict(set)
 for x in table('1 ENTITIES_BCU'):
  if x['Entity ID'] not in entities:continue
@@ -71,8 +71,8 @@ for g in sorted(used):
  n=pop['counties'][g]['name'];geo.append([s+':'+g,s,g,'county',s+':06',n,'US-'+g,'unpartitioned'])
  geo.append([s+':gov:'+g,s,'gov:'+g,'institution',s+':'+g,n+' government',None,'unpartitioned'])
 url=rec['audit']['california']['url']
-c.add(s,'加州县政府资产负债及基金余额（2024-25财年）',['wealth','assets','fiscal','geo'],['USA'],url,'2025-06-30',c.sha(b),'加州州审计长办公室FTR 2024-25原始政府单位财务报告（CC BY），保留审计来源及混合组成单位标志；政府基金为调整后权责发生制口径，经营性基金净头寸与基金余额、长期资产负债不可直接相加为政府净资产或地区财富；Humboldt未申报；NULL不补零。',geo,fields,rows)
-rec['audit']['california'].update({'countyGovernmentUnits':len(used),'denominator':58,'numeric':len(rows),'byMetric':dict(mcount),'accountingChecks':dict(checks),'rejected':rejected,'missingCounty':'06023','scope':'reported county government funds, not whole government or regional consolidated wealth'})
+c.add(s,'加州县政府资产负债及基金余额（2024-25财年）',['wealth','assets','fiscal','geo'],['USA'],url,'2025-06-30',c.sha(b),'加州州审计长办公室FTR 2024-25原始政府单位财务报告（CC BY），保留审计来源及混合组成单位标志；政府基金为调整后权责发生制口径，经营性基金净头寸与基金余额、长期资产负债不可直接相加为政府净资产或地区财富；San Francisco未包含于本县级工作簿；NULL不补零。',geo,fields,rows)
+rec['audit']['california'].update({'countyGovernmentUnits':len(used),'denominator':58,'numeric':len(rows),'byMetric':dict(mcount),'accountingChecks':dict(checks),'rejected':rejected,'missingCounty':'06075','scope':'reported county government funds, not whole government or regional consolidated wealth'})
 for k in ('metrics','releases','entries'):assert c.M[k][:len(orig[k])]==orig[k]
 for k in ('directories','catalog'):assert all(c.M[k][s]==x for s,x in orig[k].items())
 b=c.js(c.M);h=c.sha(b);(c.OUT/'manifests'/f'{h}.json').write_bytes(b)
