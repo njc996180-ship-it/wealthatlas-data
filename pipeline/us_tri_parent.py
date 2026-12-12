@@ -32,7 +32,7 @@ def main():
     p=ROOT/'pilot/us-effective-gaps/B25081.json';acs=json.loads(p.read_bytes())
     counties={g.split('US')[1] for g,v in acs['rows'] if g.startswith('050')}
     tr,c,te=get(TRI)
-    fields={k:field(c,*v) for k,v in {'year':['YEAR'],'id':['TRIFID','TRI FACILITY ID'],'frs':['FRS ID','FRS_ID'],'county':['COUNTY'],'state':['STATE'],'parent':['PARENT CO NAME'],'duns':['PARENT CO DB NUM'],'standard':['STANDARDIZED PARENT COMPANY NAME','STANDARDIZED PARENT CO NAME'],'federal':['FEDERAL FACILITY IND'],'naics':['PRIMARY NAICS']}.items()}
+    fields={k:field(c,*v) for k,v in {'year':['YEAR'],'id':['TRIFID','TRIFD','TRI FACILITY ID'],'frs':['FRS ID','FRS_ID'],'county':['COUNTY'],'state':['STATE','ST'],'parent':['PARENT CO NAME'],'duns':['PARENT CO DB NUM'],'standard':['STANDARDIZED PARENT COMPANY NAME','STANDARDIZED PARENT CO NAME','STANDARD PARENT CO NAME'],'federal':['FEDERAL FACILITY IND','FEDERAL FACILITY'],'naics':['PRIMARY NAICS']}.items()}
     rejected=Counter();facilities=defaultdict(dict);total=0
     missing={'','NA','N/A','NONE','NO PARENT COMPANY','NO PARENT','NOT APPLICABLE','NOT AVAILABLE','UNKNOWN','NULL','0'}
     for line,row in enumerate(tr,2):
