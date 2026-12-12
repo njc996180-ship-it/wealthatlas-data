@@ -50,7 +50,7 @@ for k,cs in sorted(cand.items()):
  for g,ps in cs:
   total=val(g,'1',2025)
   if total is not None and 0<ps[i]<=total and max(ps)/min(ps)<=1.25:
-   accepted[g].append((l,round(ps[i]),k,i,b[i]))
+   accepted[g].append((k[0],round(ps[i]),k,i,b[i]))
 s='catalog:BEACountyCoreEst2025';rows=[];used=set();ls=set()
 for g,items in sorted(accepted.items()):
  total=val(g,'1',2025);known=sum(val(g,l,2025) or 0 for l in SECTORS)
