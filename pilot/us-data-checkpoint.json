@@ -55,10 +55,10 @@
     "publication": "Original-key signed sequence4 active in v2; staged immutable shards, independent verification before activation; automatic signing not established."
   },
   "next": [
-    "Calibrate local wealth with actual mortgage principal balances, other nonfinancial assets and cross-region ownership; gross housing assets are not net wealth; do not fill missing local wealth without evidence.",
-    "Reuse original source archives and current compact packaging to stage all new candidates; one consolidated compatibility release only when worthwhile. Keep production sequence 4 until actual original-key signing, scoped client validation and atomic activation.",
-    "Use explicit EPA FRS organization/affiliation role evidence for nonbank representative companies; no facility-as-company or unverifiable parent valuation.",
-    "Private-equity holdout and missing valuation/market frozen samples remain open; do not repeat SEC bulk 403 routes."
+    "Prioritize household balance-sheet aggregates using verified SIPP microdata weighting, reference unit and top-coding limits; calibrate against published sample totals/medians and national sources. FHFA first-lien balances are not all liabilities; county estimates need independent validation.",
+    "Reuse verified fiscal compact bundle and TRI/FHFA candidates for one consolidated client compatibility and original-key signed release; retain sequence 5 until successful activation and scoped validation.",
+    "Complete private-equity peer holdout and frozen company missing slots using alternate sources; do not repeat SEC bulk 403 routes.",
+    "Replicate verified methods internationally; resolve WID dataset redistribution terms and register only compatible production data."
   ],
   "noAPK": false,
   "previousSignedDataset": {
@@ -995,5 +995,458 @@
       "status": "private research; currency normalization and redistribution review; no global production claim"
     },
     "next": "Reuse 2022/2024 fiscal archive; prioritize reproducible local net wealth component estimates with debt and ownership constraints, enterprise valuation and operating-entity evidence; extend cross-country wealth coverage after redistribution and source contract verification. No APK absent compatibility need."
+  },
+  "latestEvidenceBatch": {
+    "date": "2026-12-12",
+    "status": "validated source candidates; not signed production or device verified",
+    "baseProductionSequence": 5,
+    "baseAppVersion": "3.1.21",
+    "mortgage": {
+      "path": "pilot/us-mortgage-balance/receipt.json",
+      "run": 48970455877,
+      "numeric": 4056,
+      "latest": "2026Q2",
+      "states": 51,
+      "national": 1,
+      "scope": "FHFA NMDB aggregate survey statistics; 5% nationally representative first-lien closed-end residential mortgage sample; excludes important debt categories; geography is source geography",
+      "crossStateHoldout": {
+        "period": "2024Q4 versus ACS 2020-2024 housing with mortgages",
+        "inputSHA256": "98556f2415930cb2819b3bf1d77c3e8eb6ecca9316d61482ee4904747ebafa5e",
+        "predictions": [
+          {
+            "state": "AK",
+            "observed": "25900000000.0",
+            "predicted": "21940161284.57726743302824252",
+            "ratio": "0.4904322870780410786378505314",
+            "relativeError": "0.1528895256919973964081759645"
+          },
+          {
+            "state": "AL",
+            "observed": "127000000000",
+            "predicted": "109489701135.1477807377164927",
+            "ratio": "0.4898862665509511523428988865",
+            "relativeError": "0.1378763690145844036400276165"
+          },
+          {
+            "state": "AR",
+            "observed": "63000000000",
+            "predicted": "55398582422.60349706061463804",
+            "ratio": "0.4902855483852050151754352474",
+            "relativeError": "0.1206574218634365545934184438"
+          },
+          {
+            "state": "AZ",
+            "observed": "315500000000.0",
+            "predicted": "295209634975.8889421915248688",
+            "ratio": "0.4897742428135367967843197297",
+            "relativeError": "0.06431177503680208497139502758"
+          },
+          {
+            "state": "CA",
+            "observed": "2129600000000.0",
+            "predicted": "2566329413206.651902034667907",
+            "ratio": "0.5081900144883155943942378015",
+            "relativeError": "0.2050757950820115993776614890"
+          },
+          {
+            "state": "CO",
+            "observed": "353000000000",
+            "predicted": "348082884281.0201192209499773",
+            "ratio": "0.4903937132666509653516859295",
+            "relativeError": "0.01392950628606198520977343541"
+          },
+          {
+            "state": "CT",
+            "observed": "153400000000.0",
+            "predicted": "154180929309.6996405110468801",
+            "ratio": "0.4906233179823308767052452234",
+            "relativeError": "0.005090803844195831232378618644"
+          },
+          {
+            "state": "DC",
+            "observed": "47400000000.0",
+            "predicted": "44839740606.01961604482470273",
+            "ratio": "0.4904886836158981555834762404",
+            "relativeError": "0.05401391126540894420201049093"
+          },
+          {
+            "state": "DE",
+            "observed": "45300000000.0",
+            "predicted": "37424217576.71772863446161365",
+            "ratio": "0.4902744927578600057106167760",
+            "relativeError": "0.1738583316397852398573595221"
+          },
+          {
+            "state": "FL",
+            "observed": "855700000000.0",
+            "predicted": "770800832796.9930467466277456",
+            "ratio": "0.4871708085514276381374389437",
+            "relativeError": "0.09921604207433323974917874769"
+          },
+          {
+            "state": "GA",
+            "observed": "373600000000.0",
+            "predicted": "329007496873.0214697099387964",
+            "ratio": "0.4887949796660119829182015748",
+            "relativeError": "0.1193589484126834322539111445"
+          },
+          {
+            "state": "HI",
+            "observed": "73000000000",
+            "predicted": "94152667302.11040516282776371",
+            "ratio": "0.4914442042838800037429489311",
+            "relativeError": "0.2897625657823343172990104618"
+          },
+          {
+            "state": "IA",
+            "observed": "76100000000.0",
+            "predicted": "74186932801.47309933931948536",
+            "ratio": "0.4905147624515829257328820840",
+            "relativeError": "0.02513885937617477872116313587"
+          },
+          {
+            "state": "ID",
+            "observed": "78600000000.0",
+            "predicted": "79522682716.03078561814393699",
+            "ratio": "0.4906290299853763956517182426",
+            "relativeError": "0.01173896585280897733007553422"
+          },
+          {
+            "state": "IL",
+            "observed": "380700000000.0",
+            "predicted": "353779171050.5234518876205800",
+            "ratio": "0.4895070659525701059452742226",
+            "relativeError": "0.07071402403329799871914741266"
+          },
+          {
+            "state": "IN",
+            "observed": "173700000000.0",
+            "predicted": "164905622844.1991914891085504",
+            "ratio": "0.4902374776620993706657000175",
+            "relativeError": "0.05062969001612440132925417156"
+          },
+          {
+            "state": "KS",
+            "observed": "70100000000.0",
+            "predicted": "66834762196.89855331137007147",
+            "ratio": "0.4904602762645395740707461989",
+            "relativeError": "0.04657971188447142209172508602"
+          },
+          {
+            "state": "KY",
+            "observed": "95700000000.0",
+            "predicted": "94990484993.47963445874447719",
+            "ratio": "0.4905632600077553862661726656",
+            "relativeError": "0.007413949911393579323464188192"
+          },
+          {
+            "state": "LA",
+            "observed": "104600000000.0",
+            "predicted": "91372684660.03073013578551846",
+            "ratio": "0.4900588508688255914727691408",
+            "relativeError": "0.1264561695981765761397177967"
+          },
+          {
+            "state": "MA",
+            "observed": "356300000000.0",
+            "predicted": "388875854298.5194002202749400",
+            "ratio": "0.4919045055958681903208482278",
+            "relativeError": "0.09142816249935279320874246422"
+          },
+          {
+            "state": "MD",
+            "observed": "313200000000.0",
+            "predicted": "282304874762.6666028765027485",
+            "ratio": "0.4893469202947860417364826938",
+            "relativeError": "0.09864343945508747485152379151"
+          },
+          {
+            "state": "ME",
+            "observed": "44900000000.0",
+            "predicted": "47736411417.56233789672630681",
+            "ratio": "0.4907061443521797527455505783",
+            "relativeError": "0.06317174649359327164201128753"
+          },
+          {
+            "state": "MI",
+            "observed": "259100000000.0",
+            "predicted": "257749869276.1546717990827944",
+            "ratio": "0.4905374461735550329685404125",
+            "relativeError": "0.005210848027191540721409516017"
+          },
+          {
+            "state": "MN",
+            "observed": "208400000000.0",
+            "predicted": "205174044714.0587856931909805",
+            "ratio": "0.4904618591672962861538315577",
+            "relativeError": "0.01547963189031292853555191699"
+          },
+          {
+            "state": "MO",
+            "observed": "162400000000.0",
+            "predicted": "150869524906.1674871017092941",
+            "ratio": "0.4901272256395245777374867502",
+            "relativeError": "0.07100046240044650799440089840"
+          },
+          {
+            "state": "MS",
+            "observed": "52200000000.0",
+            "predicted": "49047351146.90856648142091337",
+            "ratio": "0.4904648130756257685912031687",
+            "relativeError": "0.06039557189830332411071047184"
+          },
+          {
+            "state": "MT",
+            "observed": "37800000000.0",
+            "predicted": "42661892425.77800270730262615",
+            "ratio": "0.4907877618172341122819533650",
+            "relativeError": "0.1286214927454498070714980463"
+          },
+          {
+            "state": "NC",
+            "observed": "374700000000.0",
+            "predicted": "334630391959.3290785367784461",
+            "ratio": "0.4889772313040939631259094642",
+            "relativeError": "0.1069378383791591178628811153"
+          },
+          {
+            "state": "ND",
+            "observed": "20600000000.0",
+            "predicted": "16867834148.16269322073753203",
+            "ratio": "0.4904414612356422299946314632",
+            "relativeError": "0.1811730996037527562748770859"
+          },
+          {
+            "state": "NE",
+            "observed": "50300000000.0",
+            "predicted": "46328936894.72456538172829658",
+            "ratio": "0.4904318347873294681371483922",
+            "relativeError": "0.07894757664563488306703187714"
+          },
+          {
+            "state": "NH",
+            "observed": "55000000000",
+            "predicted": "59231922630.66518488403146978",
+            "ratio": "0.4907623769641896408690528312",
+            "relativeError": "0.07694404783027608880057217782"
+          },
+          {
+            "state": "NJ",
+            "observed": "388500000000.0",
+            "predicted": "388325029880.4189508407692921",
+            "ratio": "0.4905847996807776429501376418",
+            "relativeError": "0.0004503735381751587110185531532"
+          },
+          {
+            "state": "NM",
+            "observed": "53500000000.0",
+            "predicted": "49660221140.23642831384472760",
+            "ratio": "0.4904371249318812019604887657",
+            "relativeError": "0.07177156747221629319916397009"
+          },
+          {
+            "state": "NV",
+            "observed": "140300000000.0",
+            "predicted": "120435938407.6102665086933499",
+            "ratio": "0.4897914208592947869447196772",
+            "relativeError": "0.1415827625972183427748157527"
+          },
+          {
+            "state": "NY",
+            "observed": "644400000000.0",
+            "predicted": "739918913631.2215985276312545",
+            "ratio": "0.4944408181678764227379393508",
+            "relativeError": "0.1482292266158001218616251622"
+          },
+          {
+            "state": "OH",
+            "observed": "272400000000.0",
+            "predicted": "272996715448.1578899844668508",
+            "ratio": "0.4906158950204043378324223529",
+            "relativeError": "0.002190585345660389076603710720"
+          },
+          {
+            "state": "OK",
+            "observed": "82300000000.0",
+            "predicted": "74709533668.67081426174819943",
+            "ratio": "0.4902859896694923402652168014",
+            "relativeError": "0.09222923853376896401278007983"
+          },
+          {
+            "state": "OR",
+            "observed": "185100000000.0",
+            "predicted": "195703581481.8434405086153782",
+            "ratio": "0.4910191251842494610262124010",
+            "relativeError": "0.05728569142000778232639318314"
+          },
+          {
+            "state": "PA",
+            "observed": "343100000000.0",
+            "predicted": "355805664233.7551216987862855",
+            "ratio": "0.4911038293433354374374411563",
+            "relativeError": "0.03703195637935039842257734043"
+          },
+          {
+            "state": "RI",
+            "observed": "42200000000.0",
+            "predicted": "44922875740.40560050139868323",
+            "ratio": "0.4907015693923923359667619951",
+            "relativeError": "0.06452312181055925358764652204"
+          },
+          {
+            "state": "SC",
+            "observed": "180200000000.0",
+            "predicted": "160396804151.5902006068962919",
+            "ratio": "0.4897938734657187129520713644",
+            "relativeError": "0.1098956484373462785410860605"
+          },
+          {
+            "state": "SD",
+            "observed": "23800000000.0",
+            "predicted": "22408813307.19076597221042295",
+            "ratio": "0.4905357918089381381428863522",
+            "relativeError": "0.05845322238694260620964609454"
+          },
+          {
+            "state": "TN",
+            "observed": "221300000000.0",
+            "predicted": "210427824656.0967894497136799",
+            "ratio": "0.4901537520579986173820329611",
+            "relativeError": "0.04912867304068328310115824718"
+          },
+          {
+            "state": "TX",
+            "observed": "893700000000.0",
+            "predicted": "753748723975.0306735494573668",
+            "ratio": "0.4849524645878357101460837903",
+            "relativeError": "0.1565976010126097420281331915"
+          },
+          {
+            "state": "UT",
+            "observed": "168300000000.0",
+            "predicted": "156178264268.5225949590657886",
+            "ratio": "0.4901034005855076495791186307",
+            "relativeError": "0.07202457356789901985106483304"
+          },
+          {
+            "state": "VA",
+            "observed": "414300000000.0",
+            "predicted": "379092144148.9196822145323915",
+            "ratio": "0.4891731373075703566325321793",
+            "relativeError": "0.08498154924228896400064592928"
+          },
+          {
+            "state": "VT",
+            "observed": "19200000000.0",
+            "predicted": "22682086458.43260660000595766",
+            "ratio": "0.4907321620535904046387984073",
+            "relativeError": "0.1813586697100315937503102948"
+          },
+          {
+            "state": "WA",
+            "observed": "413700000000.0",
+            "predicted": "455570884614.9429593046321919",
+            "ratio": "0.4922790520907268257955126636",
+            "relativeError": "0.1012107435700820867890553345"
+          },
+          {
+            "state": "WI",
+            "observed": "160000000000",
+            "predicted": "164816870605.3589303090870498",
+            "ratio": "0.4907859476472469177935549950",
+            "relativeError": "0.03010544128349331443179406125"
+          },
+          {
+            "state": "WV",
+            "observed": "31300000000.0",
+            "predicted": "29483915189.40875093437670985",
+            "ratio": "0.4905186703907964360374867120",
+            "relativeError": "0.0580218789326277656748655"
+          },
+          {
+            "state": "WY",
+            "observed": "20500000000.0",
+            "predicted": "20430594425.51433634888208587",
+            "ratio": "0.4905890534410130411196703453",
+            "relativeError": "0.003385637779788470786239713659"
+          }
+        ],
+        "wape": "0.1048120165254054631263228781",
+        "countyValidation": false,
+        "countyEstimatesPublished": 0
+      },
+      "maxStateNationalRelativeDifference": 0.00004022849786788961,
+      "countyModelValidated": false
+    },
+    "industryParent": {
+      "path": "pilot/us-tri-parent/receipt.json",
+      "run": 48970852576,
+      "failedInitialRun": 48970681533,
+      "correction": "Actual TRI CSV header aliases corrected; rerun passed.",
+      "schema": "wealthatlas-tri-parent-receipt-v1",
+      "year": 2024,
+      "scope": "Explicit facility-reported US parent and EPA-standardized label; RSEI v2.3.12 (RY2022) county crosswalk only for agreeing facility ID, state and county; excludes conflicts. Historical reporting evidence, not current ownership verification, headquarters, company valuation, or industry output. No individual contacts retained.",
+      "evidence": [
+        {
+          "url": "https://www.epa.gov/system/files/other-files/2024-03/facility_data_rsei_v2312.csv",
+          "sha256": "be17f7522910e654a61a00cc5d5fd65125ea2ed699f10203f58c62a0bd2fc58f",
+          "bytes": 28297182
+        },
+        {
+          "url": "https://data.epa.gov/efservice/downloads/tri/mv_tri_basic_download/2024_US/csv",
+          "sha256": "0bfb37efdf5ed5caedefb45314a68d41c466a8510b81dda554f88972b0b34434",
+          "bytes": 61023785
+        }
+      ],
+      "dictionary": "https://www.epa.gov/toxics-release-inventory-tri-program/tri-basic-data-files-calendar-years-1987-present",
+      "countyTargetSHA256": "aa66fa155cd7bdbb8e85a38091ed317551dbc6fd31ffb7455413e18e08e0df1a",
+      "inputForms": 78148,
+      "distinctFacilities": 15295,
+      "excludedConflictingFacilities": 74,
+      "rejectedForms": {
+        "no_explicit_parent": 13113,
+        "unmatched_or_ambiguous_county": 2661,
+        "federal_or_unknown": 1119
+      },
+      "parentLabels": 3915,
+      "geographyCoverage": {
+        "country": {
+          "any": 1,
+          "threePlus": 1
+        },
+        "state": {
+          "any": 50,
+          "threePlus": 49
+        },
+        "county": {
+          "any": 2228,
+          "threePlus": 1305
+        }
+      },
+      "geoIndustryCells": 8935,
+      "cellsWithThreePlus": 1837,
+      "countyIndustryCells": 7968,
+      "countyIndustryCellsWithThreePlus": 1159
+    },
+    "fiscalCompact": {
+      "fileId": "file_0000000087248211a988501e466b0ff3",
+      "libraryFileId": "libfile_e576348a8a2c8191807d49609124d199",
+      "sha256": "b8b83ac9508551cb0430c733e43ba8b933795c0b9fcb83f8d8635646420d996e",
+      "bytes": 676127,
+      "manifestSHA256": "2bd269128df16b4ecb0f11d19df1946466dba82a18950b12f509a319c727d1d9",
+      "numeric": 23433,
+      "metrics": 247,
+      "objects": 255,
+      "reusedExisting": true,
+      "sourceArchiveSHA256": "9956d86247cbc9d81cd4721fa57f39c07e16e8498af71ec753c59a64852e9aaf",
+      "readbackVerified": true,
+      "productionReady": false,
+      "blocker": "new source IDs/metric contracts require client compatibility and original-key signed release"
+    },
+    "wealthMethodFinding": "Existing SIPP 2024 state mean wealth/debt tables exclude top 1% and condition on asset/debt ownership; multiplying by household counts is invalid for complete totals. Next use 2025 SIPP public microdata reference-year 2024, documented reference-person and final weights, December residency and published benchmarks. Household net worth not social wealth.",
+    "valuation": "No new valuation evidence or validated holdout this batch.",
+    "crossCountry": "Previous WID candidate retained; redistribution terms and production compatibility unresolved.",
+    "formalCoverageIndex": 75.9401,
+    "deltaPoints": 0
   }
 }
