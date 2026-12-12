@@ -1,0 +1,24 @@
+name: Acquire verified industry parent associations
+on:
+  push:
+    paths: ['pipeline/us_tri_parent.py', '.github/workflows/us-tri-parent.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: us-tri-parent
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python pipeline/us_tri_parent.py
+      - run: |
+          git config user.name 'wealthatlas-data-bot'
+          git config user.email 'wealthatlas-data-bot@users.noreply.github.com'
+          git add pilot/us-tri-parent
+          git diff --cached --quiet || git commit -m 'Preserve explicit 2024 TRI parent-company and source county associations'
+          git pull --rebase origin main
+          git push origin HEAD:main
