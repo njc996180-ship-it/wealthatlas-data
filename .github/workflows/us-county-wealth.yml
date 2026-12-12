@@ -1,0 +1,26 @@
+name: County household component modeling
+on:
+  push:
+    paths: ['pipeline/us_county_wealth.py', '.github/workflows/us-county-wealth.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  collect:
+    strategy:
+      fail-fast: false
+      matrix:
+        task: [model, historical]
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m pip install pandas numpy pyreadr
+      - run: python pipeline/us_county_wealth.py ${{ matrix.task }}
+      - run: |
+          git config user.name 'wealthatlas-data-bot'
+          git config user.email 'wealthatlas-data-bot@users.noreply.github.com'
+          git add pilot/us-local-wealth
+          git diff --cached --quiet || git commit -m "Preserve county wealth ${{ matrix.task }} evidence"
+          git pull --rebase origin main
+          git push origin HEAD:main
