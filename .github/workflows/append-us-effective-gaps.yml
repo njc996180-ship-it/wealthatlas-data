@@ -1,0 +1,24 @@
+name: Stage collected housing and local tax facts
+on:
+  push:
+    paths: ['pipeline/append_us_effective_gaps.py', '.github/workflows/append-us-effective-gaps.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: us-expanded-v2
+  cancel-in-progress: false
+jobs:
+  append:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python pipeline/append_us_effective_gaps.py
+      - run: |
+          git config user.name 'wealthatlas-data-bot'
+          git config user.email 'wealthatlas-data-bot@users.noreply.github.com'
+          git add production/us-expanded/v2
+          git diff --cached --quiet || git commit -m 'Stage sequence 5 housing and fiscal facts without activation'
+          git pull --rebase origin main
+          git push origin HEAD:main
