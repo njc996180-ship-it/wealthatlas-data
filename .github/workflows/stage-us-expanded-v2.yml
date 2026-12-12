@@ -1,0 +1,24 @@
+name: Stage compatible US expanded compact release
+on:
+  push:
+    paths: ['pipeline/stage_us_expanded_v2.py', '.github/workflows/stage-us-expanded-v2.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: us-expanded-v2
+  cancel-in-progress: false
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python pipeline/stage_us_expanded_v2.py
+      - run: |
+          git config user.name 'wealthatlas-data-bot'
+          git config user.email 'wealthatlas-data-bot@users.noreply.github.com'
+          git add production/us-expanded/v2
+          git diff --cached --quiet || git commit -m 'Stage compatible sequence 3 immutable fact shards without activating index'
+          git pull --rebase origin main
+          git push origin HEAD:main
