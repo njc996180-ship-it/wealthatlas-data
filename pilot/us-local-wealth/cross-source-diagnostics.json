@@ -1,0 +1,556 @@
+{
+  "scope": "Exploratory diagnostics only: 2019 CountyPlus modeled historical reference is not ground truth; housing-unit vs household denominators differ; Fed 2024 ratio uses a different credit population and income definition from SIPP/ACS, interval agreement is not formal validation; FIPS overlap is not proof of boundary equivalence.",
+  "countyScenarios": 2846,
+  "matchedHistory": 2787,
+  "matchedDebt": 2589,
+  "withinPublishedRange": 295,
+  "rangeAgreementFraction": 0.11394360757049053,
+  "medianStateHistoryRankCorrelation": 0.16461998112439497,
+  "medianStateDebtRankCorrelation": 0.34998988387921415,
+  "negativeNet": 0,
+  "qualifiedStateCount": 32,
+  "qualifiedCountyCount": 2171,
+  "qualification": "state SIPP net-worth RSE <=20%; not a county uncertainty bound or production gate",
+  "states": [
+    {
+      "state": "01",
+      "counties": 67,
+      "stateInputRSE": 0.13711628884496116,
+      "lowStateSamplingError": true,
+      "historyMatches": 67,
+      "historyRankCorrelation": -0.11305770612179743,
+      "debtRangeMatches": 64,
+      "debtRankCorrelation": 0.3562328941751885,
+      "withinPublishedRange": 2
+    },
+    {
+      "state": "04",
+      "counties": 15,
+      "stateInputRSE": 0.16875738613613067,
+      "lowStateSamplingError": true,
+      "historyMatches": 15,
+      "historyRankCorrelation": 0.45357142857142857,
+      "debtRangeMatches": 14,
+      "debtRankCorrelation": 0.5954651581568435,
+      "withinPublishedRange": 6
+    },
+    {
+      "state": "05",
+      "counties": 75,
+      "stateInputRSE": 0.12349156644880221,
+      "lowStateSamplingError": true,
+      "historyMatches": 75,
+      "historyRankCorrelation": 0.1797724039829303,
+      "debtRangeMatches": 68,
+      "debtRankCorrelation": 0.23223723757340445,
+      "withinPublishedRange": 9
+    },
+    {
+      "state": "06",
+      "counties": 58,
+      "stateInputRSE": 0.05508476293452626,
+      "lowStateSamplingError": true,
+      "historyMatches": 57,
+      "historyRankCorrelation": 0.42396940627430646,
+      "debtRangeMatches": 52,
+      "debtRankCorrelation": 0.2825524276044573,
+      "withinPublishedRange": 1
+    },
+    {
+      "state": "08",
+      "counties": 64,
+      "stateInputRSE": 0.09593138861462837,
+      "lowStateSamplingError": true,
+      "historyMatches": 61,
+      "historyRankCorrelation": 0.391274457958752,
+      "debtRangeMatches": 58,
+      "debtRankCorrelation": 0.45035869969479075,
+      "withinPublishedRange": 6
+    },
+    {
+      "state": "10",
+      "counties": 3,
+      "stateInputRSE": 0.5584289622054279,
+      "lowStateSamplingError": false,
+      "historyMatches": 3,
+      "historyRankCorrelation": 1,
+      "debtRangeMatches": 3,
+      "debtRankCorrelation": 1,
+      "withinPublishedRange": 0
+    },
+    {
+      "state": "11",
+      "counties": 1,
+      "stateInputRSE": 0.34880508366669427,
+      "lowStateSamplingError": false,
+      "historyMatches": 0,
+      "historyRankCorrelation": null,
+      "debtRangeMatches": 1,
+      "debtRankCorrelation": null,
+      "withinPublishedRange": 0
+    },
+    {
+      "state": "12",
+      "counties": 67,
+      "stateInputRSE": 0.10951275638495578,
+      "lowStateSamplingError": true,
+      "historyMatches": 67,
+      "historyRankCorrelation": 0.5704365871178865,
+      "debtRangeMatches": 52,
+      "debtRankCorrelation": 0.15106063723786525,
+      "withinPublishedRange": 5
+    },
+    {
+      "state": "13",
+      "counties": 159,
+      "stateInputRSE": 0.13393210960725813,
+      "lowStateSamplingError": true,
+      "historyMatches": 154,
+      "historyRankCorrelation": -0.10038525674199299,
+      "debtRangeMatches": 129,
+      "debtRankCorrelation": 0.31800936987231054,
+      "withinPublishedRange": 12
+    },
+    {
+      "state": "16",
+      "counties": 44,
+      "stateInputRSE": 0.1663673066443264,
+      "lowStateSamplingError": true,
+      "historyMatches": 43,
+      "historyRankCorrelation": 0.17834491090305044,
+      "debtRangeMatches": 35,
+      "debtRankCorrelation": 0.35539607955800084,
+      "withinPublishedRange": 1
+    },
+    {
+      "state": "17",
+      "counties": 102,
+      "stateInputRSE": 0.09228012818713957,
+      "lowStateSamplingError": true,
+      "historyMatches": 102,
+      "historyRankCorrelation": -0.06659278149402605,
+      "debtRangeMatches": 96,
+      "debtRankCorrelation": 0.10775286350484299,
+      "withinPublishedRange": 12
+    },
+    {
+      "state": "18",
+      "counties": 92,
+      "stateInputRSE": 0.11274486159723052,
+      "lowStateSamplingError": true,
+      "historyMatches": 92,
+      "historyRankCorrelation": 0.17403634233928764,
+      "debtRangeMatches": 85,
+      "debtRankCorrelation": 0.2076894643477,
+      "withinPublishedRange": 5
+    },
+    {
+      "state": "19",
+      "counties": 99,
+      "stateInputRSE": 0.13165513141398594,
+      "lowStateSamplingError": true,
+      "historyMatches": 99,
+      "historyRankCorrelation": -0.0038095238095238095,
+      "debtRangeMatches": 96,
+      "debtRankCorrelation": 0.2599161359348415,
+      "withinPublishedRange": 27
+    },
+    {
+      "state": "20",
+      "counties": 105,
+      "stateInputRSE": 0.24870643074640106,
+      "lowStateSamplingError": false,
+      "historyMatches": 103,
+      "historyRankCorrelation": -0.1468062206211835,
+      "debtRangeMatches": 103,
+      "debtRankCorrelation": 0.24141670462050122,
+      "withinPublishedRange": 25
+    },
+    {
+      "state": "21",
+      "counties": 120,
+      "stateInputRSE": 0.19425987684522622,
+      "lowStateSamplingError": true,
+      "historyMatches": 117,
+      "historyRankCorrelation": 0.22234710545639827,
+      "debtRangeMatches": 106,
+      "debtRankCorrelation": 0.19352142856484653,
+      "withinPublishedRange": 13
+    },
+    {
+      "state": "22",
+      "counties": 64,
+      "stateInputRSE": 0.14313278776435118,
+      "lowStateSamplingError": true,
+      "historyMatches": 64,
+      "historyRankCorrelation": 0.24858058608058609,
+      "debtRangeMatches": 62,
+      "debtRankCorrelation": -0.22388157770642053,
+      "withinPublishedRange": 2
+    },
+    {
+      "state": "23",
+      "counties": 16,
+      "stateInputRSE": 0.2757771675641102,
+      "lowStateSamplingError": false,
+      "historyMatches": 16,
+      "historyRankCorrelation": 0.5705882352941176,
+      "debtRangeMatches": 16,
+      "debtRankCorrelation": 0.6178085090386979,
+      "withinPublishedRange": 0
+    },
+    {
+      "state": "24",
+      "counties": 24,
+      "stateInputRSE": 0.10128618708842527,
+      "lowStateSamplingError": true,
+      "historyMatches": 24,
+      "historyRankCorrelation": -0.21043478260869566,
+      "debtRangeMatches": 20,
+      "debtRankCorrelation": 0.7869635443383508,
+      "withinPublishedRange": 1
+    },
+    {
+      "state": "25",
+      "counties": 14,
+      "stateInputRSE": 0.10933580243469418,
+      "lowStateSamplingError": true,
+      "historyMatches": 14,
+      "historyRankCorrelation": 0.5384615384615384,
+      "debtRangeMatches": 14,
+      "debtRankCorrelation": 0.8530828526491362,
+      "withinPublishedRange": 1
+    },
+    {
+      "state": "26",
+      "counties": 83,
+      "stateInputRSE": 0.1461612123661894,
+      "lowStateSamplingError": true,
+      "historyMatches": 83,
+      "historyRankCorrelation": 0.12459594475462826,
+      "debtRangeMatches": 80,
+      "debtRankCorrelation": 0.40315460428543093,
+      "withinPublishedRange": 8
+    },
+    {
+      "state": "27",
+      "counties": 87,
+      "stateInputRSE": 0.13013413636945032,
+      "lowStateSamplingError": true,
+      "historyMatches": 86,
+      "historyRankCorrelation": -0.08261710458040473,
+      "debtRangeMatches": 85,
+      "debtRankCorrelation": 0.5226808938255445,
+      "withinPublishedRange": 8
+    },
+    {
+      "state": "28",
+      "counties": 82,
+      "stateInputRSE": 0.20251534538564867,
+      "lowStateSamplingError": false,
+      "historyMatches": 80,
+      "historyRankCorrelation": -0.09090482887951243,
+      "debtRangeMatches": 77,
+      "debtRankCorrelation": -0.07224772077035531,
+      "withinPublishedRange": 8
+    },
+    {
+      "state": "29",
+      "counties": 115,
+      "stateInputRSE": 0.21210184257880776,
+      "lowStateSamplingError": false,
+      "historyMatches": 115,
+      "historyRankCorrelation": -0.03298350824587706,
+      "debtRangeMatches": 100,
+      "debtRankCorrelation": 0.3303347735552433,
+      "withinPublishedRange": 3
+    },
+    {
+      "state": "30",
+      "counties": 56,
+      "stateInputRSE": 0.4091580121330523,
+      "lowStateSamplingError": false,
+      "historyMatches": 51,
+      "historyRankCorrelation": 0.15520361990950227,
+      "debtRangeMatches": 51,
+      "debtRankCorrelation": 0.24537145018814133,
+      "withinPublishedRange": 9
+    },
+    {
+      "state": "31",
+      "counties": 93,
+      "stateInputRSE": 0.29440891242122996,
+      "lowStateSamplingError": false,
+      "historyMatches": 79,
+      "historyRankCorrelation": -0.21285296981499513,
+      "debtRangeMatches": 89,
+      "debtRankCorrelation": 0.1677767789959507,
+      "withinPublishedRange": 16
+    },
+    {
+      "state": "32",
+      "counties": 17,
+      "stateInputRSE": 0.15580509141893192,
+      "lowStateSamplingError": true,
+      "historyMatches": 16,
+      "historyRankCorrelation": 0.4647058823529412,
+      "debtRangeMatches": 16,
+      "debtRankCorrelation": 0.5127137818238867,
+      "withinPublishedRange": 3
+    },
+    {
+      "state": "33",
+      "counties": 10,
+      "stateInputRSE": 0.21166240723144059,
+      "lowStateSamplingError": false,
+      "historyMatches": 10,
+      "historyRankCorrelation": -0.01818181818181818,
+      "debtRangeMatches": 10,
+      "debtRankCorrelation": 0.5111043545379567,
+      "withinPublishedRange": 0
+    },
+    {
+      "state": "34",
+      "counties": 21,
+      "stateInputRSE": 0.10043931580377326,
+      "lowStateSamplingError": true,
+      "historyMatches": 21,
+      "historyRankCorrelation": 0.5155844155844156,
+      "debtRangeMatches": 20,
+      "debtRankCorrelation": 0.6148284317747006,
+      "withinPublishedRange": 2
+    },
+    {
+      "state": "35",
+      "counties": 33,
+      "stateInputRSE": 0.8056652601036537,
+      "lowStateSamplingError": false,
+      "historyMatches": 32,
+      "historyRankCorrelation": 0.01466275659824047,
+      "debtRangeMatches": 32,
+      "debtRankCorrelation": 0.3445836882004274,
+      "withinPublishedRange": 5
+    },
+    {
+      "state": "36",
+      "counties": 62,
+      "stateInputRSE": 0.08030393609165597,
+      "lowStateSamplingError": true,
+      "historyMatches": 62,
+      "historyRankCorrelation": 0.5017501447961522,
+      "debtRangeMatches": 62,
+      "debtRankCorrelation": 0.664226060661961,
+      "withinPublishedRange": 3
+    },
+    {
+      "state": "37",
+      "counties": 100,
+      "stateInputRSE": 0.09926949101840088,
+      "lowStateSamplingError": true,
+      "historyMatches": 100,
+      "historyRankCorrelation": 0.22874287428742873,
+      "debtRangeMatches": 82,
+      "debtRankCorrelation": 0.45028810278953557,
+      "withinPublishedRange": 2
+    },
+    {
+      "state": "38",
+      "counties": 53,
+      "stateInputRSE": 0.5002589550871674,
+      "lowStateSamplingError": false,
+      "historyMatches": 49,
+      "historyRankCorrelation": -0.21612244897959185,
+      "debtRangeMatches": 53,
+      "debtRankCorrelation": 0.09161131564210062,
+      "withinPublishedRange": 10
+    },
+    {
+      "state": "39",
+      "counties": 88,
+      "stateInputRSE": 0.10791980380244029,
+      "lowStateSamplingError": true,
+      "historyMatches": 88,
+      "historyRankCorrelation": 0.1941812546229439,
+      "debtRangeMatches": 83,
+      "debtRankCorrelation": 0.28976203003858736,
+      "withinPublishedRange": 2
+    },
+    {
+      "state": "40",
+      "counties": 77,
+      "stateInputRSE": 0.15429371343061057,
+      "lowStateSamplingError": true,
+      "historyMatches": 76,
+      "historyRankCorrelation": 0.09935748462064252,
+      "debtRangeMatches": 71,
+      "debtRankCorrelation": 0.2782731927589823,
+      "withinPublishedRange": 10
+    },
+    {
+      "state": "41",
+      "counties": 36,
+      "stateInputRSE": 0.13100320610370642,
+      "lowStateSamplingError": true,
+      "historyMatches": 33,
+      "historyRankCorrelation": 0.3302139037433155,
+      "debtRangeMatches": 34,
+      "debtRankCorrelation": 0.718370526514001,
+      "withinPublishedRange": 1
+    },
+    {
+      "state": "42",
+      "counties": 67,
+      "stateInputRSE": 0.09719630334335336,
+      "lowStateSamplingError": true,
+      "historyMatches": 67,
+      "historyRankCorrelation": 0.13337058025381116,
+      "debtRangeMatches": 64,
+      "debtRankCorrelation": 0.48408890830041407,
+      "withinPublishedRange": 16
+    },
+    {
+      "state": "44",
+      "counties": 5,
+      "stateInputRSE": 0.35977835819939236,
+      "lowStateSamplingError": false,
+      "historyMatches": 5,
+      "historyRankCorrelation": 0.6,
+      "debtRangeMatches": 4,
+      "debtRankCorrelation": 0.31622776601683794,
+      "withinPublishedRange": 0
+    },
+    {
+      "state": "45",
+      "counties": 46,
+      "stateInputRSE": 0.14525002752227298,
+      "lowStateSamplingError": true,
+      "historyMatches": 46,
+      "historyRankCorrelation": 0.3039777983348751,
+      "debtRangeMatches": 43,
+      "debtRankCorrelation": 0.6619458198045066,
+      "withinPublishedRange": 4
+    },
+    {
+      "state": "46",
+      "counties": 66,
+      "stateInputRSE": 0.22215445445007903,
+      "lowStateSamplingError": false,
+      "historyMatches": 59,
+      "historyRankCorrelation": -0.09707773232028054,
+      "debtRangeMatches": 62,
+      "debtRankCorrelation": 0.31310881081431435,
+      "withinPublishedRange": 12
+    },
+    {
+      "state": "47",
+      "counties": 95,
+      "stateInputRSE": 0.08670133363844927,
+      "lowStateSamplingError": true,
+      "historyMatches": 95,
+      "historyRankCorrelation": 0.18096304591265397,
+      "debtRangeMatches": 81,
+      "debtRankCorrelation": 0.18819386992110526,
+      "withinPublishedRange": 3
+    },
+    {
+      "state": "49",
+      "counties": 29,
+      "stateInputRSE": 0.12588545797935133,
+      "lowStateSamplingError": true,
+      "historyMatches": 27,
+      "historyRankCorrelation": 0.12942612942612944,
+      "debtRangeMatches": 25,
+      "debtRankCorrelation": 0.6994429116091601,
+      "withinPublishedRange": 2
+    },
+    {
+      "state": "50",
+      "counties": 14,
+      "stateInputRSE": 0.3094721476734642,
+      "lowStateSamplingError": false,
+      "historyMatches": 14,
+      "historyRankCorrelation": 0.5252747252747253,
+      "debtRangeMatches": 13,
+      "debtRankCorrelation": 0.31322955928265933,
+      "withinPublishedRange": 0
+    },
+    {
+      "state": "51",
+      "counties": 133,
+      "stateInputRSE": 0.1273254468580737,
+      "lowStateSamplingError": true,
+      "historyMatches": 133,
+      "historyRankCorrelation": -0.06224176451984779,
+      "debtRangeMatches": 99,
+      "debtRankCorrelation": 0.38842289806076064,
+      "withinPublishedRange": 16
+    },
+    {
+      "state": "53",
+      "counties": 39,
+      "stateInputRSE": 0.1573733177070897,
+      "lowStateSamplingError": true,
+      "historyMatches": 38,
+      "historyRankCorrelation": 0.14104387788598316,
+      "debtRangeMatches": 35,
+      "debtRankCorrelation": 0.37391125675930587,
+      "withinPublishedRange": 6
+    },
+    {
+      "state": "54",
+      "counties": 55,
+      "stateInputRSE": 0.12401112532264101,
+      "lowStateSamplingError": true,
+      "historyMatches": 55,
+      "historyRankCorrelation": 0.00670995670995671,
+      "debtRangeMatches": 52,
+      "debtRankCorrelation": 0.33541970200186355,
+      "withinPublishedRange": 7
+    },
+    {
+      "state": "55",
+      "counties": 72,
+      "stateInputRSE": 0.12393811909248541,
+      "lowStateSamplingError": true,
+      "historyMatches": 71,
+      "historyRankCorrelation": -0.05107310529845741,
+      "debtRangeMatches": 69,
+      "debtRankCorrelation": 0.6114181911946072,
+      "withinPublishedRange": 11
+    },
+    {
+      "state": "56",
+      "counties": 23,
+      "stateInputRSE": 0.24228636858393302,
+      "lowStateSamplingError": false,
+      "historyMatches": 23,
+      "historyRankCorrelation": 0.30434782608695654,
+      "debtRangeMatches": 23,
+      "debtRankCorrelation": 0.38280319813895847,
+      "withinPublishedRange": 0
+    }
+  ],
+  "productionReady": false,
+  "inputs": [
+    {
+      "path": "pilot/us-local-wealth/2024-component-scenario.json",
+      "blob": "1aaafb9bd0078bb83fe34e7dee37228a1e846304"
+    },
+    {
+      "path": "pilot/us-local-wealth/acs-income-inputs.json",
+      "blob": "fc19e66ad3581c5feb70bc741d2d71fcb0884ec0"
+    },
+    {
+      "path": "pilot/us-local-wealth/countyplus-2019-reference.json",
+      "blob": "df4c733dd2f1ccd151e44705fcd2eb3daf08a0ea"
+    },
+    {
+      "path": "pilot/us-county-debt/latest-and-2024.json",
+      "blob": "5c834285d08888abc1f7dd5d9372c292dcb342d6"
+    },
+    {
+      "path": "pilot/us-sipp-household/2024-brr.json",
+      "blob": "ea2ac56c9252b2da0e7ed2c3ef46389a5080b289"
+    }
+  ]
+}
