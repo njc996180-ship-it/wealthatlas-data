@@ -54,7 +54,7 @@
     "ACS": "4 existing tables packaged; no recollection; collector manual/push only",
     "publication": "Original-key signed sequence4 active in v2; staged immutable shards, independent verification before activation; automatic signing not established."
   },
-  "next": "US remains highest priority. Consolidated regional net wealth still unidentified; distinguish reproducible asset components from full wealth. Seek complete public/business asset accounts and regional external claims or a defensible independently validated method. Current same-date company gaps 16; historical SEC is not current. Industry payroll proxy yielded 1 of 8125 candidates, do not repeat it unchanged. No China work or APK rebuild.",
+  "next": "US first. Stop unchanged aggregate proxy wealth models. Keep complete regional social net wealth missing unless ownership-resolved consolidated accounts or independent validation become available. Publish independently scoped mature components. Next prioritize directly sourced industry/GDP and the 16 current issuer valuation gaps; review remaining 40 branch-deposit gaps, no fabricated zero or APK rebuild.",
   "noAPK": true,
   "previousSignedDataset": {
     "path": "production/us-expanded/v1/index.json",
@@ -2393,5 +2393,70 @@
       "no live Android/HTTPS validation"
     ],
     "next": "US remains highest priority. Consolidated regional net wealth still unidentified; distinguish reproducible asset components from full wealth. Seek complete public/business asset accounts and regional external claims or a defensible independently validated method. Current same-date company gaps 16; historical SEC is not current. Industry payroll proxy yielded 1 of 8125 candidates, do not repeat it unchanged. No China work or APK rebuild."
+  },
+  "usWealthComponentsBatch": {
+    "date": "2026-12-13 JST",
+    "app": "3.1.25",
+    "versionCode": 90,
+    "sequence": 6,
+    "status": "signed data-only US component release; actual client release module local replay",
+    "stagingCommit": "138ffe75223cd1cd3c8ecd1a41b824fa0b68c47e",
+    "workflows": [
+      49011489056,
+      49011844305,
+      49012390073
+    ],
+    "artifactId": 16633051350,
+    "artifactSHA256": "ebf84b2d3854f3fcc419c24dd651525787832e65d9501ab3072eda0fd027f761",
+    "index": "production/catalog/v1/index.json",
+    "indexBlob": "1603cb1b135b1b5227db47b008f7c19cfdd84db1",
+    "manifest": "46bdbc364aa8b1950ee4d5d4df315a130f1a4ba2fc6f41cab5e465248b570fbf",
+    "numeric": 62872,
+    "rows": 63439,
+    "newNumeric": 1230,
+    "objects": 291,
+    "metrics": 136,
+    "sources": 31,
+    "receipt": "pilot/us-wealth-components-receipt.json",
+    "checks": {
+      "originalSignature": true,
+      "all291ObjectHashes": true,
+      "clientLatestPeriodQueries": 16,
+      "clientLatestPeriodRows": 876,
+      "localTransport": true,
+      "realAndroidHTTPS": false,
+      "californiaFundIdentity": 57
+    },
+    "coverage": {
+      "targetVersion": "v1",
+      "primaryBefore": 76.7163,
+      "primaryAfter": 76.7163,
+      "netWealthSlotsAdded": 0,
+      "branchDepositAdditionalQueryable": 31,
+      "branchDepositQueryable": {
+        "available": 3156,
+        "denominator": 3196,
+        "missing": 40,
+        "percent": 98.7484
+      },
+      "extendedQueryableIndex": 76.8549,
+      "scope": "Original app coverage adapter does not incorporate new money bindings. Extended queryable index is separate, not main-interface acceptance. FDIC zero applies only to booked deposits in reporting branches."
+    },
+    "components": {
+      "pensionNumeric": 468,
+      "housingNumeric": 63,
+      "governmentDebtNumeric": 212,
+      "californiaGovernmentNumeric": 456,
+      "branchDepositNumeric": 31
+    },
+    "limitations": [
+      "GEOWEALTH-US download HTTP403, study inspected; historical household wealth not social wealth",
+      "SCF and SIPP cannot identify full county consolidated assets; existing SIPP reused, no duplicate import",
+      "Fed FWTW is national sector/instrument relationship, not regional ownership matrix",
+      "GovFinance terms prohibit bulk reuse; Census and California original records used",
+      "California FY2025 workbook covers 57 county governments and excludes San Francisco, not Humboldt; reported funds not whole government net position",
+      "No new industry or issuer gaps closed; no new client build or live device test"
+    ],
+    "next": "US first. Stop unchanged aggregate proxy wealth models. Keep complete regional social net wealth missing unless ownership-resolved consolidated accounts or independent validation become available. Publish independently scoped mature components. Next prioritize directly sourced industry/GDP and the 16 current issuer valuation gaps; review remaining 40 branch-deposit gaps, no fabricated zero or APK rebuild."
   }
 }
