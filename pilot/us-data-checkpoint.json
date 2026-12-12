@@ -1822,5 +1822,73 @@
       "WID candidate redistribution unconfirmed; 16 listed valuations withheld pending dated prices, correct share classes and rights"
     ],
     "next": "Consume existing catalog sequence 2; next data-only expansion target frozen industry and enterprise/market gaps and independently reusable cross-economy wealth sources. No re-acquisition of this batch."
+  },
+  "coreGapBatch": {
+    "date": "2026-12-13 JST",
+    "status": "original-key signed production catalog sequence 3; unchanged V3.1.24; primary visuals not automatically updated",
+    "stagingCommit": "d0a719e44ba021d3ca1cd627541ca275f1f293c2",
+    "workflow": 48996868827,
+    "artifactId": 16625729355,
+    "index": "production/catalog/v1/index.json",
+    "sequence": 3,
+    "minAppVersion": 89,
+    "manifest": "ca14c72c2dac98e15ed595f9a0d5815dc74a72a94e1e356029e238664bfa9b27",
+    "rows": 58112,
+    "numeric": 57545,
+    "newNumeric": 2762,
+    "objects": 215,
+    "sources": 16,
+    "metrics": 88,
+    "receipt": "pilot/catalog-core-gaps-receipt.json",
+    "checks": {
+      "signedAll215Hashes": true,
+      "originalKey": true,
+      "actualRuntimeNewQueries": 24,
+      "newObjects": 31,
+      "refreshRequests": 2,
+      "oldMetadataUnchanged": true,
+      "transport": "local staged bytes; live HTTPS Android not verified"
+    },
+    "coverage": {
+      "primaryFixedIndex": 75.9401,
+      "primaryDeltaPP": 0,
+      "extendedQueryableProduction": {
+        "available": 50253,
+        "denominator": 67116,
+        "official": 47502,
+        "disclosedOrPublicMarket": 0,
+        "estimated": 2751,
+        "missing": 16863,
+        "percent": 74.8748
+      },
+      "extendedQueryableIndex": 76.5256,
+      "extendedQueryableDeltaPP": 0.5855,
+      "historicEnterprise": 77,
+      "enterpriseDenominator": 88,
+      "historicMarket": 74,
+      "marketDenominator": 85,
+      "marketCurrentGaps": 16,
+      "note": "Industry modeled values have observed-sample holdout evidence but suppressed cells cannot be independently validated. Historical market cap only, not mixed with current edition. Extended index is not original primary coverage."
+    },
+    "localWealthGate": {
+      "excluded": [
+        "内部贷款及股权",
+        "重复计入退休账户和养老金基金资产",
+        "住宅总值与土地重复相加"
+      ],
+      "householdResearchRows": 2846,
+      "missing": [
+        "完整非金融企业及政府资产",
+        "跨地区净债权/负债",
+        "统一时点及资产所有权归属"
+      ],
+      "newLocalTotals": 0,
+      "reportedScope": "research-only state-anchored modeled household asset/debt components; not social wealth, not direct county observations; state leave-one-out error is not county validation; ACS five-year input vs December 2024 SIPP target; no independent county accuracy established",
+      "socialNetWorth": {
+        "reason": "incomplete consolidated asset or external-claims basis",
+        "status": "withheld"
+      }
+    },
+    "next": "Use signed core catalog in primary industry, wealth and company displays with minimal compatibility integration only if necessary; separate periods and statuses, maintain no double count. Fill 16 current-market gaps with same-date evidence and identify regional external claims or withhold."
   }
 }
