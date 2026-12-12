@@ -1,0 +1,24 @@
+name: Verify and activate v86 expanded index
+on:
+  push:
+    paths: ['production/us-expanded/v2/signed-candidate-5.json', 'pipeline/activate_us_expanded_v86.py', '.github/workflows/activate-us-expanded-v86.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: us-expanded-v2
+  cancel-in-progress: false
+jobs:
+  activate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python pipeline/activate_us_expanded_v86.py
+      - run: |
+          git config user.name 'wealthatlas-data-bot'
+          git config user.email 'wealthatlas-data-bot@users.noreply.github.com'
+          git add production/us-expanded/v2/index-v86.json
+          git diff --cached --quiet || git commit -m 'Activate original-key sequence 5 on v86 index; retain v85 sequence 4'
+          git pull --rebase origin main
+          git push origin HEAD:main
