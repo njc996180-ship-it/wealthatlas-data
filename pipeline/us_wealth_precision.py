@@ -29,7 +29,15 @@ def precision():
     members=[n for n in z.namelist() if n.lower().endswith((".csv",".txt",".dat")) and not n.startswith("__MACOSX")]
     assert len(members)==1,members
     with z.open(members[0]) as f:
-     for a in pd.read_csv(f,sep="|",usecols=use,dtype={**types,**({"TEHC_ST":str} if "TEHC_ST" in use else {})},chunksize=25000,low_memory=False): yield a
+     first=f.readline().decode("utf-8-sig").strip(); sep=max(["|",",","\t"],key=first.count)
+     header=[s.strip().upper() for s in first.split(sep)]; actual={s.strip().upper():s.strip() for s in first.split(sep)}
+     if set(use)<=set(header):
+      args={"header":0,"names":header}
+     elif len(header)==246 and "REPWGT0" in use:
+      args={"header":None,"names":["SSUID","PNUM","SPANEL","SWAVE","MONTHCODE"]+rw}
+     else: raise ValueError("unrecognized header shape "+str(len(header))+"; expected "+str(len(use)))
+    with z.open(members[0]) as f:
+     for a in pd.read_csv(f,sep=sep,usecols=use,dtype={**types,**({"TEHC_ST":str} if "TEHC_ST" in use else {})},chunksize=25000,low_memory=False,**args): yield a
   a=pd.concat([x.loc[(pd.to_numeric(x.MONTHCODE)==12)&pd.to_numeric(x.ERELRPE).isin([1,2])&(x.WPFINWGT>0)] for x in reader(pu,keys+cols+["ERELRPE","TEHC_ST","WPFINWGT"])],ignore_index=True)
   assert len(a)==old["sampleHouseholds"] and not a.duplicated(keys).any()
   wanted=set(zip(*[a[k] for k in keys]))
@@ -47,6 +55,8 @@ def precision():
   out={"schema":"wealthatlas-sipp-brr-v1","period":"2024-12-31","method":"Fay BRR 240 weights, rho=.5, variance=sum squared deviations/60; 90% normal intervals; sampling uncertainty only, not top-coding or model error","sources":[pe,revidence],"sampleHouseholds":len(df),"matchedReplicateRows":len(b),"national":national,"states":states,"quality":{"netWorthRSEUnder20pct":sum(x["THNETWORTH"]["relativeSE"]<=.2 for x in states.values()),"netWorthRSEUnder30pct":sum(x["THNETWORTH"]["relativeSE"]<=.3 for x in states.values())},"scope":"household survey estimates, not consolidated social wealth; no county allocation","productionReady":False}
   write("pilot/us-sipp-household/2024-brr.json",out); print(json.dumps({"national":national,"quality":out["quality"]}))
 def debt():
+ if (ROOT/"pilot/us-county-debt/household-debt-by-county.json").exists():
+  print("Reuse verified debt source; no recollection");return
  with tempfile.TemporaryDirectory() as t:
   p=Path(t)/"fed.zip"; evidence=get(FED,p)
   with zipfile.ZipFile(p) as z:
