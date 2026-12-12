@@ -82,4 +82,4 @@ rec.update(manifestSHA256=h,manifestBytes=len(b),numeric=c.M['numeric'],rows=c.M
 art=c.R/'wealth-final-artifact';(art/'manifests').mkdir(parents=True,exist_ok=True);(art/'objects').mkdir(exist_ok=True)
 shutil.copy2(c.OUT/'manifests'/f'{h}.json',art/'manifests'/f'{h}.json')
 for x in refs:shutil.copy2(c.OUT/'objects'/f'{x}.json.gz',art/'objects'/f'{x}.json.gz')
-print(c.json.dumps(rec).decode(),flush=True)
+print(c.json.dumps(rec,ensure_ascii=False),flush=True)
