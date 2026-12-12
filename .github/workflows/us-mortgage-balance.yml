@@ -1,0 +1,24 @@
+name: Acquire state mortgage liability evidence
+on:
+  push:
+    paths: ['pipeline/us_mortgage_balance.py', '.github/workflows/us-mortgage-balance.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: us-mortgage-balance
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: python pipeline/us_mortgage_balance.py
+      - run: |
+          git config user.name 'wealthatlas-data-bot'
+          git config user.email 'wealthatlas-data-bot@users.noreply.github.com'
+          git add pilot/us-mortgage-balance
+          git diff --cached --quiet || git commit -m 'Preserve state mortgage balance evidence and out-of-state diagnostic'
+          git pull --rebase origin main
+          git push origin HEAD:main
