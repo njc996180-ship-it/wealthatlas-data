@@ -1,0 +1,26 @@
+name: Validate US household wealth precision and county debt evidence
+on:
+  push:
+    paths: ['pipeline/us_wealth_precision.py', '.github/workflows/us-wealth-precision.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  collect:
+    strategy:
+      fail-fast: false
+      matrix:
+        task: [precision, debt]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m pip install pandas numpy
+      - run: python pipeline/us_wealth_precision.py ${{ matrix.task }}
+      - run: |
+          git config user.name 'wealthatlas-data-bot'
+          git config user.email 'wealthatlas-data-bot@users.noreply.github.com'
+          git add pilot/us-sipp-household pilot/us-county-debt 2>/dev/null || git add pilot
+          git diff --cached --quiet || git commit -m "Preserve verified US wealth ${{ matrix.task }} evidence"
+          git pull --rebase origin main
+          git push origin HEAD:main
