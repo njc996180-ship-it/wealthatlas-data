@@ -413,6 +413,143 @@
   },
   "latestBatch": {
     "baseApp": "3.1.19",
+    "baseData": "5e995421eb073e2d5f9cc34a83ed57d5448cc701",
+    "candidateDataHead": "8a05fc1ded0cfb7160d95225f100b2d4b39909e4",
+    "status": "eight sources normalized into candidate compact shards; production unchanged",
+    "acquisitionRun": 48951041478,
+    "normalizationRun": 48951381789,
+    "financeRun": 48951528580,
+    "sourceReceipts": [
+      "pilot/us-bulk-gaps/receipt.json",
+      "pilot/us-bulk-gaps/compact-receipt.json"
+    ],
+    "acquired": {
+      "CBP2023": {
+        "rawRows": 1100961,
+        "rawNumericCells": 3302883,
+        "statePartitions": 51
+      },
+      "IRSSOI2023": {
+        "rawRows": 3194,
+        "rawNumericCells": 523816
+      },
+      "SIPP2024": {
+        "sourceWorkbooks": 2,
+        "sourceSheets": 18,
+        "numericCells": 6794
+      },
+      "finance2023": {
+        "countyUnits": 1701,
+        "flags": {
+          "A": 19,
+          "I": 3306,
+          "R": 11348,
+          "S": 78
+        },
+        "numeric": 14751,
+        "rawPath": "pilot/us-bulk-gaps/raw/finance2023-42e0cc63e42d577d5777e509cc5f7bfa7fbae164770984009ca9a0df53373918.zip",
+        "sourceFile": "2023FinEstDAT_07152026modp.txt",
+        "sourceSHA256": "42e0cc63e42d577d5777e509cc5f7bfa7fbae164770984009ca9a0df53373918",
+        "sourceURL": "https://www2.census.gov/programs-surveys/gov-finances/tables/2023/2023_Individual_Unit_Files.zip",
+        "stateUnits": 50,
+        "taxNumeric": 3002,
+        "units": 1751
+      }
+    },
+    "integratedCandidate": {
+      "manifest": "pilot/us-bulk-gaps/compact-candidate/manifest.json",
+      "manifestSHA256": "9ce8531c10af9419494be4206d621c9809119566507dfe81088447f130d44c06",
+      "numeric": 234035,
+      "rows": 267759,
+      "observationObjects": 454,
+      "sourceCoverage": {
+        "CBP2023": {
+          "countyCodeOverlap": 3142,
+          "metrics": {
+            "ap": 45680,
+            "emp": 41178,
+            "est": 52939
+          },
+          "numeric": 139797,
+          "regionSectorRows": 52939,
+          "sourceCountyCodes": 3142
+        },
+        "CensusGovFin2023": {
+          "countyUnits": 1701,
+          "flags": {
+            "A": 19,
+            "I": 3306,
+            "R": 11348,
+            "S": 78
+          },
+          "numeric": 14751,
+          "rawPath": "pilot/us-bulk-gaps/raw/finance2023-42e0cc63e42d577d5777e509cc5f7bfa7fbae164770984009ca9a0df53373918.zip",
+          "sourceFile": "2023FinEstDAT_07152026modp.txt",
+          "sourceSHA256": "42e0cc63e42d577d5777e509cc5f7bfa7fbae164770984009ca9a0df53373918",
+          "sourceURL": "https://www2.census.gov/programs-surveys/gov-finances/tables/2023/2023_Individual_Unit_Files.zip",
+          "stateUnits": 50,
+          "taxNumeric": 3002,
+          "units": 1751
+        },
+        "CensusSTC2025": {
+          "geographies": 52,
+          "notApplicable": 121,
+          "numeric": 1179
+        },
+        "EIA860": {
+          "examplesRemainInSource": true,
+          "geographies": 2090,
+          "numeric": 4180,
+          "operators": 5162
+        },
+        "EPAFRS": {
+          "examplesRemainInSource": true,
+          "geographies": 3151,
+          "numeric": 41782
+        },
+        "IRSSOI2023": {
+          "countyCodeOverlap": 3143,
+          "geographies": 3194,
+          "metrics": {
+            "A00100": 3194,
+            "A00200": 3194,
+            "A00300": 3194,
+            "A00600": 3194,
+            "A01000": 3194,
+            "A06500": 3194,
+            "A10300": 3194,
+            "N1": 3194
+          },
+          "numeric": 25552
+        },
+        "SIPP2024Debt": {
+          "geographies": 52,
+          "metrics": 62,
+          "missing": 576,
+          "numeric": 2648
+        },
+        "SIPP2024Wealth": {
+          "geographies": 52,
+          "metrics": 94,
+          "missing": 742,
+          "numeric": 4146
+        }
+      },
+      "reusedPriorCandidates": [
+        "EPAFRS",
+        "EIA860",
+        "CensusSTC2025"
+      ],
+      "newlyAcquiredNormalizedNumeric": 186894
+    },
+    "fixedIndex": 75.9401,
+    "deltaPercentagePointsPublished": 0,
+    "models": "GDP holdout remains verified; no local all-sector wealth estimate. SIPP wealth means exclude top 1% and are conditional; not aggregate. County IRS tax liabilities are not local receipts.",
+    "publication": "New sources are incompatible with V3.1.19 hardcoded 3/7-source manifest allowlist (app/compact-fact-release.js:60–63). Candidate manifest not signed or activated; sequence 2 and APK untouched. Future single data-compatibility batch must retain old source verification and source-specific unit/status handling.",
+    "next": "Use candidate data and existing source archives; minimally register new source IDs and metric contracts in one release, integrate verified operating names (not facility owners), preserve same signing identity; do not recollect unchanged bulk sources. Review SIPP hierarchical label replay and preserve finance append when re-running normalizer. Continue wealth totals and private-equity holdout; fixed GDP, tax and county gaps."
+  },
+  "previousBatch": {
+    "baseApp": "3.1.19",
     "baseData": "de360f315ceb7a5b77f0dacc365062774d01c228",
     "collectionRun": 48885449059,
     "collectionCommit": "a1a51b734fc0d8fb066629382e695d0a7ba35cf2",
