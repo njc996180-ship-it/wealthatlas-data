@@ -55,12 +55,13 @@
     "publication": "Original-key signed sequence4 active in v2; staged immutable shards, independent verification before activation; automatic signing not established."
   },
   "next": [
+    "Use signed bindings for core data-only releases. Prioritize frozen current company/market gaps, missing comparable BEA industry, reliable consolidated net wealth and major economy geographic data. Actual phone confirmation remains pending.",
     "Consume existing catalog sequence 2; next data-only expansion target frozen industry and enterprise/market gaps and independently reusable cross-economy wealth sources. No re-acquisition of this batch.",
     "Reuse active signed catalog for compatible future data-only releases. Do not recollect or rebuild this batch. Native device HTTPS and cache persistence check pending; prioritize remaining real coverage gaps.",
     "Replace weak aggregate-only county model with SIPP household-characteristic models and ACS matched household strata or PUMA microdata plus documented crosswalk. Validate on withheld state/year and independent county component evidence; do not rerun previous failed aggregate specifications unchanged.",
     "Continue independent enterprise/market and BEA production gaps; do not count unverified quote candidates."
   ],
-  "noAPK": true,
+  "noAPK": false,
   "previousSignedDataset": {
     "path": "production/us-expanded/v1/index.json",
     "sequence": 1,
@@ -162,13 +163,13 @@
         "percent": 0.0313
       },
       "production": {
-        "available": 47502,
+        "available": 50253,
         "denominator": 67116,
         "official": 47502,
         "disclosedOrPublicMarket": 0,
-        "estimated": 0,
-        "missing": 19614,
-        "percent": 70.776
+        "estimated": 2751,
+        "missing": 16863,
+        "percent": 74.8748
       },
       "enterprise": {
         "available": 72,
@@ -208,8 +209,8 @@
       }
     },
     "indexBefore": 67.7217,
-    "indexAfter": 75.9401,
-    "deltaPercentagePoints": 8.2184,
+    "indexAfter": 76.5256,
+    "deltaPercentagePoints": 8.8039,
     "geographicSlots": {
       "country": {
         "available": 30,
@@ -1890,5 +1891,135 @@
       }
     },
     "next": "Use signed core catalog in primary industry, wealth and company displays with minimal compatibility integration only if necessary; separate periods and statuses, maintain no double count. Fill 16 current-market gaps with same-date evidence and identify regional external claims or withhold."
+  },
+  "primaryCatalogBatch": {
+    "date": "2026-12-13 JST",
+    "status": "original-signed V3.1.25 APK and recoverable source saved, catalog sequence 3 consumed by common primary adapter; local real-data browser replay verified; Android and live HTTPS pending",
+    "baseApp": "3.1.24",
+    "version": "3.1.25",
+    "versionCode": 90,
+    "productionData": "26fd84a81b7249bcf981fd231dfc7a73e07b2db0",
+    "catalog": {
+      "sequence": 3,
+      "numeric": 57545,
+      "objects": 215,
+      "embeddedSeed": true,
+      "manifest": "ca14c72c2dac98e15ed595f9a0d5815dc74a72a94e1e356029e238664bfa9b27"
+    },
+    "checks": {
+      "packageAndOriginalCertificate": true,
+      "apkV2DigestAndCRC": true,
+      "upgrade89to90": true,
+      "nativeDexUnchanged": true,
+      "allOldAssetMembersPreserved": true,
+      "newAssetObjects": 215,
+      "sourceZipCRC": true,
+      "fullPrimaryIndustryAudit": {
+        "distinctCells": 2751,
+        "counties": 1395,
+        "officialOverlap": 0,
+        "excluded": 0
+      },
+      "sampleCounty": {
+        "geo": "US-01055",
+        "sector": "bea:10",
+        "valueUSD": 21401000
+      },
+      "geoIndustryRank": true,
+      "DEU_CAN_wealth": true,
+      "historyMarketRows": 5,
+      "ChinaWDIQuery": true,
+      "browserPageErrors": [],
+      "transport": "actual embedded original-signed seed; browser local byte replay; live HTTPS blocked by environment",
+      "nativeCache": "not tested",
+      "device": "pending"
+    },
+    "coverage": {
+      "targetVersion": "v1",
+      "before": 75.9401,
+      "primaryAfter": 76.5256,
+      "queryableAfter": 76.5256,
+      "deltaPP": 0.5855,
+      "byLens": {
+        "geography": {
+          "available": 3196,
+          "denominator": 3196,
+          "official": 3196,
+          "disclosedOrPublicMarket": 0,
+          "estimated": 0,
+          "missing": 0,
+          "percent": 100
+        },
+        "wealth": {
+          "available": 2,
+          "denominator": 6392,
+          "official": 2,
+          "disclosedOrPublicMarket": 0,
+          "estimated": 0,
+          "missing": 6390,
+          "percent": 0.0313
+        },
+        "production": {
+          "available": 50253,
+          "denominator": 67116,
+          "official": 47502,
+          "disclosedOrPublicMarket": 0,
+          "estimated": 2751,
+          "missing": 16863,
+          "percent": 74.8748
+        },
+        "enterprise": {
+          "available": 72,
+          "denominator": 88,
+          "official": 0,
+          "disclosedOrPublicMarket": 72,
+          "estimated": 0,
+          "missing": 16,
+          "percent": 81.8182
+        },
+        "market": {
+          "available": 69,
+          "denominator": 85,
+          "official": 0,
+          "disclosedOrPublicMarket": 69,
+          "estimated": 0,
+          "missing": 16,
+          "percent": 81.1765
+        },
+        "money": {
+          "available": 3125,
+          "denominator": 3196,
+          "official": 3125,
+          "disclosedOrPublicMarket": 0,
+          "estimated": 0,
+          "missing": 71,
+          "percent": 97.7785
+        },
+        "population": {
+          "available": 15980,
+          "denominator": 15980,
+          "official": 15980,
+          "disclosedOrPublicMarket": 0,
+          "estimated": 0,
+          "missing": 0,
+          "percent": 100
+        }
+      },
+      "qualification": "Existing fixed audit baseline plus all 2,751 distinct previously missing sector slots consumed by actual app productionRows adapter, verified against signed data; no historical company or country wealth outside USA counted. Device/live HTTPS not verified."
+    },
+    "compatibility": {
+      "bindingPath": "catalog[source].primaryBindings[fullMetricId]",
+      "roles": [
+        "geo",
+        "industry",
+        "wealth",
+        "company",
+        "money"
+      ],
+      "directoryCanonical": "existing canonical geo or record identity plus verified parent or explicit statisticalParent; new geography/issuer identities require approved directory mapping",
+      "safety": "exact compatible period, basis, currency; estimates fill missing, historical company cohorts separate, incompatible auxiliary figures stay queryable; no arbitrary cross-currency aggregation",
+      "remaining": "future compatible sources must declare semantic bindings; unregistered geographies or entities need canonical directory, and additional metrics not automatically primary merely by label; cross-national wealth with different dates/currencies stays independent"
+    },
+    "next": "Use signed bindings for core data-only releases. Prioritize frozen current company/market gaps, missing comparable BEA industry, reliable consolidated net wealth and major economy geographic data. Actual phone confirmation remains pending."
   }
 }
