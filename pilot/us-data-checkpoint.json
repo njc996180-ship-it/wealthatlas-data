@@ -54,8 +54,8 @@
     "ACS": "4 existing tables packaged; no recollection; collector manual/push only",
     "publication": "Original-key signed sequence4 active in v2; staged immutable shards, independent verification before activation; automatic signing not established."
   },
-  "next": "US first. Stop unchanged aggregate proxy wealth models. Keep complete regional social net wealth missing unless ownership-resolved consolidated accounts or independent validation become available. Publish independently scoped mature components. Next prioritize directly sourced industry/GDP and the 16 current issuer valuation gaps; review remaining 40 branch-deposit gaps, no fabricated zero or APK rebuild.",
-  "noAPK": true,
+  "next": "US first. Review remaining 20 FDIC branch-deposit geography gaps with exact administrative crosswalk; retain combined BEA and suppressed values as independent source geographies, not guessed county splits. Complete current issuer valuation via authorized live quotes or verified redistribution rights; missing-first refresh and CVS/MCK ticker correction now implemented. Keep household, government-unit, pension and physical-asset components separate from consolidated social net wealth. No new generic proxy models.",
+  "noAPK": false,
   "previousSignedDataset": {
     "path": "production/us-expanded/v1/index.json",
     "sequence": 1,
@@ -157,13 +157,13 @@
         "percent": 0.0313
       },
       "production": {
-        "available": 51149,
+        "available": 52815,
         "denominator": 67116,
-        "official": 47502,
+        "official": 49168,
         "disclosedOrPublicMarket": 0,
         "estimated": 3647,
-        "missing": 15967,
-        "percent": 76.2098
+        "missing": 14301,
+        "percent": 78.6921
       },
       "enterprise": {
         "available": 72,
@@ -184,13 +184,13 @@
         "percent": 81.1765
       },
       "money": {
-        "available": 3125,
+        "available": 3176,
         "denominator": 3196,
-        "official": 3125,
+        "official": 3176,
         "disclosedOrPublicMarket": 0,
         "estimated": 0,
-        "missing": 71,
-        "percent": 97.7785
+        "missing": 20,
+        "percent": 99.3742
       },
       "population": {
         "available": 15980,
@@ -203,8 +203,8 @@
       }
     },
     "indexBefore": 67.7217,
-    "indexAfter": 76.7163,
-    "deltaPercentagePoints": 8.9946,
+    "indexAfter": 77.2989,
+    "deltaPercentagePoints": 9.5772,
     "geographicSlots": {
       "country": {
         "available": 30,
@@ -234,13 +234,13 @@
         "percent": 62.7163
       },
       "county": {
-        "available": 71994,
+        "available": 73711,
         "denominator": 94320,
-        "official": 68347,
+        "official": 70064,
         "disclosedOrPublicMarket": 0,
         "estimated": 3647,
-        "missing": 22326,
-        "percent": 76.3295
+        "missing": 20609,
+        "percent": 78.1499
       },
       "NYCBoroughs": {
         "available": 136,
@@ -254,13 +254,13 @@
     },
     "detailed": {
       "gdp": {
-        "available": 3015,
+        "available": 3128,
         "denominator": 3196,
-        "official": 3015,
+        "official": 3128,
         "disclosedOrPublicMarket": 0,
         "estimated": 0,
-        "missing": 181,
-        "percent": 94.3367
+        "missing": 68,
+        "percent": 97.8723
       },
       "income": {
         "available": 3015,
@@ -272,13 +272,13 @@
         "percent": 94.3367
       },
       "industryAny": {
-        "available": 3015,
+        "available": 3128,
         "denominator": 3196,
-        "official": 3015,
+        "official": 3128,
         "disclosedOrPublicMarket": 0,
         "estimated": 0,
-        "missing": 181,
-        "percent": 94.3367
+        "missing": 68,
+        "percent": 97.8723
       },
       "specialization3plus": {
         "available": 2735,
@@ -2458,5 +2458,76 @@
       "No new industry or issuer gaps closed; no new client build or live device test"
     ],
     "next": "US first. Stop unchanged aggregate proxy wealth models. Keep complete regional social net wealth missing unless ownership-resolved consolidated accounts or independent validation become available. Publish independently scoped mature components. Next prioritize directly sourced industry/GDP and the 16 current issuer valuation gaps; review remaining 40 branch-deposit gaps, no fabricated zero or APK rebuild."
+  },
+  "usExactGeographyBatch": {
+    "date": "2026-12-13 JST",
+    "app": "3.1.26",
+    "versionCode": 91,
+    "sequence": 7,
+    "status": "signed production activation; original-signed APK and actual client local replay verified",
+    "stagingCommit": "de43f09a6356f2a09509baaf9ee66b88785595ac",
+    "workflow": 49013639762,
+    "artifactId": 16632888923,
+    "artifactSHA256": "c9739abad8bf5aa81938e31982e70488cc7f2dce7a9536bed95a3ba25d96058d",
+    "index": "production/catalog/v1/index.json",
+    "indexBlob": "cfc18f10b924f868a083d4b2dff9b148ac322f83",
+    "manifest": "0692b61134aa35b84b55bac1139e52208dfc1438b15e9b942feb489e5ac320d8",
+    "numeric": 64558,
+    "rows": 65125,
+    "newNumeric": 1686,
+    "objects": 315,
+    "metrics": 158,
+    "sources": 33,
+    "receipt": "pilot/us-exact-geography-receipt.json",
+    "mapping": {
+      "regions": 113,
+      "VA": 81,
+      "AK": 20,
+      "CT": 9,
+      "HI": 3,
+      "officialGDP": 113,
+      "officialIndustry": 1553,
+      "FDICNew": 20,
+      "FDICPrior": 31,
+      "FDICNewZero": 3
+    },
+    "coverage": {
+      "targetVersion": "v1",
+      "primaryBefore": 76.7163,
+      "primaryAfter": 77.2989,
+      "extendedQueryableBefore": 76.8549,
+      "extendedQueryableAfter": 77.2989,
+      "primaryNewSlots": 1717,
+      "denominatorsUnchanged": true,
+      "netWealthSlotsAdded": 0
+    },
+    "checks": {
+      "originalDataSignature": true,
+      "all315ObjectHashes": true,
+      "actualClientLocalReplay": true,
+      "allNewIndustry1553": true,
+      "allNewGDP113": true,
+      "allMoney51": true,
+      "overlap": 0,
+      "missingMapped": 0,
+      "countyGovernment": true,
+      "householdState": true,
+      "buildingCounty": true,
+      "FDICZero": true,
+      "FDICAlaska": true,
+      "marketMissingTargets16": true,
+      "pageErrors": [],
+      "APKOriginalSignature": true,
+      "APKNativeLauncherUnchanged": true,
+      "realAndroidHTTPS": false
+    },
+    "limitations": [
+      "16 missing issuer valuations remain; missing-first local refresh requires authorized user API key and was not tested with live quote credentials",
+      "20 unresolved branch-deposit slots remain",
+      "combined or flagged BEA county geographies and suppressed values not arbitrarily allocated",
+      "complete social net wealth unchanged; separate wealth components do not enter net wealth denominator",
+      "no live Android device test"
+    ],
+    "next": "US first. Review remaining 20 FDIC branch-deposit geography gaps with exact administrative crosswalk; retain combined BEA and suppressed values as independent source geographies, not guessed county splits. Complete current issuer valuation via authorized live quotes or verified redistribution rights; missing-first refresh and CVS/MCK ticker correction now implemented. Keep household, government-unit, pension and physical-asset components separate from consolidated social net wealth. No new generic proxy models."
   }
 }
