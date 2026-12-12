@@ -60,7 +60,7 @@
     "Use explicit EPA FRS organization/affiliation role evidence for nonbank representative companies; no facility-as-company or unverifiable parent valuation.",
     "Private-equity holdout and missing valuation/market frozen samples remain open; do not repeat SEC bulk 403 routes."
   ],
-  "noAPK": true,
+  "noAPK": false,
   "previousSignedDataset": {
     "path": "production/us-expanded/v1/index.json",
     "sequence": 1,
@@ -943,6 +943,57 @@
       "Reuse original source archives and current compact packaging to stage all new candidates; one consolidated compatibility release only when worthwhile. Keep production sequence 4 until actual original-key signing, scoped client validation and atomic activation.",
       "Use explicit EPA FRS organization/affiliation role evidence for nonbank representative companies; no facility-as-company or unverifiable parent valuation.",
       "Private-equity holdout and missing valuation/market frozen samples remain open; do not repeat SEC bulk 403 routes."
-    ]
+    ],
+    "integration": {
+      "sequence": 5,
+      "observedPublished": 134035,
+      "qualityValuesPublished": 127825,
+      "remainingArchiveNumeric": 23433
+    }
+  },
+  "latestIntegrationBatch": {
+    "date": "2026-12-12",
+    "baseApp": "3.1.20",
+    "newApp": "3.1.21",
+    "versionCode": 86,
+    "activationCommit": "5269b8f5ed109a94d1e45624cd3f2f5fafae6796",
+    "verificationRun": 48967338211,
+    "publication": {
+      "sequence": 5,
+      "index": "production/us-expanded/v2/index-v86.json",
+      "numeric": 1887001,
+      "rows": 1990084,
+      "sources": 19,
+      "newMetrics": 100,
+      "addedObserved": 134035,
+      "addedMOE": 127825,
+      "addedNumeric": 261860,
+      "manifestSHA256": "be0126f0ac1ec6f923e91e246fbdd02f9e6a8df872335aaa4490c3d91f8b4122",
+      "legacyV85Sequence": 4
+    },
+    "validation": {
+      "originalSignatureAndDeltaShards": "pass",
+      "oldEntriesAndSourcesRetained": true,
+      "client": "108 fixture queries; actual descriptor original signature; no live device test",
+      "apkOriginalPackageAndCertificate": "pass",
+      "initialSignatureTransportTruncation": "corrected; failed gate did not activate"
+    },
+    "fixedCoverage": {
+      "before": 75.9401,
+      "after": 75.9401,
+      "deltaPP": 0,
+      "reason": "Housing gross assets and tax fields are supplemental, not full net wealth or frozen v1 slots."
+    },
+    "remainingFiscalArchiveNumeric": 23433,
+    "globalResearch": {
+      "repo": "njc996180-ship-it/WealthAtlas",
+      "commit": "1cc0f4a0da409a47c3deae64839486ee8360b717",
+      "path": "candidate/wid-wealth/receipt.json",
+      "countries": 25,
+      "sourceObservations": 3406,
+      "gdpShare2024": 0.8361193052440999,
+      "status": "private research; currency normalization and redistribution review; no global production claim"
+    },
+    "next": "Reuse 2022/2024 fiscal archive; prioritize reproducible local net wealth component estimates with debt and ownership constraints, enterprise valuation and operating-entity evidence; extend cross-country wealth coverage after redistribution and source contract verification. No APK absent compatibility need."
   }
 }
