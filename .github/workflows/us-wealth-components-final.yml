@@ -1,0 +1,38 @@
+name: Finalize US independent wealth components
+on:
+  push:
+    paths: ['pipeline/us_wealth_components_final.py','.github/workflows/us-wealth-components-final.yml']
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: catalogue-stage
+  cancel-in-progress: false
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: wealth-components
+          run-id: 49011844305
+          github-token: ${{ github.token }}
+          path: ca-acquired
+      - run: python -m pip install openpyxl
+      - run: python pipeline/us_wealth_components_final.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wealth-final
+          path: |
+            wealth-final-artifact
+            pilot/us-wealth-components-receipt.json
+      - run: |
+          git config user.name wealthatlas-data-bot
+          git config user.email wealthatlas-data-bot@users.noreply.github.com
+          git add production/catalog/v1/objects production/catalog/v1/manifests pilot/us-wealth-components-receipt.json
+          git diff --cached --quiet || git commit -m 'Stage California county government reported components; no index activation'
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
