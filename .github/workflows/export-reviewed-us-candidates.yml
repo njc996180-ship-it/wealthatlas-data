@@ -22,9 +22,15 @@ jobs:
           PY
       - uses: actions/upload-artifact@v4
         with:
-          name: reviewed-tri-and-sipp
+          name: wealth-components-input
           path: |
-            pilot/us-tri-parent/sector-representatives.json
-            pilot/us-tri-parent/receipt.json
             pilot/us-sipp-household/2024.json
+            pilot/us-sipp-household/2024-brr.json
+            pilot/us-mortgage-balance/source-values.json
+            pilot/us-mortgage-balance/receipt.json
+            pilot/us-effective-gaps/B25081.json
+            pilot/us-effective-gaps/B25082.json
+            pilot/us-local-wealth/acs-income-inputs.json
+            pilot/us-county-debt/latest-and-2024.json
+            pilot/us-pensions/2025.json
           retention-days: 3
