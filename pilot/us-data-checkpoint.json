@@ -55,13 +55,14 @@
     "publication": "Original-key signed sequence4 active in v2; staged immutable shards, independent verification before activation; automatic signing not established."
   },
   "next": [
+    "Data-only geography directory release for Jiangsu that preserves embedded China/Japan nodes; focus real social-net-wealth and same-date enterprise market data; no unnecessary APK.",
     "Use signed bindings for core data-only releases. Prioritize frozen current company/market gaps, missing comparable BEA industry, reliable consolidated net wealth and major economy geographic data. Actual phone confirmation remains pending.",
     "Consume existing catalog sequence 2; next data-only expansion target frozen industry and enterprise/market gaps and independently reusable cross-economy wealth sources. No re-acquisition of this batch.",
     "Reuse active signed catalog for compatible future data-only releases. Do not recollect or rebuild this batch. Native device HTTPS and cache persistence check pending; prioritize remaining real coverage gaps.",
     "Replace weak aggregate-only county model with SIPP household-characteristic models and ACS matched household strata or PUMA microdata plus documented crosswalk. Validate on withheld state/year and independent county component evidence; do not rerun previous failed aggregate specifications unchanged.",
     "Continue independent enterprise/market and BEA production gaps; do not count unverified quote candidates."
   ],
-  "noAPK": false,
+  "noAPK": true,
   "previousSignedDataset": {
     "path": "production/us-expanded/v1/index.json",
     "sequence": 1,
@@ -163,13 +164,13 @@
         "percent": 0.0313
       },
       "production": {
-        "available": 50253,
+        "available": 51148,
         "denominator": 67116,
         "official": 47502,
         "disclosedOrPublicMarket": 0,
-        "estimated": 2751,
-        "missing": 16863,
-        "percent": 74.8748
+        "estimated": 3646,
+        "missing": 15968,
+        "percent": 76.2084
       },
       "enterprise": {
         "available": 72,
@@ -209,8 +210,8 @@
       }
     },
     "indexBefore": 67.7217,
-    "indexAfter": 76.5256,
-    "deltaPercentagePoints": 8.8039,
+    "indexAfter": 76.7161,
+    "deltaPercentagePoints": 8.9944,
     "geographicSlots": {
       "country": {
         "available": 30,
@@ -240,22 +241,22 @@
         "percent": 62.7163
       },
       "county": {
-        "available": 68347,
+        "available": 71993,
         "denominator": 94320,
         "official": 68347,
         "disclosedOrPublicMarket": 0,
-        "estimated": 0,
-        "missing": 25973,
-        "percent": 72.4629
+        "estimated": 3646,
+        "missing": 22327,
+        "percent": 76.3285
       },
       "NYCBoroughs": {
-        "available": 132,
+        "available": 136,
         "denominator": 150,
         "official": 132,
         "disclosedOrPublicMarket": 0,
-        "estimated": 0,
-        "missing": 18,
-        "percent": 88
+        "estimated": 4,
+        "missing": 14,
+        "percent": 90.6667
       }
     },
     "detailed": {
@@ -2021,5 +2022,210 @@
       "remaining": "future compatible sources must declare semantic bindings; unregistered geographies or entities need canonical directory, and additional metrics not automatically primary merely by label; cross-national wealth with different dates/currencies stays independent"
     },
     "next": "Use signed bindings for core data-only releases. Prioritize frozen current company/market gaps, missing comparable BEA industry, reliable consolidated net wealth and major economy geographic data. Actual phone confirmation remains pending."
+  },
+  "coreExpansionBatch": {
+    "date": "2026-12-13 JST",
+    "app": "3.1.25",
+    "versionCode": 90,
+    "status": "original-key signed cumulative catalogue sequence 4; V3.1.25 unchanged; actual local browser code replay of signed data passed",
+    "stagingCommit": "fc571fd8d4de8915f253c8ebe42e4bbd967f6959",
+    "workflow": 49002721468,
+    "artifactId": 16628911590,
+    "artifactSHA256": "b5442d06bbce99eeb2d4df841937df7ef5cd5752c086122f81ee7725fbeff5a7",
+    "index": "production/catalog/v1/index.json",
+    "indexBlob": "b6556a4782f26af730ca1dd707e7541360883588",
+    "sequence": 4,
+    "minAppVersion": 90,
+    "manifest": "f9317da2a68cfbe921a29b1979f836d25bf9d49007efebb131283a42604758ad",
+    "numeric": 58531,
+    "rows": 59098,
+    "newNumeric": 986,
+    "objects": 252,
+    "metrics": 117,
+    "sources": 23,
+    "receipt": "pilot/catalog-core-expansion-receipt.json",
+    "checks": {
+      "originalSignature": true,
+      "oldManifestEntriesPreserved": true,
+      "hashesAll252": true,
+      "newQueryCount": 29,
+      "newObjectCount": 37,
+      "refreshTwoRequests": true,
+      "rollbackRejected": true,
+      "realBrowserPrimary": {
+        "newCells": 895,
+        "counties": 700,
+        "officialOverlap": 0,
+        "unmapped": 0
+      },
+      "nationalWealth": [
+        "FRA",
+        "GBR",
+        "JPN",
+        "KOR",
+        "AUS"
+      ],
+      "chinaQueryRows": [
+        40,
+        40
+      ],
+      "chinaPrimaryDirectoryPresent": false,
+      "browserPageErrors": [],
+      "transport": "actual signed bytes local replay; memory cache substitute, no live Android/HTTPS validation"
+    },
+    "coverage": {
+      "targetVersion": "v1",
+      "before": 76.5256,
+      "primaryAfter": 76.7161,
+      "queryableAfter": 76.7161,
+      "deltaPP": 0.1905,
+      "byLens": {
+        "geography": {
+          "available": 3196,
+          "denominator": 3196,
+          "official": 3196,
+          "disclosedOrPublicMarket": 0,
+          "estimated": 0,
+          "missing": 0,
+          "percent": 100
+        },
+        "wealth": {
+          "available": 2,
+          "denominator": 6392,
+          "official": 2,
+          "disclosedOrPublicMarket": 0,
+          "estimated": 0,
+          "missing": 6390,
+          "percent": 0.0313
+        },
+        "production": {
+          "available": 51148,
+          "denominator": 67116,
+          "official": 47502,
+          "disclosedOrPublicMarket": 0,
+          "estimated": 3646,
+          "missing": 15968,
+          "percent": 76.2084
+        },
+        "enterprise": {
+          "available": 72,
+          "denominator": 88,
+          "official": 0,
+          "disclosedOrPublicMarket": 72,
+          "estimated": 0,
+          "missing": 16,
+          "percent": 81.8182
+        },
+        "market": {
+          "available": 69,
+          "denominator": 85,
+          "official": 0,
+          "disclosedOrPublicMarket": 69,
+          "estimated": 0,
+          "missing": 16,
+          "percent": 81.1765
+        },
+        "money": {
+          "available": 3125,
+          "denominator": 3196,
+          "official": 3125,
+          "disclosedOrPublicMarket": 0,
+          "estimated": 0,
+          "missing": 71,
+          "percent": 97.7785
+        },
+        "population": {
+          "available": 15980,
+          "denominator": 15980,
+          "official": 15980,
+          "disclosedOrPublicMarket": 0,
+          "estimated": 0,
+          "missing": 0,
+          "percent": 100
+        }
+      },
+      "county": {
+        "available": 71993,
+        "denominator": 94320,
+        "percent": 76.3285,
+        "estimated": 3646
+      },
+      "state": {
+        "available": 1428,
+        "denominator": 1530,
+        "percent": 93.3333
+      },
+      "national": {
+        "available": 30,
+        "denominator": 30,
+        "percent": 100
+      },
+      "nycBoroughs": {
+        "available": 136,
+        "denominator": 150,
+        "percent": 90.6667
+      },
+      "qualification": "Fixed US target audit. County and borough totals add distinct validated primary estimates to pre-catalog official baseline; NYC separately reported but never double counted. Not worldwide coverage."
+    },
+    "china": {
+      "verifiedCountyGDP": 40,
+      "verifiedCountyPopulation": 40,
+      "statutoryCountyUnits": 95,
+      "queryableCountyMetricCoverage": 42.1053,
+      "primaryCountyMetricCoverage": 0,
+      "unregisteredCountyDirectory": true,
+      "excludedStatisticalAreas": 12,
+      "sourceEvidence": "pilot/china-jiangsu-2024-verified40.json",
+      "note": "40 county and county-level city results from previously independently matching yearbook pages/workbook. App has no Jiangsu county nodes; catalog lookup only. 55 statutory units held. New geography needs separate approved directory registration."
+    },
+    "nationalWealth": [
+      {
+        "currency": "EUR",
+        "iso": "FRA",
+        "net": "20196",
+        "period": "2025-12-31",
+        "scale": 1000000000,
+        "status": "官方统计"
+      },
+      {
+        "currency": "JPY",
+        "iso": "JPN",
+        "net": "4549.5",
+        "period": "2024-12-31",
+        "scale": 1000000000000,
+        "status": "官方统计"
+      },
+      {
+        "currency": "GBP",
+        "iso": "GBR",
+        "net": "13508787",
+        "period": "2025-12-31",
+        "scale": 1000000,
+        "status": "官方统计"
+      },
+      {
+        "currency": "KRW",
+        "iso": "KOR",
+        "net": "24561.5",
+        "period": "2025-12-31",
+        "scale": 1000000000000,
+        "status": "官方初步统计"
+      },
+      {
+        "currency": "AUD",
+        "iso": "AUS",
+        "net": "22.8",
+        "period": "2026-06-30",
+        "scale": 1000000000000,
+        "status": "官方统计（公布值取整）"
+      }
+    ],
+    "limitations": [
+      "No new current issuer valuations; 16 frozen gaps retained",
+      "US regional all-sector net wealth missing cross-region net external claims and complete consolidated asset accounts; no household substitution",
+      "Japan 2024, France/UK/Korea 2025, Australia June 2026 different periods and currencies; Korea preliminary, Australia rounded; no cross-currency aggregation",
+      "No evidence of live Android/HTTPS; do not count whole-world denominator"
+    ],
+    "next": "Data-only geography directory release for Jiangsu that preserves embedded China/Japan nodes; focus real social-net-wealth and same-date enterprise market data; no unnecessary APK."
   }
 }
