@@ -8,6 +8,8 @@ def read(p):return json.loads((ROOT/p).read_text())
 def write(p,x):
  f=ROOT/p;f.parent.mkdir(parents=True,exist_ok=True);f.write_text(json.dumps(x,ensure_ascii=False,allow_nan=False,separators=(",",":"))+"\n")
 def debt():
+ if (ROOT/"pilot/us-county-debt/latest-and-2024.json").exists():
+  print("Reuse completed debt normalization");return
  d=read("pilot/us-county-debt/household-debt-by-county.json")
  assert d["header"]==["year","qtr","area_fips","low","high"]
  target={g.split("US")[1] for g,v in read("pilot/us-effective-gaps/B25081.json")["rows"] if g.startswith("050")}
@@ -38,7 +40,8 @@ def pension():
  reader=csv.reader(io.StringIO(text),delimiter=sep)
  first=next(reader); norm=lambda x:re.sub(r"[^A-Z0-9]","",x.upper())
  fields=["YEAR","NAME","ID","STATE","GOVERNMENTTYPE","ITEMCODE","VALUE","EIC","ISC","WEIGHT"]
- hdr=[norm(x) for x in first]
+ aliases={"SAMPLEYEAR":"YEAR","UNITNAME":"NAME","PID6":"ID","UNITTYPE":"GOVERNMENTTYPE","ITEMVALUE":"VALUE","FINALWEIGHT":"WEIGHT"}
+ hdr=[aliases.get(norm(x),norm(x)) for x in first]
  if set(fields)<=set(hdr):idx=[hdr.index(k) for k in fields]
  elif len(first)==10 and first[0].strip().isdigit():
   import itertools;reader=itertools.chain([first],reader);idx=list(range(10))
