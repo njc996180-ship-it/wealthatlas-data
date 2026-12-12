@@ -55,11 +55,12 @@
     "publication": "Original-key signed sequence4 active in v2; staged immutable shards, independent verification before activation; automatic signing not established."
   },
   "next": [
+    "Reuse active signed catalog for compatible future data-only releases. Do not recollect or rebuild this batch. Native device HTTPS and cache persistence check pending; prioritize remaining real coverage gaps.",
     "Replace weak aggregate-only county model with SIPP household-characteristic models and ACS matched household strata or PUMA microdata plus documented crosswalk. Validate on withheld state/year and independent county component evidence; do not rerun previous failed aggregate specifications unchanged.",
     "Use state BRR precision results directly; prepare compatible publication for observed ACS income, Fed debt bands and pension records together, retaining source uncertainty and scope. Do not reacquire unchanged source data.",
     "Continue independent enterprise/market and BEA production gaps; do not count unverified quote candidates."
   ],
-  "noAPK": true,
+  "noAPK": false,
   "previousSignedDataset": {
     "path": "production/us-expanded/v1/index.json",
     "sequence": 1,
@@ -1647,7 +1648,7 @@
     ]
   },
   "latestCatalogBatch": {
-    "status": "interrupted; catalogue data staged in public repo, not signed/activated online; client changes from interrupted session unavailable in current filesystem; no v3.1.24 APK found",
+    "status": "original-signed V3.1.24 built and saved; signed catalog sequence 1 activated on main; real-data local runtime and browser replay pass; live HTTPS/device not verified",
     "stagingCommit": "c760bd4c3f24cc1e2acb9b31d9228c9ae7f909a4",
     "manifest": "production/catalog/v1/manifests/411778d80cf07647b3e81e282299995162792f360ce76b62d2329f61f2a6dc29.json",
     "workflow": 48984685732,
@@ -1659,8 +1660,62 @@
     "metricCount": 20,
     "artifactId": 16621410738,
     "artifactSHA256": "f57e4e562f79aa6b5b72da1b1246ebabe5bd1288db75a9d5551ce1bf1b9ab97c",
-    "productionActivated": false,
+    "productionActivated": true,
     "formalCoverage": 75.9401,
-    "next": "Resume from v3.1.22 complete source and v3.1.23 APK assets, restore generic signed catalogue integration, verify real queries, persist source before activation; reuse staged objects, no recollection."
+    "next": "Reuse active signed catalog for compatible future data-only releases. Do not recollect or rebuild this batch. Native device HTTPS and cache persistence check pending; prioritize remaining real coverage gaps.",
+    "date": "2026-12-13 JST",
+    "activationCommit": "7fb0a0ee2d70a006848791073737e4faef2453b0",
+    "index": "production/catalog/v1/index.json",
+    "sequence": 1,
+    "minApp": 89,
+    "apk": {
+      "file_id": "file_000000009c888211a2d4638af9e19c67",
+      "library_file_id": "libfile_1856c79b177c8191bd5217c600d4874f",
+      "path": "/财富 APK/WorldWealthAtlas-v3.1.24.apk",
+      "bytes": 35246096,
+      "sha256": "67c776239ad1ce77001c5034394969fb1034e35d7b265db74a065ae0d791e068"
+    },
+    "sourceArchive": {
+      "file_id": "file_00000000abd48206bd84a15fd924bfb9",
+      "library_file_id": "libfile_501a636493cc819187ca6d544363bc08",
+      "path": "/财富 APK/WorldWealthAtlas-v3.1.24-source.zip",
+      "bytes": 82601864,
+      "sha256": "ceff9ab3e6905b28c367a98f252f638310ad967232f7ea3d7d595cfee5b0a8e3"
+    },
+    "checks": {
+      "libraryUploaded": true,
+      "libraryReadbackSHA256": "not repeated",
+      "sourceZipCRC": "pass",
+      "originalCertificateAndPackage": "pass",
+      "apkSignatureAndDigest": "pass",
+      "upgrade88to89": "pass",
+      "oldEmbeddedDataPreserved": true,
+      "nativeLauncherUnchanged": true,
+      "v3123ReconstructedHTMLByteEqual": true,
+      "numeric": 5200,
+      "periodQueries": 40,
+      "uniqueShards": 32,
+      "refreshRequests": 2,
+      "originalDataSignature": true,
+      "failedRefreshRetainsEdition": true,
+      "offlineRestartCacheFixture": true,
+      "browserRealDataGermanyWDI": true,
+      "browserRealDataAlabamaSIPP": true,
+      "browserPageErrors": [],
+      "actualNetwork": false,
+      "nativeWebViewIndexedDB": "not tested",
+      "device": "pending",
+      "productionIndexReadback": "pass",
+      "productionIndexGitBlob": "93ec1b114aff16eda8e90cd1b68ab7f10da2271e"
+    },
+    "restoration": "V3.1.22 complete archive plus V3.1.23 APK assets and 90 embedded objects; regenerated V3.1.23 HTML byte-equal, original native launcher retained; 50791 existing numeric values preserved, not new credit",
+    "compatibility": "compatible signed catalog v1 sources and metric metadata under catalog namespace discovered without APK rebuild; reuse content-addressed lazy objects, retain source units/scope and existing snapshot after failed refresh; incompatible schemas may require client change",
+    "fixedCoverage": {
+      "targetVersion": "v1",
+      "indexBefore": 75.9401,
+      "indexAfter": 75.9401,
+      "deltaPP": 0,
+      "reason": "SIPP household estimates and WDI supplemental flows do not fill frozen all-sector US wealth or county-level industry targets; no change to denominators"
+    }
   }
 }
