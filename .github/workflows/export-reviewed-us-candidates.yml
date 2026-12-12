@@ -22,8 +22,9 @@ jobs:
           PY
       - uses: actions/upload-artifact@v4
         with:
-          name: reviewed-tri-parent
+          name: reviewed-tri-and-sipp
           path: |
             pilot/us-tri-parent/sector-representatives.json
             pilot/us-tri-parent/receipt.json
+            pilot/us-sipp-household/2024.json
           retention-days: 3
