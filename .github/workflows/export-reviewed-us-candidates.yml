@@ -1,0 +1,29 @@
+name: Export reviewed US data for offline client
+on:
+  push:
+    paths: ['.github/workflows/export-reviewed-us-candidates.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  bundle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python - <<'PY'
+          import json,hashlib,pathlib
+          p=pathlib.Path('pilot/us-tri-parent/sector-representatives.json')
+          b=p.read_bytes(); d=json.loads(b)
+          assert len(d['rows'])==3369 and d['facilities']==15295
+          assert len({tuple(r[:2]) for r in d['rows']})==len(d['rows'])
+          print(hashlib.sha256(b).hexdigest())
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reviewed-tri-parent
+          path: |
+            pilot/us-tri-parent/sector-representatives.json
+            pilot/us-tri-parent/receipt.json
+          retention-days: 3
