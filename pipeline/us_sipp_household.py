@@ -18,14 +18,14 @@ def main():
    assert len(members)==1,members
    with z.open(members[0]) as f:
     header=list(pd.read_csv(f,sep="|",nrows=0).columns)
-   required=["MONTHCODE","ERRP","TEHC_ST","WPFINWGT","SSUID","PNUM","THVAL_AST","THDEBT_AST","THNETWORTH"]
+   required=["MONTHCODE","ERELRPE","TEHC_ST","WPFINWGT","SSUID","PNUM","THVAL_AST","THDEBT_AST","THNETWORTH"]
    assert set(required)<=set(header),[x for x in required if x not in header]
    fields=[x for x in FIELDS if x in header]
    cols=list(dict.fromkeys(required+fields))
    pieces=[]
    with z.open(members[0]) as f:
     for chunk in pd.read_csv(f,sep="|",usecols=cols,dtype={"SSUID":str,"PNUM":str,"TEHC_ST":str},chunksize=50000,low_memory=False):
-     m=pd.to_numeric(chunk.MONTHCODE,errors="coerce").eq(12)&pd.to_numeric(chunk.ERRP,errors="coerce").eq(1)
+     m=pd.to_numeric(chunk.MONTHCODE,errors="coerce").eq(12)&pd.to_numeric(chunk.ERELRPE,errors="coerce").isin([1,2])
      pieces.append(chunk.loc[m].copy())
    df=pd.concat(pieces,ignore_index=True)
    assert not df.duplicated(["SSUID","PNUM"]).any()
@@ -51,7 +51,7 @@ def main():
    national=summarize(df)
    assert 100e6<national["weightedHouseholds"]<160e6,national["weightedHouseholds"]
    states={k:summarize(g) for k,g in df.groupby("TEHC_ST")}
-   result={"schema":"wealthatlas-sipp-public-household-aggregate-v1","period":"2024-12-31","source":URL,"sourceSHA256":digest,"sourceBytes":p.stat().st_size,"member":members[0],"sampleHouseholds":len(df),"fields":fields,"missingFields":sorted(set(FIELDS)-set(fields)),"identity":{"exact":int(diff.eq(0).sum()),"maxAbsoluteUSD":float(diff.abs().max()),"weightedDifferenceUSD":float((diff*df.WPFINWGT).sum())},"national":national,"states":states,"productionReady":False,"scope":"December reference-person WPFINWGT cross-sectional public-use survey totals; disclosure treatment, sampling errors, small-state precision and published benchmark reconciliation still required. Household wealth, not all-sector social net wealth. No county identifiers or individual records released."}
+   result={"schema":"wealthatlas-sipp-public-household-aggregate-v1","period":"2024-12-31","source":URL,"sourceSHA256":digest,"sourceBytes":p.stat().st_size,"member":members[0],"sampleHouseholds":len(df),"fields":fields,"missingFields":sorted(set(FIELDS)-set(fields)),"identity":{"exact":int(diff.eq(0).sum()),"maxAbsoluteUSD":float(diff.abs().max()),"weightedDifferenceUSD":float((diff*df.WPFINWGT).sum())},"national":national,"states":states,"productionReady":False,"scope":"December ERELRPE 1/2 WPFINWGT cross-sectional public-use survey totals; disclosure treatment, sampling errors, small-state precision and published benchmark reconciliation still required. Household wealth, not all-sector social net wealth. No county identifiers or individual records released."}
    out=ROOT/"pilot/us-sipp-household";out.mkdir(parents=True,exist_ok=True)
    (out/"2024.json").write_text(json.dumps(result,indent=2,allow_nan=False)+"\n")
    print(json.dumps({"sample":len(df),"states":len(states),"national":national,"identity":result["identity"]}))
