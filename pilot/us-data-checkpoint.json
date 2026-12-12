@@ -1645,5 +1645,22 @@
       "Use state BRR precision results directly; prepare compatible publication for observed ACS income, Fed debt bands and pension records together, retaining source uncertainty and scope. Do not reacquire unchanged source data.",
       "Continue independent enterprise/market and BEA production gaps; do not count unverified quote candidates."
     ]
+  },
+  "latestCatalogBatch": {
+    "status": "interrupted; catalogue data staged in public repo, not signed/activated online; client changes from interrupted session unavailable in current filesystem; no v3.1.24 APK found",
+    "stagingCommit": "c760bd4c3f24cc1e2acb9b31d9228c9ae7f909a4",
+    "manifest": "production/catalog/v1/manifests/411778d80cf07647b3e81e282299995162792f360ce76b62d2329f61f2a6dc29.json",
+    "workflow": 48984685732,
+    "objects": 32,
+    "numeric": 5200,
+    "sipp": 832,
+    "wdi": 4368,
+    "sourceCount": 5,
+    "metricCount": 20,
+    "artifactId": 16621410738,
+    "artifactSHA256": "f57e4e562f79aa6b5b72da1b1246ebabe5bd1288db75a9d5551ce1bf1b9ab97c",
+    "productionActivated": false,
+    "formalCoverage": 75.9401,
+    "next": "Resume from v3.1.22 complete source and v3.1.23 APK assets, restore generic signed catalogue integration, verify real queries, persist source before activation; reuse staged objects, no recollection."
   }
 }
