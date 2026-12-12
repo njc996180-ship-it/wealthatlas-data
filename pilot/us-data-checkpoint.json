@@ -54,14 +54,7 @@
     "ACS": "4 existing tables packaged; no recollection; collector manual/push only",
     "publication": "Original-key signed sequence4 active in v2; staged immutable shards, independent verification before activation; automatic signing not established."
   },
-  "next": [
-    "Data-only geography directory release for Jiangsu that preserves embedded China/Japan nodes; focus real social-net-wealth and same-date enterprise market data; no unnecessary APK.",
-    "Use signed bindings for core data-only releases. Prioritize frozen current company/market gaps, missing comparable BEA industry, reliable consolidated net wealth and major economy geographic data. Actual phone confirmation remains pending.",
-    "Consume existing catalog sequence 2; next data-only expansion target frozen industry and enterprise/market gaps and independently reusable cross-economy wealth sources. No re-acquisition of this batch.",
-    "Reuse active signed catalog for compatible future data-only releases. Do not recollect or rebuild this batch. Native device HTTPS and cache persistence check pending; prioritize remaining real coverage gaps.",
-    "Replace weak aggregate-only county model with SIPP household-characteristic models and ACS matched household strata or PUMA microdata plus documented crosswalk. Validate on withheld state/year and independent county component evidence; do not rerun previous failed aggregate specifications unchanged.",
-    "Continue independent enterprise/market and BEA production gaps; do not count unverified quote candidates."
-  ],
+  "next": "US remains highest priority. Consolidated regional net wealth still unidentified; distinguish reproducible asset components from full wealth. Seek complete public/business asset accounts and regional external claims or a defensible independently validated method. Current same-date company gaps 16; historical SEC is not current. Industry payroll proxy yielded 1 of 8125 candidates, do not repeat it unchanged. No China work or APK rebuild.",
   "noAPK": true,
   "previousSignedDataset": {
     "path": "production/us-expanded/v1/index.json",
@@ -164,13 +157,13 @@
         "percent": 0.0313
       },
       "production": {
-        "available": 51148,
+        "available": 51149,
         "denominator": 67116,
         "official": 47502,
         "disclosedOrPublicMarket": 0,
-        "estimated": 3646,
-        "missing": 15968,
-        "percent": 76.2084
+        "estimated": 3647,
+        "missing": 15967,
+        "percent": 76.2098
       },
       "enterprise": {
         "available": 72,
@@ -210,8 +203,8 @@
       }
     },
     "indexBefore": 67.7217,
-    "indexAfter": 76.7161,
-    "deltaPercentagePoints": 8.9944,
+    "indexAfter": 76.7163,
+    "deltaPercentagePoints": 8.9946,
     "geographicSlots": {
       "country": {
         "available": 30,
@@ -241,13 +234,13 @@
         "percent": 62.7163
       },
       "county": {
-        "available": 71993,
+        "available": 71994,
         "denominator": 94320,
         "official": 68347,
         "disclosedOrPublicMarket": 0,
-        "estimated": 3646,
-        "missing": 22327,
-        "percent": 76.3285
+        "estimated": 3647,
+        "missing": 22326,
+        "percent": 76.3295
       },
       "NYCBoroughs": {
         "available": 136,
@@ -2227,5 +2220,178 @@
       "No evidence of live Android/HTTPS; do not count whole-world denominator"
     ],
     "next": "Data-only geography directory release for Jiangsu that preserves embedded China/Japan nodes; focus real social-net-wealth and same-date enterprise market data; no unnecessary APK."
+  },
+  "usCoreFocusBatch": {
+    "date": "2026-12-13 JST",
+    "app": "3.1.25",
+    "versionCode": 90,
+    "sequence": 5,
+    "status": "signed data-only US release; local actual client replay passed",
+    "stagingCommit": "9e74aaf0a93559123fb572eb1a2f459191b64cc0",
+    "workflows": [
+      49006371798,
+      49006796902
+    ],
+    "artifactId": 16630063076,
+    "artifactSHA256": "2a4d84832428d77b3a5b9c179b18c174152bfeada8018b4ec43229da49042423",
+    "index": "production/catalog/v1/index.json",
+    "indexBlob": "ef02166466059614fdcc7d8711279aa1f86f01f4",
+    "manifest": "921fc560ccdd60c93da8e51999240004591711cfc9d79285205e98231edf4f38",
+    "numeric": 61642,
+    "rows": 62209,
+    "newNumeric": 3111,
+    "objects": 270,
+    "metrics": 120,
+    "sources": 26,
+    "receipt": "pilot/us-core-focus-receipt.json",
+    "checks": {
+      "originalSignature": true,
+      "hashesAll270": true,
+      "queries": 3,
+      "addedNumeric": 3111,
+      "refreshTwoRequests": true,
+      "rollbackRejected": true,
+      "realBrowserPrimary": {
+        "newCells": 1,
+        "geo": "US-08043",
+        "sector": "bea:64",
+        "valueUSD": 1201215,
+        "officialOverlap": 0,
+        "unmapped": 0
+      },
+      "buildingQueryable": 3105,
+      "pageErrors": [],
+      "transport": "actual signed bytes local replay; no live Android/HTTPS validation"
+    },
+    "coverage": {
+      "targetVersion": "v1",
+      "before": 76.7161,
+      "primaryAfter": 76.7163,
+      "queryableAfter": 76.7163,
+      "deltaPP": 0.0002,
+      "byLens": {
+        "geography": {
+          "available": 3196,
+          "denominator": 3196,
+          "official": 3196,
+          "disclosedOrPublicMarket": 0,
+          "estimated": 0,
+          "missing": 0,
+          "percent": 100
+        },
+        "wealth": {
+          "available": 2,
+          "denominator": 6392,
+          "official": 2,
+          "disclosedOrPublicMarket": 0,
+          "estimated": 0,
+          "missing": 6390,
+          "percent": 0.0313
+        },
+        "production": {
+          "available": 51149,
+          "denominator": 67116,
+          "official": 47502,
+          "disclosedOrPublicMarket": 0,
+          "estimated": 3647,
+          "missing": 15967,
+          "percent": 76.2098
+        },
+        "enterprise": {
+          "available": 72,
+          "denominator": 88,
+          "official": 0,
+          "disclosedOrPublicMarket": 72,
+          "estimated": 0,
+          "missing": 16,
+          "percent": 81.8182
+        },
+        "market": {
+          "available": 69,
+          "denominator": 85,
+          "official": 0,
+          "disclosedOrPublicMarket": 69,
+          "estimated": 0,
+          "missing": 16,
+          "percent": 81.1765
+        },
+        "money": {
+          "available": 3125,
+          "denominator": 3196,
+          "official": 3125,
+          "disclosedOrPublicMarket": 0,
+          "estimated": 0,
+          "missing": 71,
+          "percent": 97.7785
+        },
+        "population": {
+          "available": 15980,
+          "denominator": 15980,
+          "official": 15980,
+          "disclosedOrPublicMarket": 0,
+          "estimated": 0,
+          "missing": 0,
+          "percent": 100
+        }
+      },
+      "county": {
+        "available": 71994,
+        "denominator": 94320,
+        "official": 68347,
+        "disclosedOrPublicMarket": 0,
+        "estimated": 3647,
+        "missing": 22326,
+        "percent": 76.3295
+      },
+      "state": {
+        "available": 1428,
+        "denominator": 1530,
+        "official": 1428,
+        "disclosedOrPublicMarket": 0,
+        "estimated": 0,
+        "missing": 102,
+        "percent": 93.3333
+      },
+      "national": {
+        "available": 30,
+        "denominator": 30,
+        "official": 30,
+        "disclosedOrPublicMarket": 0,
+        "estimated": 0,
+        "missing": 0,
+        "percent": 100
+      },
+      "nycBoroughs": {
+        "available": 136,
+        "denominator": 150,
+        "official": 132,
+        "disclosedOrPublicMarket": 0,
+        "estimated": 4,
+        "missing": 14,
+        "percent": 90.6667
+      }
+    },
+    "wealth": {
+      "FEMAcountyFacts": 3105,
+      "netWealthSlotsAdded": 0,
+      "IRSCountyInputs": 3143,
+      "stateHoldout": 51,
+      "priorHouseholdWAPE": 0.174395,
+      "bestNewHouseholdWAPE": 0.196045,
+      "capitalIncomeWAPE": 0.29728
+    },
+    "market": {
+      "historicalVerified": 5,
+      "period": "2026-09-30",
+      "currentGapClosed": 0,
+      "remaining": 16
+    },
+    "limitations": [
+      "FEMA building exposure is a modeled component, not social net wealth; no core wealth coverage added",
+      "new IRS model worse than prior household model; neither identifies consolidated social wealth",
+      "SEC direct automation HTTP 403, two rendered 13F tables and quarterly reports cross-checked for 5 historical companies only",
+      "no live Android/HTTPS validation"
+    ],
+    "next": "US remains highest priority. Consolidated regional net wealth still unidentified; distinguish reproducible asset components from full wealth. Seek complete public/business asset accounts and regional external claims or a defensible independently validated method. Current same-date company gaps 16; historical SEC is not current. Industry payroll proxy yielded 1 of 8125 candidates, do not repeat it unchanged. No China work or APK rebuild."
   }
 }
