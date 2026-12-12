@@ -52,7 +52,7 @@
   "automation": {
     "collection": "FDIC and BEA/Fed workflows completed; schedules configured; cron execution not witnessed",
     "ACS": "4 existing tables packaged; no recollection; collector manual/push only",
-    "publication": "sequence2 signed, CI passed; build84 supports registered ACS sources; future compatible update no APK"
+    "publication": "Original-key signed sequence4 active in v2; staged immutable shards, independent verification before activation; automatic signing not established."
   },
   "next": [
     "Reuse fixed v1 target script and previous app evidence",
@@ -413,6 +413,79 @@
   },
   "latestBatch": {
     "baseApp": "3.1.19",
+    "newApp": "3.1.20",
+    "versionCode": 85,
+    "baseData": "1b9cb036d28b3c068024bc7937c4079bf0f57952",
+    "productionActivationCommit": "262332d11f4679c4b325a7fe80461c7a3069c522",
+    "status": "signed sequence 4 activated; source/field compatibility and APK signature verified; live phone consumption pending",
+    "published": {
+      "path": "production/us-expanded/v2/index.json",
+      "sequence": 4,
+      "minAppVersion": 85,
+      "numeric": 1625141,
+      "rows": 1728206,
+      "objects": 1733,
+      "sources": 15,
+      "addedFromSequence2": 570529,
+      "sequence3Added": 234035,
+      "sequence4Added": 336494,
+      "manifestSHA256": "fdf25f4a181c6d68c084447486d6291017e214ac84cabc6b76db1e8f470e5283",
+      "activationVerificationRun": 48958226055,
+      "legacyV1Retained": true,
+      "pagesRun": 48958248345,
+      "pagesStatus": "completed",
+      "pagesConclusion": "success"
+    },
+    "reusedExistingSources": {
+      "CBP": {
+        "countyCodes": 3124,
+        "metrics": {
+          "ap": 101258,
+          "emp": 87238,
+          "est": 127177
+        },
+        "numeric": 315673,
+        "regionIndustryRows": 127177,
+        "threeDigitIndustries": 86
+      },
+      "EIA": {
+        "ambiguousOperatorIdsExcluded": 0,
+        "independent3plusGeographies": 856,
+        "independentOperatorIds": 4970,
+        "investorOwned3plusByLevel": {
+          "country": 1,
+          "county": 27,
+          "state": 41
+        },
+        "investorOwned3plusGeographies": 69,
+        "investorOwnedOperatorIds": 192,
+        "namedRegionOperatorAssociations": 20821,
+        "operatorIds": 5162,
+        "scope": "I/Q EIA operating entities; named associations by source geography only; distinct from enterprise valuations or total production. Investor-owned subset separate from Q and public entities."
+      }
+    },
+    "fixedCoverage": {
+      "targetVersion": "v1",
+      "indexBefore": 75.9401,
+      "indexAfter": 75.9401,
+      "deltaPP": 0,
+      "reason": "No new all-sector net wealth totals, GDP value-added slots, frozen equity/market samples, branch deposits or fixed ACS tables. Existing fixed geographic and seven-lens statistics reused unchanged. EIA source-geography associations separately measured (69 investor-owned 3+ geographies; 42 country/state, 27 county; not added to fixed enterprise metric or asserted geography equivalence)."
+    },
+    "validation": {
+      "actualReleaseSignatureAndAllShards": "pass",
+      "clientScopeActualManifest": "15 sources/954 metrics checked against registered contracts; prior entries retained",
+      "clientCompatibility": "actual seq3 signature checked; ephemeral signed fixture 8 queries, refresh index+manifest only, cache and no-op passed",
+      "apkOriginalCertificateAndPackage": "pass",
+      "oldDataShardsUnchanged": true,
+      "browserUI": "incomplete: loopback blocked and offline fixture timed out",
+      "device": "pending",
+      "liveManifestAndObjectQuery": "not observed from APK"
+    },
+    "noFurtherAPK": "Version 85 supports compatible 3-digit CBP and named EIA entries; legacy v1 index remains for V3.1.19.",
+    "next": "Phone refresh through public data update, check actual signed seq4 queries. Continue data only: address net wealth/valuation model evidence, BEA exception boundaries, local tax/finance coverage, and FRS organization ownership evidence. Do not recollect unchanged sources or claim facilities as companies."
+  },
+  "previousBatch": {
+    "baseApp": "3.1.19",
     "baseData": "5e995421eb073e2d5f9cc34a83ed57d5448cc701",
     "candidateDataHead": "8a05fc1ded0cfb7160d95225f100b2d4b39909e4",
     "status": "eight sources normalized into candidate compact shards; production unchanged",
@@ -547,64 +620,5 @@
     "models": "GDP holdout remains verified; no local all-sector wealth estimate. SIPP wealth means exclude top 1% and are conditional; not aggregate. County IRS tax liabilities are not local receipts.",
     "publication": "New sources are incompatible with V3.1.19 hardcoded 3/7-source manifest allowlist (app/compact-fact-release.js:60–63). Candidate manifest not signed or activated; sequence 2 and APK untouched. Future single data-compatibility batch must retain old source verification and source-specific unit/status handling.",
     "next": "Use candidate data and existing source archives; minimally register new source IDs and metric contracts in one release, integrate verified operating names (not facility owners), preserve same signing identity; do not recollect unchanged bulk sources. Review SIPP hierarchical label replay and preserve finance append when re-running normalizer. Continue wealth totals and private-equity holdout; fixed GDP, tax and county gaps."
-  },
-  "previousBatch": {
-    "baseApp": "3.1.19",
-    "baseData": "de360f315ceb7a5b77f0dacc365062774d01c228",
-    "collectionRun": 48885449059,
-    "collectionCommit": "a1a51b734fc0d8fb066629382e695d0a7ba35cf2",
-    "status": "candidate source acquisition and coverage audit completed; signed production sequence 2 unchanged",
-    "newCandidateSources": {
-      "EPA": {
-        "scope": "ECHO FRS subset; facilities not enterprises",
-        "facilityRows": 3301019,
-        "classifiedRegionSectorCells": 41782,
-        "sha256": "a5e35048b32b30dc032f50d9aaff44a8ee6d634cbe2352fe4e0a24a2aa2c760a",
-        "fixedSectorEvidence": {
-          "source": "ECHO FRS subset",
-          "classifiedCells": 39447,
-          "threePlusFacilityCells": 28347,
-          "geographies": 3151,
-          "denominator": 60724,
-          "note": "facility evidence only, not enterprise coverage"
-        }
-      },
-      "EIA": {
-        "plants": 17349,
-        "countyMatched": 16877,
-        "sourceSHA256": "2b27929d26cc1da9ad6a530da1cac6718cd8496098ee560c4d47cfffd96d08ba",
-        "operatorAssociations": {
-          "regions": 2090,
-          "states": 51,
-          "counties": 2038,
-          "uniqueOperators": 5162,
-          "threePlus": 1000,
-          "investorOwnedThreePlus": 69
-        }
-      },
-      "FDIC": {
-        "regions": 3158,
-        "threePlusInstitutions": 2631,
-        "branches": 75545,
-        "scope": "reused existing data; not new source observations"
-      },
-      "STC": {
-        "regions": 52,
-        "items": 25,
-        "numeric": 1179,
-        "notApplicable": 121,
-        "maximumNationalStateSumDifferenceRawUnits": 3605177,
-        "maximumNationalVs50StatesSumDifferenceRawUnits": 0,
-        "nationalExcludesDC": true
-      }
-    },
-    "fixedIndex": 75.9401,
-    "deltaPercentagePointsPublished": 0,
-    "models": "existing code and GDP holdout retained; no defensible new estimates",
-    "automation": "EPA/EIA/FDIC push workflow verified; second run 48886216099 reused ETags without downloading unchanged source bodies; fixed coverage audit succeeded. Scheduled execution configured but not yet observed. EIA associations refreshed by same coverage program; signing remains manual.",
-    "publication": "candidate files only, no APK or signed-index changes",
-    "next": "Continue gaps: EPA organization/ownership evidence separate from facilities; validate and sign compatible source additions; county fiscal and GDP gaps; model validation. No APK rebuild for ordinary data.",
-    "coverageReceipt": "pilot/us-operating-locations/coverage-receipt.json",
-    "coverageAuditRun": 48886216099
   }
 }
