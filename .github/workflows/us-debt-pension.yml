@@ -1,0 +1,25 @@
+name: Normalize county debt ranges and public pension balance sheets
+on:
+  push:
+    paths: ['pipeline/us_debt_pension_normalize.py', '.github/workflows/us-debt-pension.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  collect:
+    strategy:
+      fail-fast: false
+      matrix:
+        task: [debt, pension]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python pipeline/us_debt_pension_normalize.py ${{ matrix.task }}
+      - run: |
+          git config user.name 'wealthatlas-data-bot'
+          git config user.email 'wealthatlas-data-bot@users.noreply.github.com'
+          git add pilot/us-county-debt pilot/us-pensions 2>/dev/null || git add pilot
+          git diff --cached --quiet || git commit -m "Preserve US ${{ matrix.task }} source evidence"
+          git pull --rebase origin main
+          git push origin HEAD:main
