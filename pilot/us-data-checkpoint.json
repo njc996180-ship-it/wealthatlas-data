@@ -55,10 +55,10 @@
     "publication": "Original-key signed sequence4 active in v2; staged immutable shards, independent verification before activation; automatic signing not established."
   },
   "next": [
-    "Reuse fixed v1 target script and previous app evidence",
-    "Expand actual nonbank operating-location associations with bulk official data",
-    "Local net wealth and private-equity model calibration",
-    "Scheduled ACS acquisition and secure release"
+    "Calibrate local wealth with actual mortgage principal balances, other nonfinancial assets and cross-region ownership; gross housing assets are not net wealth; do not fill missing local wealth without evidence.",
+    "Reuse original source archives and current compact packaging to stage all new candidates; one consolidated compatibility release only when worthwhile. Keep production sequence 4 until actual original-key signing, scoped client validation and atomic activation.",
+    "Use explicit EPA FRS organization/affiliation role evidence for nonbank representative companies; no facility-as-company or unverifiable parent valuation.",
+    "Private-equity holdout and missing valuation/market frozen samples remain open; do not repeat SEC bulk 403 routes."
   ],
   "noAPK": true,
   "previousSignedDataset": {
@@ -409,7 +409,76 @@
       "subcounty geography",
       "local wealth components",
       "all monetary instruments and holders"
-    ]
+    ],
+    "latestCandidateEffectiveCoverage": {
+      "basis": "Candidate metrics use frozen PEP code overlap; government units distinct from county geography. Do not combine with fixed v1 production index.",
+      "housingGrossAssets": {
+        "national": [
+          1,
+          1
+        ],
+        "state": [
+          51,
+          51
+        ],
+        "county": [
+          3141,
+          3144
+        ]
+      },
+      "housingMedian": {
+        "national": [
+          1,
+          1
+        ],
+        "state": [
+          51,
+          51
+        ],
+        "county": [
+          3139,
+          3144
+        ]
+      },
+      "housingDistributionAndMortgageCount": {
+        "national": [
+          1,
+          1
+        ],
+        "state": [
+          51,
+          51
+        ],
+        "county": [
+          3144,
+          3144
+        ]
+      },
+      "representativeOperatingEntities3plus": {
+        "basis": "Existing source candidate FDIC bank institutions or investor-owned EIA utilities, deduplicated geography union, not all enterprises or app proof",
+        "country": {
+          "denominator": 1,
+          "bank": 1,
+          "power": 1,
+          "either": 1,
+          "both": 1
+        },
+        "state": {
+          "denominator": 51,
+          "bank": 51,
+          "power": 41,
+          "either": 51,
+          "both": 41
+        },
+        "county": {
+          "denominator": 3144,
+          "bank": 2579,
+          "power": 27,
+          "either": 2582,
+          "both": 24
+        }
+      }
+    }
   },
   "latestBatch": {
     "baseApp": "3.1.19",
@@ -620,5 +689,260 @@
     "models": "GDP holdout remains verified; no local all-sector wealth estimate. SIPP wealth means exclude top 1% and are conditional; not aggregate. County IRS tax liabilities are not local receipts.",
     "publication": "New sources are incompatible with V3.1.19 hardcoded 3/7-source manifest allowlist (app/compact-fact-release.js:60–63). Candidate manifest not signed or activated; sequence 2 and APK untouched. Future single data-compatibility batch must retain old source verification and source-specific unit/status handling.",
     "next": "Use candidate data and existing source archives; minimally register new source IDs and metric contracts in one release, integrate verified operating names (not facility owners), preserve same signing identity; do not recollect unchanged bulk sources. Review SIPP hierarchical label replay and preserve finance append when re-running normalizer. Continue wealth totals and private-equity holdout; fixed GDP, tax and county gaps."
+  },
+  "effectiveGapBatch": {
+    "date": "2026-12-12",
+    "baseApp": "3.1.20",
+    "versionCode": 85,
+    "baseProductionCommit": "ca2afead471dd633bc0e4e4b3a1afea2773d737b",
+    "baseProductionSequence": 4,
+    "candidateCommit": "6faacc0fdb5d51acd7e8e96a53bdff605a6e2076",
+    "workflowRun": 48962556587,
+    "workflowJob": 150594884677,
+    "receipt": "pilot/us-effective-gaps/receipt.json",
+    "status": "Acquired and independently read back new source-level candidates. No new signed production index or APK. Current app scope disallows the four new ACS source IDs and unregistered tax codes.",
+    "candidateNumeric": 157468,
+    "githubCandidateNumeric": 134035,
+    "archivedReuseNumeric": 23433,
+    "ACSQualityValues": 127825,
+    "sourceResults": {
+      "B25075": {
+        "geographyRows": 3196,
+        "marginOfError": 86292,
+        "numeric": 86292,
+        "scope": "Owner-occupied housing unit count by reported property value; not money",
+        "sha256": "d3f8885b4985fe40cf33ec3c5d3e4b14866f97f594c60db151d5183f242b5b44",
+        "table": "B25075",
+        "targetTotalFieldCoverage": {
+          "010": {
+            "available": 1,
+            "denominator": 1
+          },
+          "040": {
+            "available": 51,
+            "denominator": 51
+          },
+          "050": {
+            "available": 3144,
+            "denominator": 3144
+          }
+        }
+      },
+      "B25077": {
+        "geographyRows": 3196,
+        "marginOfError": 3191,
+        "numeric": 3191,
+        "scope": "Median owner-occupied housing value; not aggregate",
+        "sha256": "eee4954786ac3b01a306455750a4330e981dd186413eb3819d3b5584124865dd",
+        "table": "B25077",
+        "targetTotalFieldCoverage": {
+          "010": {
+            "available": 1,
+            "denominator": 1
+          },
+          "040": {
+            "available": 51,
+            "denominator": 51
+          },
+          "050": {
+            "available": 3139,
+            "denominator": 3144
+          }
+        }
+      },
+      "B25081": {
+        "geographyRows": 3196,
+        "marginOfError": 28764,
+        "numeric": 28764,
+        "scope": "Owner-occupied units by mortgage status; counts, not loan balances",
+        "sha256": "aa66fa155cd7bdbb8e85a38091ed317551dbc6fd31ffb7455413e18e08e0df1a",
+        "table": "B25081",
+        "targetTotalFieldCoverage": {
+          "010": {
+            "available": 1,
+            "denominator": 1
+          },
+          "040": {
+            "available": 51,
+            "denominator": 51
+          },
+          "050": {
+            "available": 3144,
+            "denominator": 3144
+          }
+        }
+      },
+      "B25082": {
+        "geographyRows": 3194,
+        "marginOfError": 9578,
+        "numeric": 9578,
+        "scope": "Aggregate value of owner-occupied housing by mortgage status; gross housing asset, not equity or mortgage debt",
+        "sha256": "98556f2415930cb2819b3bf1d77c3e8eb6ecca9316d61482ee4904747ebafa5e",
+        "table": "B25082",
+        "targetTotalFieldCoverage": {
+          "010": {
+            "available": 1,
+            "denominator": 1
+          },
+          "040": {
+            "available": 51,
+            "denominator": 51
+          },
+          "050": {
+            "available": 3141,
+            "denominator": 3144
+          }
+        }
+      },
+      "finance": {
+        "countyGovernmentUnits": 1564,
+        "numeric": 6210,
+        "sha256": "b5ba07e6b8e403b9ee63bb232ea5dedfe52b2d6fbaffd04eccf50ea39d70bf60",
+        "stateGovernmentUnits": 50,
+        "taxItems": {
+          "T10": 259,
+          "T11": 110,
+          "T12": 123,
+          "T13": 164,
+          "T14": 4,
+          "T15": 627,
+          "T16": 106,
+          "T19": 838,
+          "T20": 326,
+          "T21": 93,
+          "T22": 99,
+          "T23": 50,
+          "T24": 500,
+          "T25": 51,
+          "T27": 87,
+          "T28": 624,
+          "T29": 1283,
+          "T50": 46,
+          "T51": 435,
+          "T99": 385
+        }
+      }
+    },
+    "fiscalArchive": {
+      "file_id": "file_000000009ec882118ffe492e7ffdc157",
+      "library_file_id": "libfile_19a1e97a7340819197928ae29962aab5",
+      "path": "/财富 APK/US-fiscal-gaps-2022-2024.zip",
+      "bytes": 288647,
+      "sha256": "9956d86247cbc9d81cd4721fa57f39c07e16e8498af71ec753c59a64852e9aaf",
+      "sourceArchiveSHA256": "1ae9e39cb55170bbd0520f37e7eafc76b6374715fffc2e1cabac2bd0b03a8e79",
+      "results": {
+        "2022": {
+          "countyTaxNumeric": 8805,
+          "countyGovernmentUnits": 2747,
+          "sourceUnitDenominator": 3029,
+          "stateFinanceNumeric": 4561,
+          "aggregateGeographies": {
+            "combined": 52,
+            "state": 51,
+            "local": 52
+          },
+          "taxAccountingExact": 631
+        },
+        "2024": {
+          "countyTaxNumeric": 5553,
+          "countyGovernmentUnits": 1600,
+          "sourceUnitDenominator": 1751,
+          "stateFinanceNumeric": 4514,
+          "aggregateGeographies": {
+            "combined": 52,
+            "state": 51,
+            "local": 52
+          },
+          "taxAccountingExact": 632
+        }
+      },
+      "readback": "archive SHA256 exact; local replay byte-identical; 1263 reported state/local tax identities exact"
+    },
+    "effectiveCoverage": {
+      "basis": "Candidate metrics use frozen PEP code overlap; government units distinct from county geography. Do not combine with fixed v1 production index.",
+      "housingGrossAssets": {
+        "national": [
+          1,
+          1
+        ],
+        "state": [
+          51,
+          51
+        ],
+        "county": [
+          3141,
+          3144
+        ]
+      },
+      "housingMedian": {
+        "national": [
+          1,
+          1
+        ],
+        "state": [
+          51,
+          51
+        ],
+        "county": [
+          3139,
+          3144
+        ]
+      },
+      "housingDistributionAndMortgageCount": {
+        "national": [
+          1,
+          1
+        ],
+        "state": [
+          51,
+          51
+        ],
+        "county": [
+          3144,
+          3144
+        ]
+      },
+      "representativeOperatingEntities3plus": {
+        "basis": "Existing source candidate FDIC bank institutions or investor-owned EIA utilities, deduplicated geography union, not all enterprises or app proof",
+        "country": {
+          "denominator": 1,
+          "bank": 1,
+          "power": 1,
+          "either": 1,
+          "both": 1
+        },
+        "state": {
+          "denominator": 51,
+          "bank": 51,
+          "power": 41,
+          "either": 51,
+          "both": 41
+        },
+        "county": {
+          "denominator": 3144,
+          "bank": 2579,
+          "power": 27,
+          "either": 2582,
+          "both": 24
+        }
+      }
+    },
+    "fixedCoverage": {
+      "before": 75.9401,
+      "after": 75.9401,
+      "deltaPP": 0,
+      "reason": "New candidates not signed/registered, not complete social net wealth or new fixed GDP/market/deposit/population slots."
+    },
+    "checks": {
+      "repositoryReadback": "all 5 candidate files read back; observed and MOE counts match, duplicate keys zero; B25082 component total identities max discrepancy USD100 across 3192 complete rows; retain original rounded totals; no imputation added",
+      "appSource": "restored exact V3.1.20 source SHA; app/compact-fact-release.js lines 60-74 and 80-105 hardcoded ACS and tax metric scopes",
+      "raw2022and2024": "existing archives only; exact source line, flags, geography/level, CV and hash retained; no new paid service"
+    },
+    "remaining": [
+      "Calibrate local wealth with actual mortgage principal balances, other nonfinancial assets and cross-region ownership; gross housing assets are not net wealth; do not fill missing local wealth without evidence.",
+      "Reuse original source archives and current compact packaging to stage all new candidates; one consolidated compatibility release only when worthwhile. Keep production sequence 4 until actual original-key signing, scoped client validation and atomic activation.",
+      "Use explicit EPA FRS organization/affiliation role evidence for nonbank representative companies; no facility-as-company or unverifiable parent valuation.",
+      "Private-equity holdout and missing valuation/market frozen samples remain open; do not repeat SEC bulk 403 routes."
+    ]
   }
 }
