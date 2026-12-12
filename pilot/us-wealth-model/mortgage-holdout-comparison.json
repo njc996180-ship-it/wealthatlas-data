@@ -1,0 +1,1331 @@
+{
+  "scope": "FHFA first-lien mortgage balance, not household total debt or net wealth; five competing leave-one-state-out rules on 51 state/DC records, model-selection optimism; no independent county validation or publication",
+  "sourcePeriod": "2024Q4 FHFA vs 2020-2024 ACS",
+  "baselineWAPE": "0.1048120165254054631263228781",
+  "results": [
+    {
+      "name": "regionValue",
+      "wape": 0.0695782365805058,
+      "maxRelativeError": 0.22402579934362934,
+      "predictions": [
+        {
+          "fips": "02",
+          "actual": 25900000000,
+          "predicted": 20097731797
+        },
+        {
+          "fips": "01",
+          "actual": 127000000000,
+          "predicted": 122386976486
+        },
+        {
+          "fips": "05",
+          "actual": 63000000000,
+          "predicted": 61925053141
+        },
+        {
+          "fips": "04",
+          "actual": 315500000000,
+          "predicted": 267948644947
+        },
+        {
+          "fips": "06",
+          "actual": 2129600000000,
+          "predicted": 2459735434454
+        },
+        {
+          "fips": "08",
+          "actual": 353000000000,
+          "predicted": 316417048255
+        },
+        {
+          "fips": "09",
+          "actual": 153400000000,
+          "predicted": 143086830795
+        },
+        {
+          "fips": "11",
+          "actual": 47400000000,
+          "predicted": 50146312877
+        },
+        {
+          "fips": "10",
+          "actual": 45300000000,
+          "predicted": 41810451608
+        },
+        {
+          "fips": "12",
+          "actual": 855700000000,
+          "predicted": 870296157487
+        },
+        {
+          "fips": "13",
+          "actual": 373600000000,
+          "predicted": 368545732152
+        },
+        {
+          "fips": "15",
+          "actual": 73000000000,
+          "predicted": 86484737203
+        },
+        {
+          "fips": "19",
+          "actual": 76100000000,
+          "predicted": 76681160095
+        },
+        {
+          "fips": "16",
+          "actual": 78600000000,
+          "predicted": 72815869573
+        },
+        {
+          "fips": "17",
+          "actual": 380700000000,
+          "predicted": 362777434014
+        },
+        {
+          "fips": "18",
+          "actual": 173700000000,
+          "predicted": 170168866042
+        },
+        {
+          "fips": "20",
+          "actual": 70100000000,
+          "predicted": 69028011634
+        },
+        {
+          "fips": "21",
+          "actual": 95700000000,
+          "predicted": 106413821535
+        },
+        {
+          "fips": "22",
+          "actual": 104600000000,
+          "predicted": 102151656269
+        },
+        {
+          "fips": "25",
+          "actual": 356300000000,
+          "predicted": 362952783573
+        },
+        {
+          "fips": "24",
+          "actual": 313200000000,
+          "predicted": 316491274477
+        },
+        {
+          "fips": "23",
+          "actual": 44900000000,
+          "predicted": 44509864322
+        },
+        {
+          "fips": "26",
+          "actual": 259100000000,
+          "predicted": 267528352226
+        },
+        {
+          "fips": "27",
+          "actual": 208400000000,
+          "predicted": 212496262272
+        },
+        {
+          "fips": "29",
+          "actual": 162400000000,
+          "predicted": 155431068583
+        },
+        {
+          "fips": "28",
+          "actual": 52200000000,
+          "predicted": 54853352001
+        },
+        {
+          "fips": "30",
+          "actual": 37800000000,
+          "predicted": 39120778834
+        },
+        {
+          "fips": "37",
+          "actual": 374700000000,
+          "predicted": 375191224446
+        },
+        {
+          "fips": "38",
+          "actual": 20600000000,
+          "predicted": 17402087199
+        },
+        {
+          "fips": "31",
+          "actual": 50300000000,
+          "predicted": 47815638163
+        },
+        {
+          "fips": "33",
+          "actual": 55000000000,
+          "predicted": 55239031704
+        },
+        {
+          "fips": "34",
+          "actual": 388500000000,
+          "predicted": 356589521113
+        },
+        {
+          "fips": "35",
+          "actual": 53500000000,
+          "predicted": 45464073190
+        },
+        {
+          "fips": "32",
+          "actual": 140300000000,
+          "predicted": 109782214243
+        },
+        {
+          "fips": "36",
+          "actual": 644400000000,
+          "predicted": 705150819155
+        },
+        {
+          "fips": "39",
+          "actual": 272400000000,
+          "predicted": 283752240613
+        },
+        {
+          "fips": "40",
+          "actual": 82300000000,
+          "predicted": 83556489839
+        },
+        {
+          "fips": "41",
+          "actual": 185100000000,
+          "predicted": 179043677279
+        },
+        {
+          "fips": "42",
+          "actual": 343100000000,
+          "predicted": 329318858911
+        },
+        {
+          "fips": "44",
+          "actual": 42200000000,
+          "predicted": 41888497932
+        },
+        {
+          "fips": "45",
+          "actual": 180200000000,
+          "predicted": 179488279242
+        },
+        {
+          "fips": "46",
+          "actual": 23800000000,
+          "predicted": 23145825781
+        },
+        {
+          "fips": "47",
+          "actual": 221300000000,
+          "predicted": 236158475401
+        },
+        {
+          "fips": "48",
+          "actual": 893700000000,
+          "predicted": 841655736345
+        },
+        {
+          "fips": "49",
+          "actual": 168300000000,
+          "predicted": 142439299018
+        },
+        {
+          "fips": "51",
+          "actual": 414300000000,
+          "predicted": 425984155064
+        },
+        {
+          "fips": "50",
+          "actual": 19200000000,
+          "predicted": 21172273556
+        },
+        {
+          "fips": "53",
+          "actual": 413700000000,
+          "predicted": 416662151329
+        },
+        {
+          "fips": "55",
+          "actual": 160000000000,
+          "predicted": 171240753097
+        },
+        {
+          "fips": "54",
+          "actual": 31300000000,
+          "predicted": 32962831980
+        },
+        {
+          "fips": "56",
+          "actual": 20500000000,
+          "predicted": 18727852640
+        }
+      ]
+    },
+    {
+      "name": "value",
+      "wape": 0.1048120165253924,
+      "maxRelativeError": 0.28976256578082193,
+      "predictions": [
+        {
+          "fips": "02",
+          "actual": 25900000000,
+          "predicted": 21940161285
+        },
+        {
+          "fips": "01",
+          "actual": 127000000000,
+          "predicted": 109489701135
+        },
+        {
+          "fips": "05",
+          "actual": 63000000000,
+          "predicted": 55398582423
+        },
+        {
+          "fips": "04",
+          "actual": 315500000000,
+          "predicted": 295209634976
+        },
+        {
+          "fips": "06",
+          "actual": 2129600000000,
+          "predicted": 2566329413207
+        },
+        {
+          "fips": "08",
+          "actual": 353000000000,
+          "predicted": 348082884281
+        },
+        {
+          "fips": "09",
+          "actual": 153400000000,
+          "predicted": 154180929310
+        },
+        {
+          "fips": "11",
+          "actual": 47400000000,
+          "predicted": 44839740606
+        },
+        {
+          "fips": "10",
+          "actual": 45300000000,
+          "predicted": 37424217577
+        },
+        {
+          "fips": "12",
+          "actual": 855700000000,
+          "predicted": 770800832797
+        },
+        {
+          "fips": "13",
+          "actual": 373600000000,
+          "predicted": 329007496873
+        },
+        {
+          "fips": "15",
+          "actual": 73000000000,
+          "predicted": 94152667302
+        },
+        {
+          "fips": "19",
+          "actual": 76100000000,
+          "predicted": 74186932801
+        },
+        {
+          "fips": "16",
+          "actual": 78600000000,
+          "predicted": 79522682716
+        },
+        {
+          "fips": "17",
+          "actual": 380700000000,
+          "predicted": 353779171051
+        },
+        {
+          "fips": "18",
+          "actual": 173700000000,
+          "predicted": 164905622844
+        },
+        {
+          "fips": "20",
+          "actual": 70100000000,
+          "predicted": 66834762197
+        },
+        {
+          "fips": "21",
+          "actual": 95700000000,
+          "predicted": 94990484993
+        },
+        {
+          "fips": "22",
+          "actual": 104600000000,
+          "predicted": 91372684660
+        },
+        {
+          "fips": "25",
+          "actual": 356300000000,
+          "predicted": 388875854299
+        },
+        {
+          "fips": "24",
+          "actual": 313200000000,
+          "predicted": 282304874763
+        },
+        {
+          "fips": "23",
+          "actual": 44900000000,
+          "predicted": 47736411418
+        },
+        {
+          "fips": "26",
+          "actual": 259100000000,
+          "predicted": 257749869276
+        },
+        {
+          "fips": "27",
+          "actual": 208400000000,
+          "predicted": 205174044714
+        },
+        {
+          "fips": "29",
+          "actual": 162400000000,
+          "predicted": 150869524906
+        },
+        {
+          "fips": "28",
+          "actual": 52200000000,
+          "predicted": 49047351147
+        },
+        {
+          "fips": "30",
+          "actual": 37800000000,
+          "predicted": 42661892426
+        },
+        {
+          "fips": "37",
+          "actual": 374700000000,
+          "predicted": 334630391959
+        },
+        {
+          "fips": "38",
+          "actual": 20600000000,
+          "predicted": 16867834148
+        },
+        {
+          "fips": "31",
+          "actual": 50300000000,
+          "predicted": 46328936895
+        },
+        {
+          "fips": "33",
+          "actual": 55000000000,
+          "predicted": 59231922631
+        },
+        {
+          "fips": "34",
+          "actual": 388500000000,
+          "predicted": 388325029880
+        },
+        {
+          "fips": "35",
+          "actual": 53500000000,
+          "predicted": 49660221140
+        },
+        {
+          "fips": "32",
+          "actual": 140300000000,
+          "predicted": 120435938408
+        },
+        {
+          "fips": "36",
+          "actual": 644400000000,
+          "predicted": 739918913631
+        },
+        {
+          "fips": "39",
+          "actual": 272400000000,
+          "predicted": 272996715448
+        },
+        {
+          "fips": "40",
+          "actual": 82300000000,
+          "predicted": 74709533669
+        },
+        {
+          "fips": "41",
+          "actual": 185100000000,
+          "predicted": 195703581482
+        },
+        {
+          "fips": "42",
+          "actual": 343100000000,
+          "predicted": 355805664234
+        },
+        {
+          "fips": "44",
+          "actual": 42200000000,
+          "predicted": 44922875740
+        },
+        {
+          "fips": "45",
+          "actual": 180200000000,
+          "predicted": 160396804152
+        },
+        {
+          "fips": "46",
+          "actual": 23800000000,
+          "predicted": 22408813307
+        },
+        {
+          "fips": "47",
+          "actual": 221300000000,
+          "predicted": 210427824656
+        },
+        {
+          "fips": "48",
+          "actual": 893700000000,
+          "predicted": 753748723975
+        },
+        {
+          "fips": "49",
+          "actual": 168300000000,
+          "predicted": 156178264269
+        },
+        {
+          "fips": "51",
+          "actual": 414300000000,
+          "predicted": 379092144149
+        },
+        {
+          "fips": "50",
+          "actual": 19200000000,
+          "predicted": 22682086458
+        },
+        {
+          "fips": "53",
+          "actual": 413700000000,
+          "predicted": 455570884615
+        },
+        {
+          "fips": "55",
+          "actual": 160000000000,
+          "predicted": 164816870605
+        },
+        {
+          "fips": "54",
+          "actual": 31300000000,
+          "predicted": 29483915189
+        },
+        {
+          "fips": "56",
+          "actual": 20500000000,
+          "predicted": 20430594426
+        }
+      ]
+    },
+    {
+      "name": "blend",
+      "wape": 0.122690800942595,
+      "maxRelativeError": 0.4316796732587859,
+      "predictions": [
+        {
+          "fips": "02",
+          "actual": 25900000000,
+          "predicted": 23922518231
+        },
+        {
+          "fips": "01",
+          "actual": 127000000000,
+          "predicted": 145562143796
+        },
+        {
+          "fips": "05",
+          "actual": 63000000000,
+          "predicted": 78297738293
+        },
+        {
+          "fips": "04",
+          "actual": 315500000000,
+          "predicted": 288891178435
+        },
+        {
+          "fips": "06",
+          "actual": 2129600000000,
+          "predicted": 1840124924941
+        },
+        {
+          "fips": "08",
+          "actual": 353000000000,
+          "predicted": 303039865315
+        },
+        {
+          "fips": "09",
+          "actual": 153400000000,
+          "predicted": 150491328999
+        },
+        {
+          "fips": "11",
+          "actual": 47400000000,
+          "predicted": 34547201594
+        },
+        {
+          "fips": "10",
+          "actual": 45300000000,
+          "predicted": 41034536469
+        },
+        {
+          "fips": "12",
+          "actual": 855700000000,
+          "predicted": 780356148471
+        },
+        {
+          "fips": "13",
+          "actual": 373600000000,
+          "predicted": 367251453103
+        },
+        {
+          "fips": "15",
+          "actual": 73000000000,
+          "predicted": 70203497171
+        },
+        {
+          "fips": "19",
+          "actual": 76100000000,
+          "predicted": 104180065824
+        },
+        {
+          "fips": "16",
+          "actual": 78600000000,
+          "predicted": 77870210331
+        },
+        {
+          "fips": "17",
+          "actual": 380700000000,
+          "predicted": 424060600209
+        },
+        {
+          "fips": "18",
+          "actual": 173700000000,
+          "predicted": 229255407319
+        },
+        {
+          "fips": "20",
+          "actual": 70100000000,
+          "predicted": 87554750205
+        },
+        {
+          "fips": "21",
+          "actual": 95700000000,
+          "predicted": 130963827764
+        },
+        {
+          "fips": "22",
+          "actual": 104600000000,
+          "predicted": 121617432597
+        },
+        {
+          "fips": "25",
+          "actual": 356300000000,
+          "predicted": 331395000461
+        },
+        {
+          "fips": "24",
+          "actual": 313200000000,
+          "predicted": 275920986750
+        },
+        {
+          "fips": "23",
+          "actual": 44900000000,
+          "predicted": 54411188441
+        },
+        {
+          "fips": "26",
+          "actual": 259100000000,
+          "predicted": 337143995139
+        },
+        {
+          "fips": "27",
+          "actual": 208400000000,
+          "predicted": 230194982883
+        },
+        {
+          "fips": "29",
+          "actual": 162400000000,
+          "predicted": 198793469580
+        },
+        {
+          "fips": "28",
+          "actual": 52200000000,
+          "predicted": 71879157433
+        },
+        {
+          "fips": "30",
+          "actual": 37800000000,
+          "predicted": 41974110385
+        },
+        {
+          "fips": "37",
+          "actual": 374700000000,
+          "predicted": 376525996479
+        },
+        {
+          "fips": "38",
+          "actual": 20600000000,
+          "predicted": 21400012343
+        },
+        {
+          "fips": "31",
+          "actual": 50300000000,
+          "predicted": 60229107951
+        },
+        {
+          "fips": "33",
+          "actual": 55000000000,
+          "predicted": 59593216454
+        },
+        {
+          "fips": "34",
+          "actual": 388500000000,
+          "predicted": 364041041716
+        },
+        {
+          "fips": "35",
+          "actual": 53500000000,
+          "predicted": 60887045363
+        },
+        {
+          "fips": "32",
+          "actual": 140300000000,
+          "predicted": 116698293275
+        },
+        {
+          "fips": "36",
+          "actual": 644400000000,
+          "predicted": 657683523021
+        },
+        {
+          "fips": "39",
+          "actual": 272400000000,
+          "predicted": 376745367798
+        },
+        {
+          "fips": "40",
+          "actual": 82300000000,
+          "predicted": 103372647270
+        },
+        {
+          "fips": "41",
+          "actual": 185100000000,
+          "predicted": 181427735946
+        },
+        {
+          "fips": "42",
+          "actual": 343100000000,
+          "predicted": 434159617638
+        },
+        {
+          "fips": "44",
+          "actual": 42200000000,
+          "predicted": 44767671663
+        },
+        {
+          "fips": "45",
+          "actual": 180200000000,
+          "predicted": 184064126255
+        },
+        {
+          "fips": "46",
+          "actual": 23800000000,
+          "predicted": 27490174133
+        },
+        {
+          "fips": "47",
+          "actual": 221300000000,
+          "predicted": 236065300345
+        },
+        {
+          "fips": "48",
+          "actual": 893700000000,
+          "predicted": 837376418627
+        },
+        {
+          "fips": "49",
+          "actual": 168300000000,
+          "predicted": 142725924768
+        },
+        {
+          "fips": "51",
+          "actual": 414300000000,
+          "predicted": 369395582874
+        },
+        {
+          "fips": "50",
+          "actual": 19200000000,
+          "predicted": 25640301880
+        },
+        {
+          "fips": "53",
+          "actual": 413700000000,
+          "predicted": 380466769990
+        },
+        {
+          "fips": "55",
+          "actual": 160000000000,
+          "predicted": 205880861030
+        },
+        {
+          "fips": "54",
+          "actual": 31300000000,
+          "predicted": 44811573773
+        },
+        {
+          "fips": "56",
+          "actual": 20500000000,
+          "predicted": 21823436599
+        }
+      ]
+    },
+    {
+      "name": "regionCount",
+      "wape": 0.2048397465405876,
+      "maxRelativeError": 0.9718753920747664,
+      "predictions": [
+        {
+          "fips": "02",
+          "actual": 25900000000,
+          "predicted": 37576000951
+        },
+        {
+          "fips": "01",
+          "actual": 127000000000,
+          "predicted": 170201994027
+        },
+        {
+          "fips": "05",
+          "actual": 63000000000,
+          "predicted": 94702057270
+        },
+        {
+          "fips": "04",
+          "actual": 315500000000,
+          "predicted": 420575247756
+        },
+        {
+          "fips": "06",
+          "actual": 2129600000000,
+          "predicted": 1465512622377
+        },
+        {
+          "fips": "08",
+          "actual": 353000000000,
+          "predicted": 378476751345
+        },
+        {
+          "fips": "09",
+          "actual": 153400000000,
+          "predicted": 146755495320
+        },
+        {
+          "fips": "11",
+          "actual": 47400000000,
+          "predicted": 22512855441
+        },
+        {
+          "fips": "10",
+          "actual": 45300000000,
+          "predicted": 41568067996
+        },
+        {
+          "fips": "12",
+          "actual": 855700000000,
+          "predicted": 715871278808
+        },
+        {
+          "fips": "13",
+          "actual": 373600000000,
+          "predicted": 377188393731
+        },
+        {
+          "fips": "15",
+          "actual": 73000000000,
+          "predicted": 66943789438
+        },
+        {
+          "fips": "19",
+          "actual": 76100000000,
+          "predicted": 89805704094
+        },
+        {
+          "fips": "16",
+          "actual": 78600000000,
+          "predicted": 111154640598
+        },
+        {
+          "fips": "17",
+          "actual": 380700000000,
+          "predicted": 315489578669
+        },
+        {
+          "fips": "18",
+          "actual": 173700000000,
+          "predicted": 196477364865
+        },
+        {
+          "fips": "20",
+          "actual": 70100000000,
+          "predicted": 72136595630
+        },
+        {
+          "fips": "21",
+          "actual": 95700000000,
+          "predicted": 156867449545
+        },
+        {
+          "fips": "22",
+          "actual": 104600000000,
+          "predicted": 142204844326
+        },
+        {
+          "fips": "25",
+          "actual": 356300000000,
+          "predicted": 263972856078
+        },
+        {
+          "fips": "24",
+          "actual": 313200000000,
+          "predicted": 248241385004
+        },
+        {
+          "fips": "23",
+          "actual": 44900000000,
+          "predicted": 61651519580
+        },
+        {
+          "fips": "26",
+          "actual": 259100000000,
+          "predicted": 277203680152
+        },
+        {
+          "fips": "27",
+          "actual": 208400000000,
+          "predicted": 165839126248
+        },
+        {
+          "fips": "29",
+          "actual": 162400000000,
+          "predicted": 163687532976
+        },
+        {
+          "fips": "28",
+          "actual": 52200000000,
+          "predicted": 88699789834
+        },
+        {
+          "fips": "30",
+          "actual": 37800000000,
+          "predicted": 60027941847
+        },
+        {
+          "fips": "37",
+          "actual": 374700000000,
+          "predicted": 389889713647
+        },
+        {
+          "fips": "38",
+          "actual": 20600000000,
+          "predicted": 17273600975
+        },
+        {
+          "fips": "31",
+          "actual": 50300000000,
+          "predicted": 49366754306
+        },
+        {
+          "fips": "33",
+          "actual": 55000000000,
+          "predicted": 60227179503
+        },
+        {
+          "fips": "34",
+          "actual": 388500000000,
+          "predicted": 332603173219
+        },
+        {
+          "fips": "35",
+          "actual": 53500000000,
+          "predicted": 105495333476
+        },
+        {
+          "fips": "32",
+          "actual": 140300000000,
+          "predicted": 164745958158
+        },
+        {
+          "fips": "36",
+          "actual": 644400000000,
+          "predicted": 554689193921
+        },
+        {
+          "fips": "39",
+          "actual": 272400000000,
+          "predicted": 324174521118
+        },
+        {
+          "fips": "40",
+          "actual": 82300000000,
+          "predicted": 123723672065
+        },
+        {
+          "fips": "41",
+          "actual": 185100000000,
+          "predicted": 245788677643
+        },
+        {
+          "fips": "42",
+          "actual": 343100000000,
+          "predicted": 560505633790
+        },
+        {
+          "fips": "44",
+          "actual": 42200000000,
+          "predicted": 44766605284
+        },
+        {
+          "fips": "45",
+          "actual": 180200000000,
+          "predicted": 193749092312
+        },
+        {
+          "fips": "46",
+          "actual": 23800000000,
+          "predicted": 21704383732
+        },
+        {
+          "fips": "47",
+          "actual": 221300000000,
+          "predicted": 244371786636
+        },
+        {
+          "fips": "48",
+          "actual": 893700000000,
+          "predicted": 846950755001
+        },
+        {
+          "fips": "49",
+          "actual": 168300000000,
+          "predicted": 188520508692
+        },
+        {
+          "fips": "51",
+          "actual": 414300000000,
+          "predicted": 330060343255
+        },
+        {
+          "fips": "50",
+          "actual": 19200000000,
+          "predicted": 28779001034
+        },
+        {
+          "fips": "53",
+          "actual": 413700000000,
+          "predicted": 449621684295
+        },
+        {
+          "fips": "55",
+          "actual": 160000000000,
+          "predicted": 164046433516
+        },
+        {
+          "fips": "54",
+          "actual": 31300000000,
+          "predicted": 56234138832
+        },
+        {
+          "fips": "56",
+          "actual": 20500000000,
+          "predicted": 33681241417
+        }
+      ]
+    },
+    {
+      "name": "count",
+      "wape": 0.2826896317863802,
+      "maxRelativeError": 0.9213812254632587,
+      "predictions": [
+        {
+          "fips": "02",
+          "actual": 25900000000,
+          "predicted": 25904875178
+        },
+        {
+          "fips": "01",
+          "actual": 127000000000,
+          "predicted": 181634586456
+        },
+        {
+          "fips": "05",
+          "actual": 63000000000,
+          "predicted": 101196894164
+        },
+        {
+          "fips": "04",
+          "actual": 315500000000,
+          "predicted": 282572721893
+        },
+        {
+          "fips": "06",
+          "actual": 2129600000000,
+          "predicted": 1113920436676
+        },
+        {
+          "fips": "08",
+          "actual": 353000000000,
+          "predicted": 257996846349
+        },
+        {
+          "fips": "09",
+          "actual": 153400000000,
+          "predicted": 146801728688
+        },
+        {
+          "fips": "11",
+          "actual": 47400000000,
+          "predicted": 24254662581
+        },
+        {
+          "fips": "10",
+          "actual": 45300000000,
+          "predicted": 44644855361
+        },
+        {
+          "fips": "12",
+          "actual": 855700000000,
+          "predicted": 789911464146
+        },
+        {
+          "fips": "13",
+          "actual": 373600000000,
+          "predicted": 405495409333
+        },
+        {
+          "fips": "15",
+          "actual": 73000000000,
+          "predicted": 46254327041
+        },
+        {
+          "fips": "19",
+          "actual": 76100000000,
+          "predicted": 134173198847
+        },
+        {
+          "fips": "16",
+          "actual": 78600000000,
+          "predicted": 76217737947
+        },
+        {
+          "fips": "17",
+          "actual": 380700000000,
+          "predicted": 494342029367
+        },
+        {
+          "fips": "18",
+          "actual": 173700000000,
+          "predicted": 293605191794
+        },
+        {
+          "fips": "20",
+          "actual": 70100000000,
+          "predicted": 108274738213
+        },
+        {
+          "fips": "21",
+          "actual": 95700000000,
+          "predicted": 166937170535
+        },
+        {
+          "fips": "22",
+          "actual": 104600000000,
+          "predicted": 151862180534
+        },
+        {
+          "fips": "25",
+          "actual": 356300000000,
+          "predicted": 273914146624
+        },
+        {
+          "fips": "24",
+          "actual": 313200000000,
+          "predicted": 269537098737
+        },
+        {
+          "fips": "23",
+          "actual": 44900000000,
+          "predicted": 61085965464
+        },
+        {
+          "fips": "26",
+          "actual": 259100000000,
+          "predicted": 416538121002
+        },
+        {
+          "fips": "27",
+          "actual": 208400000000,
+          "predicted": 255215921052
+        },
+        {
+          "fips": "29",
+          "actual": 162400000000,
+          "predicted": 246717414253
+        },
+        {
+          "fips": "28",
+          "actual": 52200000000,
+          "predicted": 94710963719
+        },
+        {
+          "fips": "30",
+          "actual": 37800000000,
+          "predicted": 41286328343
+        },
+        {
+          "fips": "37",
+          "actual": 374700000000,
+          "predicted": 418421600999
+        },
+        {
+          "fips": "38",
+          "actual": 20600000000,
+          "predicted": 25932190539
+        },
+        {
+          "fips": "31",
+          "actual": 50300000000,
+          "predicted": 74129279008
+        },
+        {
+          "fips": "33",
+          "actual": 55000000000,
+          "predicted": 59954510277
+        },
+        {
+          "fips": "34",
+          "actual": 388500000000,
+          "predicted": 339757053552
+        },
+        {
+          "fips": "35",
+          "actual": 53500000000,
+          "predicted": 72113869586
+        },
+        {
+          "fips": "32",
+          "actual": 140300000000,
+          "predicted": 112960648143
+        },
+        {
+          "fips": "36",
+          "actual": 644400000000,
+          "predicted": 575448132411
+        },
+        {
+          "fips": "39",
+          "actual": 272400000000,
+          "predicted": 480494020147
+        },
+        {
+          "fips": "40",
+          "actual": 82300000000,
+          "predicted": 132035760871
+        },
+        {
+          "fips": "41",
+          "actual": 185100000000,
+          "predicted": 167151890411
+        },
+        {
+          "fips": "42",
+          "actual": 343100000000,
+          "predicted": 512513571043
+        },
+        {
+          "fips": "44",
+          "actual": 42200000000,
+          "predicted": 44612467586
+        },
+        {
+          "fips": "45",
+          "actual": 180200000000,
+          "predicted": 207731448358
+        },
+        {
+          "fips": "46",
+          "actual": 23800000000,
+          "predicted": 32571534959
+        },
+        {
+          "fips": "47",
+          "actual": 221300000000,
+          "predicted": 261702776034
+        },
+        {
+          "fips": "48",
+          "actual": 893700000000,
+          "predicted": 921004113280
+        },
+        {
+          "fips": "49",
+          "actual": 168300000000,
+          "predicted": 129273585267
+        },
+        {
+          "fips": "51",
+          "actual": 414300000000,
+          "predicted": 359699021599
+        },
+        {
+          "fips": "50",
+          "actual": 19200000000,
+          "predicted": 28598517301
+        },
+        {
+          "fips": "53",
+          "actual": 413700000000,
+          "predicted": 305362655365
+        },
+        {
+          "fips": "55",
+          "actual": 160000000000,
+          "predicted": 246944851455
+        },
+        {
+          "fips": "54",
+          "actual": 31300000000,
+          "predicted": 60139232357
+        },
+        {
+          "fips": "56",
+          "actual": 20500000000,
+          "predicted": 23216278773
+        }
+      ]
+    }
+  ],
+  "inputs": [
+    {
+      "path": "pilot/us-mortgage-balance/receipt.json",
+      "blob": "0cbd188f4d424118a47bf200d4d480f3d5b7eea3"
+    },
+    {
+      "path": "pilot/us-effective-gaps/B25082.json",
+      "blob": "de182fc666bb7b24c90e0349149326275a727088"
+    },
+    {
+      "path": "pilot/us-effective-gaps/B25081.json",
+      "blob": "6728bbb452ddba1bed631f771b69b3dafced1cba"
+    }
+  ]
+}
