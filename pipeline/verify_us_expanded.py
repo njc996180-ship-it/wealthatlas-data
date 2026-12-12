@@ -1,8 +1,8 @@
 """Independent signed expanded dataset integrity audit; never uses private keys."""
-import base64,hashlib,json,gzip,subprocess,tempfile
+import base64,hashlib,json,gzip,subprocess,tempfile,sys
 from pathlib import Path
 from us_derived import PUBLIC
-ROOT=Path(__file__).resolve().parents[1]/'production/us-expanded/v1'
+ROOT=Path(__file__).resolve().parents[1]/('production/us-expanded/'+(sys.argv[1] if len(sys.argv)>1 else 'v1'))
 def sha(b):return hashlib.sha256(b).hexdigest()
 def main():
     env=json.loads((ROOT/'index.json').read_bytes());p=base64.b64decode(env['payload'],validate=True);sig=base64.b64decode(env['signature'],validate=True)
