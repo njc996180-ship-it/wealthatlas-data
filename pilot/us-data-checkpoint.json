@@ -54,8 +54,12 @@
     "ACS": "4 existing tables packaged; no recollection; collector manual/push only",
     "publication": "Original-key signed sequence4 active in v2; staged immutable shards, independent verification before activation; automatic signing not established."
   },
-  "next": "Do not reacquire completed sources. Validate SIPP replicate-weight precision and official benchmarks, county-level household asset/liability model with independent county target and out-of-sample validation; keep household separate from social net wealth. Resolve market/share counts/rights; continue data-only releases using existing signed pipeline. Phone check new fiscal and association views when available.",
-  "noAPK": false,
+  "next": [
+    "Replace weak aggregate-only county model with SIPP household-characteristic models and ACS matched household strata or PUMA microdata plus documented crosswalk. Validate on withheld state/year and independent county component evidence; do not rerun previous failed aggregate specifications unchanged.",
+    "Use state BRR precision results directly; prepare compatible publication for observed ACS income, Fed debt bands and pension records together, retaining source uncertainty and scope. Do not reacquire unchanged source data.",
+    "Continue independent enterprise/market and BEA production gaps; do not count unverified quote candidates."
+  ],
+  "noAPK": true,
   "previousSignedDataset": {
     "path": "production/us-expanded/v1/index.json",
     "sequence": 1,
@@ -1512,5 +1516,134 @@
       "reason": "new fiscal and operating-entity detail supplemental; SIPP household concept differs from all-sector social net wealth; frozen valuation and market samples unchanged"
     },
     "next": "Do not reacquire completed sources. Validate SIPP replicate-weight precision and official benchmarks, county-level household asset/liability model with independent county target and out-of-sample validation; keep household separate from social net wealth. Resolve market/share counts/rights; continue data-only releases using existing signed pipeline. Phone check new fiscal and association views when available."
+  },
+  "latestWealthBatch": {
+    "date": "2026-12-12",
+    "baseApp": "3.1.22",
+    "versionCode": 87,
+    "baseDataHead": "2f580214220625353e98471280330273a7c8f55c",
+    "status": "actual research computations and new official source candidates saved; no new production index or APK; V3.1.22 unchanged",
+    "sippPrecision": {
+      "path": "pilot/us-sipp-household/2024-brr.json",
+      "workflow": 48980422063,
+      "failedInitialWorkflow": 48980224188,
+      "correction": "normalize observed replicate-file schema/delimiter; preserve debt result",
+      "sampleHouseholds": 13903,
+      "replicateWeights": 240,
+      "replicateFileBytes": 535845832,
+      "nationalNetWorthUSD": 99646935945220.55,
+      "standardErrorUSD": 2425515810944.1636,
+      "relativeSE": 0.02434109777622822,
+      "ci90USD": [
+        95656962436217.39,
+        103636909454223.7
+      ],
+      "stateUnits": 51,
+      "statesRSEAtMost20pct": 34,
+      "statesRSEAtMost30pct": 43,
+      "scope": "sampling uncertainty only; household wealth, not all-sector social net wealth or county accuracy"
+    },
+    "countyModel": {
+      "path": "pilot/us-local-wealth/2024-component-scenario.json",
+      "workflow": 48980537699,
+      "methodsCompared": 4,
+      "counties": 2846,
+      "denominator": 3144,
+      "stateUnits": 47,
+      "numeric": 19922,
+      "withheldStates": [
+        "02 Alaska boundary",
+        "09 Connecticut boundary",
+        "15 Hawaii missing",
+        "48 Texas missing"
+      ],
+      "selectedRule": "income_components pre-specified",
+      "stateHoldoutWAPE": {
+        "homeAssets": 0.08194042416194239,
+        "homeDebt": 0.13799101130125282,
+        "otherAssets": 0.2050136990781326,
+        "otherDebt": 0.38591394226422265,
+        "totalAssets": 0.15685555314992103,
+        "totalDebt": 0.2054895915710321,
+        "net": 0.17439508859147757
+      },
+      "parentComponentsReconciled": true,
+      "diagnosticsPath": "pilot/us-local-wealth/cross-source-diagnostics.json",
+      "diagnostics": {
+        "matchedHistory": 2787,
+        "matchedDebt": 2589,
+        "rangeAgreementFraction": 0.11394360757049053,
+        "medianStateHistoryRankCorrelation": 0.16461998112439497,
+        "medianStateDebtRankCorrelation": 0.34998988387921415,
+        "qualifiedStateCount": 32,
+        "qualifiedCountyCount": 2171
+      },
+      "status": "not approved for production; weak exploratory agreement and inconsistent concepts/periods; county ground truth unavailable; do not publish as actual or validated county wealth. State-anchor reconciliation is arithmetic not accuracy."
+    },
+    "newSourceEvidence": {
+      "acsIncome": {
+        "path": "pilot/us-local-wealth/acs-income-inputs.json",
+        "geoScopes": 3196,
+        "numeric": 19176,
+        "metrics": 3,
+        "qualityFields": 3
+      },
+      "fedDebt": {
+        "path": "pilot/us-county-debt/latest-and-2024.json",
+        "originalRows": 338868,
+        "latest": "2025Q4",
+        "latestCountyCodes": 3130,
+        "guardedCodeOverlap": 3102,
+        "denominator": 3144,
+        "intervalRows2024and2025": 6260,
+        "scope": "ratio bands only, not amounts"
+      },
+      "historical": {
+        "path": "pilot/us-local-wealth/countyplus-2019-reference.json",
+        "counties": 3058,
+        "sourceYears": "2003–2019",
+        "sourceRows": 51986,
+        "savedYear": 2019,
+        "savedNumeric": 27522,
+        "scope": "modeled historical comparison, not independent measured wealth"
+      },
+      "pensions": {
+        "path": "pilot/us-pensions/2025.json",
+        "workflow": 48981025166,
+        "failedInitialWorkflow": 48980887063,
+        "sourceRows": 14254,
+        "sourcePlans": 1949,
+        "allPlans2025": 1949,
+        "countyAdministeredPlans": 289,
+        "stateSourceLabels": 51,
+        "missingSelectedRows": 3287,
+        "identityTested": 849,
+        "identityExact": 849,
+        "flagCounts": {
+          "S": 2425,
+          "R": 7817,
+          "C": 2180,
+          "G": 1816,
+          "F": 6,
+          "M": 10
+        },
+        "weightedUSCashInvestmentsUSD": "6490183498619.66",
+        "scope": "pension plan assets/liabilities, not government net wealth or resident wealth; weighted asset total matches published rounded $6.49T, not full liability coverage"
+      }
+    },
+    "market": "No verified market or enterprise valuation addition this batch; prior 16 candidates withheld.",
+    "fixedCoverage": {
+      "targetVersion": "v1",
+      "indexBefore": 75.9401,
+      "indexAfter": 75.9401,
+      "deltaPP": 0,
+      "reason": "No compatible signed production data activation; local household estimates are not all-sector social wealth and county diagnostics do not support production promotion. Existing fixed US targets unchanged."
+    },
+    "compatibility": "Inspected exact V3.1.22 source archive: expanded scope is hardcoded to 19 sources and specified metrics; new sources cannot be added under existing IDs without mislabeling. No unnecessary build; consolidate when ready.",
+    "next": [
+      "Replace weak aggregate-only county model with SIPP household-characteristic models and ACS matched household strata or PUMA microdata plus documented crosswalk. Validate on withheld state/year and independent county component evidence; do not rerun previous failed aggregate specifications unchanged.",
+      "Use state BRR precision results directly; prepare compatible publication for observed ACS income, Fed debt bands and pension records together, retaining source uncertainty and scope. Do not reacquire unchanged source data.",
+      "Continue independent enterprise/market and BEA production gaps; do not count unverified quote candidates."
+    ]
   }
 }
